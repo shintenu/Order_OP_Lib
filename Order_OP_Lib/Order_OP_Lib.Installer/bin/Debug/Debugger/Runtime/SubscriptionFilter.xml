@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <SubscriptionFilter Id="ef0ecbdd-a9af-ea11-8427-000c29b311d9">
+    <Category>Maintenance</Category>
+    <Topic>SystemApp</Topic>
+    <UserField1>Cleaning</UserField1>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="fb0ecbdd-a9af-ea11-8427-000c29b311d9">
+    <Category>Maintenance</Category>
+    <Topic>SystemApp</Topic>
+    <UserField1>Archiving</UserField1>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="ff1c9e97-aaaf-ea11-8427-000c29b311d9">
+    <Category>WorkInstructionSectionCompleted</Category>
+    <Module>WorkInstruction</Module>
+    <Tag>SectionCompleted</Tag>
+    <Topic>WorkInstruction</Topic>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="0b1d9e97-aaaf-ea11-8427-000c29b311d9">
+    <Category>ScenarioConfigurationDeleted</Category>
+    <Module>ScenarioConfiguration</Module>
+    <Tag>ScenarioConfigurationDeleted</Tag>
+    <Topic>ScenarioConfiguration</Topic>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="8b679303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMMaterialConsumptionTaskType</UserField4>
+    <UserField5>UADMMaterialConsumptionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="9b679303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMToolUsageTaskType</UserField4>
+    <UserField5>UADMToolUsageTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="ab679303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMMaterialConsumptionTaskType</UserField4>
+    <UserField5>UADMMaterialConsumptionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="bb679303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMToolUsageTaskType</UserField4>
+    <UserField5>UADMToolUsageTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="cb679303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMQualityInspectionTaskType</UserField4>
+    <UserField5>UADMQualityInspectionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="db679303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMQualityInspectionTaskType</UserField4>
+    <UserField5>UADMQualityInspectionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="eb679303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMWorkInstructionTaskType</UserField4>
+    <UserField5>UADMWorkInstructionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="171d9e97-aaaf-ea11-8427-000c29b311d9">
+    <Category>OnCompleteScenarioInstance</Category>
+    <Module>WorkInstruction</Module>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="83427eb5-aaaf-ea11-8427-000c29b311d9">
+    <Category>WorkInstructionStatusChanged</Category>
+    <Module>WorkInstruction</Module>
+    <Topic>WorkInstruction</Topic>
+    <UserField3>Completed</UserField3>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="90427eb5-aaaf-ea11-8427-000c29b311d9">
+    <Category>WorkInstructionStatusChanged</Category>
+    <Module>WorkInstruction</Module>
+    <Topic>WorkInstruction</Topic>
+    <UserField3>InEditing</UserField3>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="9d427eb5-aaaf-ea11-8427-000c29b311d9">
+    <Category>WorkInstructionStatusChanged</Category>
+    <Module>WorkInstruction</Module>
+    <Topic>WorkInstruction</Topic>
+    <UserField3>Aborted</UserField3>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="aa427eb5-aaaf-ea11-8427-000c29b311d9">
+    <Category>CompleteWorkInstructionTask</Category>
+    <Module>TaskManagement</Module>
+    <Topic>WorkInstructionTask</Topic>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="b7427eb5-aaaf-ea11-8427-000c29b311d9">
+    <UserField4>WI</UserField4>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="8b1865df-aaaf-ea11-8427-000c29b311d9">
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcessToken</Topic>
+    <UserField1>SequenceFlow</UserField1>
+    <UserField8>True</UserField8>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="971865df-aaaf-ea11-8427-000c29b311d9">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField1>TaskStateMachine</UserField1>
+    <UserField6>True</UserField6>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="a31865df-aaaf-ea11-8427-000c29b311d9">
+    <Category>WorkProcessStatusChanged</Category>
+    <Module>BPFlow</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcess</Topic>
+    <UserField1>WorkProcessStateMachine</UserField1>
+    <UserField6>True</UserField6>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="af1865df-aaaf-ea11-8427-000c29b311d9">
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcessToken</Topic>
+    <UserField1>FlowElement</UserField1>
+    <UserField3>Consumed</UserField3>
+    <UserField7>True</UserField7>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="c31865df-aaaf-ea11-8427-000c29b311d9">
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcessToken</Topic>
+    <UserField1>FlowElement</UserField1>
+    <UserField3>Error</UserField3>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="cf1865df-aaaf-ea11-8427-000c29b311d9">
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcessToken</Topic>
+    <UserField1>FlowElement</UserField1>
+    <UserField3>Consumed</UserField3>
+    <UserField7>EndEvent</UserField7>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="db1865df-aaaf-ea11-8427-000c29b311d9">
+    <Category>WorkProcessStatusChanged</Category>
+    <Module>BPFlow</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcess</Topic>
+    <UserField1>WorkProcessStateMachine</UserField1>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="e71865df-aaaf-ea11-8427-000c29b311d9">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField1>TaskStateMachine</UserField1>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="f31865df-aaaf-ea11-8427-000c29b311d9">
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcessToken</Topic>
+    <UserField1>FlowElement</UserField1>
+    <UserField2>Error</UserField2>
+    <UserField3>Consumed</UserField3>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="ff1865df-aaaf-ea11-8427-000c29b311d9">
+    <Topic>BPFlow</Topic>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="8e103ffd-aaaf-ea11-8427-000c29b311d9">
+    <Category>Maintenance</Category>
+    <Topic>ApplicationLog</Topic>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="9a103ffd-aaaf-ea11-8427-000c29b311d9">
+    <Topic>ApplicationLog</Topic>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="fb679303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMPrintJobFilesTaskType</UserField4>
+    <UserField5>UADMPrintJobFilesTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="0b689303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMPrintJobFilesTaskType</UserField4>
+    <UserField5>UADMPrintJobFilesTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="1b689303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMPartProgramTaskType</UserField4>
+    <UserField5>UADMPartProgramTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="2b689303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMPartProgramTaskType</UserField4>
+    <UserField5>UADMPartProgramTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="3b689303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMMaterialProductionTaskType</UserField4>
+    <UserField5>UADMMaterialProductionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="4b689303-9e54-eb11-845f-000c295a2155">
+    <Category>StatusChanged</Category>
+    <Module>TaskManagement</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMMaterialProductionTaskType</UserField4>
+    <UserField5>UADMMaterialProductionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="5b689303-9e54-eb11-845f-000c295a2155">
+    <Category>WorkProcessStatusChanged</Category>
+    <Module>BPFlow</Module>
+    <Tag>StatusChanged</Tag>
+    <Topic>WorkProcess</Topic>
+    <UserField6>True</UserField6>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+  <SubscriptionFilter Id="6b689303-9e54-eb11-845f-000c295a2155">
+    <Category>ActionRequested</Category>
+    <Module>TaskManagement</Module>
+    <Tag>ActionRequested</Tag>
+    <Topic>Task</Topic>
+    <UserField4>UADMWorkInstructionTaskType</UserField4>
+    <UserField5>UADMWorkInstructionTask</UserField5>
+    <IsSystemEntity>false</IsSystemEntity>
+  </SubscriptionFilter>
+</Items>

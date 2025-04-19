@@ -1,0 +1,14 @@
+C:\Project\ZMKG\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+C:\Project\ZMKG\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache
+C:\Project\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+C:\Project\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache
+D:\Project\ZMKG\Lib\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+D:\Project\ZMKG\Lib\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache
+C:\Project\ZMKG\Lib\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+C:\Project\ZMKG\Lib\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache
+C:\1022全\ZMKG\Lib\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+C:\1022全\ZMKG\Lib\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache
+C:\Project\ZMKG\20201221中煤代码\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umprojAssemblyReference.cache
+C:\Project\ZMKG\20201221中煤代码\Order_OP_Lib\Order_OP_Lib\Order_OP_Lib.OPModel\obj\Debug\Order_OP_Lib.OPModel.umproj.CoreCompileInputs.cache

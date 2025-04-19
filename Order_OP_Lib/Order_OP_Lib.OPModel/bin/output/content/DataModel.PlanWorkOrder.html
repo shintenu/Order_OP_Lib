@@ -1,0 +1,137 @@
+<!doctype html>
+<html><head><title>PlanWorkOrder</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="PlanWorkOrder">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_DataModel.PlanWorkOrder">
+<meta name="udoc:page_type" content="Entity">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>PlanWorkOrder Entity</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>生产工单</p>
+</section>
+<section name="Properties"><h3>Properties</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="No_Name"><b>No</b></td>
+<td id="No_Type">String</td>
+<td id="No_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="No_Description">
+<p>生产工单号<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="MaterialNId_Name"><b>MaterialNId</b></td>
+<td id="MaterialNId_Type">String</td>
+<td id="MaterialNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="MaterialNId_Description">
+<p>物料Id<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="FinishedQty_Name"><b>FinishedQty</b></td>
+<td id="FinishedQty_Type">Int32</td>
+<td id="FinishedQty_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="FinishedQty_Description">
+<p>完成数量<br>Default: 0 </p>
+</td>
+</tr>
+<tr><td id="Qty_Name"><b>Qty</b></td>
+<td id="Qty_Type">Int32</td>
+<td id="Qty_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Qty_Description"><p>工单数量</p>
+</td>
+</tr>
+<tr><td id="TeamNId_Name"><b>TeamNId</b></td>
+<td id="TeamNId_Type">String</td>
+<td id="TeamNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="TeamNId_Description">
+<p>生产班组<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="PlanStartDate_Name"><b>PlanStartDate</b></td>
+<td id="PlanStartDate_Type">DateTimeOffset</td>
+<td id="PlanStartDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="PlanStartDate_Description"><p>计划开始时间</p>
+</td>
+</tr>
+<tr><td id="ProductionOrder_Name"><b>ProductionOrder</b></td>
+<td id="ProductionOrder_Type"><a href="DataModel.ProductionOrder.html">ProductionOrder</a>
+</td>
+<td id="ProductionOrder_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProductionOrder_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="PlanEndDate_Name"><b>PlanEndDate</b></td>
+<td id="PlanEndDate_Type">DateTimeOffset</td>
+<td id="PlanEndDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="PlanEndDate_Description"><p>计划完成时间</p>
+</td>
+</tr>
+<tr><td id="Status_Name"><b>Status</b></td>
+<td id="Status_Type"><a class="documentation-search-link" href="?document=Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel&amp;dest=StatusType">StatusType</a>
+</td>
+<td id="Status_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Status_Description"><p>状态</p>
+</td>
+</tr>
+<tr><td id="Note_Name"><b>Note</b></td>
+<td id="Note_Type">String</td>
+<td id="Note_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Note_Description">
+<p>备注<br>Maximum length: 4000 </p>
+</td>
+</tr>
+<tr><td id="Creator_Name"><b>Creator</b></td>
+<td id="Creator_Type">String</td>
+<td id="Creator_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Creator_Description">
+<p>创建人<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="CreateDate_Name"><b>CreateDate</b></td>
+<td id="CreateDate_Type">DateTimeOffset</td>
+<td id="CreateDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="CreateDate_Description"><p>创建时间</p>
+</td>
+</tr>
+<tr><td id="TeamNId_QI_Name"><b>TeamNId_QI</b></td>
+<td id="TeamNId_QI_Type">String</td>
+<td id="TeamNId_QI_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="TeamNId_QI_Description">
+<p>质检班组<br>Maximum length: 255 </p>
+</td>
+</tr>
+</table>
+</section>
+<section name="Relationships"><aside><h3>Relationships</h3>
+<ul><li>One <a href=DataModel.ProductionOrder.html>ProductionOrder</a> entity can be related to many PlanWorkOrder entities (cascade deletion). Backward navigation is possible between these two entities through the ProductionOrder.<b>PlanWorkOrders</b> property.
+</li></ul>
+</aside>
+</section>
+</body>
+</html>

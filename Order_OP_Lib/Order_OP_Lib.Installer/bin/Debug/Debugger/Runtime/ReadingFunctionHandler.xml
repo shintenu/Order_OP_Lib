@@ -1,0 +1,843 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <ReadingFunctionHandler Id="4dc9051d-e5ee-4b87-9953-8d46fba655de">
+    <AssemblyName>SimaticIT.Engineering.ReadingFunctionHandlers, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>x64</TargetCPU>
+    <Name>Siemens.SimaticIT.Engineering.ReadingFunctions.GetDatabaseResourceInfoHandlerShell</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="4a0ecbdd-a9af-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.System.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions.GetUserPreferencesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="540ecbdd-a9af-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.System.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions.GetExportImportOperationsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="5e0ecbdd-a9af-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.System.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions.GetExportImportOperationsDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f43ca298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetWorkOrderAsFlowCardsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="023da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetProductionOrdersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="103da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetPlanWorkOrdersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="1e3da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetControlCodeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="2c3da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetTemporaryTaskManagementStatusEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="3a3da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetBillOfComponentsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="483da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetWorkHoursRecordsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="563da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetAsPlannedBoPByMaterialNIdHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="643da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetWorkOrdersFromProductionOrderHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="19296132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationCallMaterialConfirmsByCallOrderIdHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="35296132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationsAsBoCByProductPickingOrderHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="51296132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationAsShortageItemHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="1650a97a-4173-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.ReadingFunctions.GetFilesByFileIdsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="43296132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationAsStockHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f8c2a9a7-a175-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetRepairTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="06c3a9a7-a175-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetMaintenanceItemTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="14c3a9a7-a175-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetEquipmentMaintenancePlansHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="22c3a9a7-a175-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetEquipmentMaintenanceTasksHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="30c3a9a7-a175-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetEquipmentRepairRecordsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="2733ef49-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.ReadingFunctions.GetSessionSegregationTagsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="3133ef49-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.ReadingFunctions.GetEntityMetadataHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="73c3b585-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.OPCUAConnect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions.OPCUAConnect_RF_GetAutomationNodeTypesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="7ec3b585-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.OPCUAConnect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions.OPCUAConnect_RF_GetAutomationNodeInstancesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="791ad65b-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Personnel.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.ReadingFunctions.GetPersonImageHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="831ad65b-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Personnel.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.ReadingFunctions.GetPersonSegregationTagsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="2ed5c579-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions.RF_GetEquipmentHierarchyHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="38d5c579-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions.RF_GetFilteredEquipmentConfigurationListHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="42d5c579-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions.GetEquipmentConfigurationsWithFilterHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="89c3b585-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.OPCUAConnect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions.OPCUAConnect_RF_GetAutomationNodesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="db119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetDetailsForAuthoringToolHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e5119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetWorkInstructionsForWorkInstructionListHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ef119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetDetailsForInstanceViewerHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f9119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.RetrieveDefinitionDCItemsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="03129e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GeSketchImageHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="0d129e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetFailuresNotAssignedToCharacteristicSpecificationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="84307eb5-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WITask.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.ReadingFunctions.WITask_GetWorkInstructionListHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="d5c87dcd-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.DSMaterial.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.Material.DSMaterial.DSPOMModel.ReadingFunctions.DSMaterial_GetBufferFromMTUHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ba0d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetJSONProcessDefinitionDesignHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="c40d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetWorkProcedureTreeHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ce0d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetJSONWorkProcessDesignHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="d80d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetWorkProcessesForWorkProcessListHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="faf75b6f-cab1-ea11-8429-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.AuditTrail.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.AuditTrail.AuditTrail.ATPOMModel.ReadingFunctions.GetDeployedRolesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="4a79507b-cab1-ea11-8429-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Label.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Label.Label.LBPOMModel.ReadingFunctions.GetPrintLabelDescriptorHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e20d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetStartNewWorkProcessDescriptorHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ae743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetAutomationDescriptorHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="b8743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetAutomationNodeParametersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="c2743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.ConfigureAutomationChannelHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="cc743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.CheckAutomationChannelConnectionHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="d6743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.BrowseOpcUaNodesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e0743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetArrayValuesForAutomationNodeTypeParametersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ea743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetArrayValuesForAutomationNodeInstanceParametersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f4743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.RetrieveServerCertificateHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="492046f7-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions.ApplicationLog_GetApplicationLogEntitiesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="532046f7-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions.ApplicationLog_FetchApplicationLogMessagesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="5d2046f7-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions.GetRuleAndExecutionInformationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="b9592b15-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Task.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.Task.Task.TSPOMModel.ReadingFunctions.GetTasksForTaskListHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e3ef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetAttachmentsNotAssignedToFailureHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="edef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetAttachmentFileHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f7ef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetFailuresNotBindedToAttachmentHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="01f0282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetFailuresHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="723da298-6a7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetGanttChartDataHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="9b286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetInspectionResultRecordResultEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="5dd2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetItlkParametersDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="6bd2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.DM_MaterialAndMaterialHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="79d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetItlkCheckHistoryParamValuesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="87d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetFullEquipmentHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="95d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllProcessMachinesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="a3d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllItlkCheckWOOpAssociationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="b1d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllItlkCheckProcessToOpLinkAssociationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="27296132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetBillOfComponentsByProductPickingOrderHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="3ec3a9a7-a175-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetScrapRecordsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="bfd2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetEquipmentForToBeUsedMachineHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="cdd2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetEquipmentForEqSpecificationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="dbd2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADM_DMMaterialTrackingUnitAndMTUHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e9d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolCompatibleMachinesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f7d2a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetLinkableEquipmentHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="13d3a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllItlkCheckWOStepAssociationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="21d3a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetDefectGroupSpecificationsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="2fd3a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetUnitsFromWorkCenterHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e97453f8-0278-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.ReadingFunctions.GetCheckItemTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f77453f8-0278-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.ReadingFunctions.GetToolCheckTasksHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="3dd3a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetUnitsFromBufferLocationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="4bd3a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetCharacteristicRepresentationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="52cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAlternativeGroupsFromWorkOrderIdHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="da82806b-9f78-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.NotificationApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.NotificationApp.NotificationApp.NAPOMModel.ReadingFunctions.GetNotification_OPHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="f285de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductPickingOrderDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="0086de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductMaterialReturnOrdersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="60cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetQualityInspectionSamplesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="6ecd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetUnitsFromPlantHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="7ccd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetQualityForGenealogyHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="8acd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetStartableItemsOnWOStepHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="98cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetCompletableItemsOnWOStepHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="a6cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllPrintJobFilesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="b4cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAlternativeGroupsFromProcessIdHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="05d3a3f7-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolDefinitionCompatibleMachineHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="c2cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetPrintJobFilesFromAssociationsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="d0cd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetWOByProcessRevisionHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="decd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetStepForCatalogHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="eccd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllEquipmentFor3DPrinterHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="facd93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolDefinitionAutomationNodeTypeHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="08ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolAutomationNodeInstanceHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="16ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetToolDefinationsBySetPointHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="24ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetToolBySetPointHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="32ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetDNCItemsFromAssociationsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="40ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetOperationToStepLinkHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="4ece93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetWOStepsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="5cce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllWorkOrderPrintJobFileAssociationHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="6ace93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetBufferHistoryHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="78ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllMaterialDefinitionsForAllMaterialSpecificationTypesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="86ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetCertificationDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="94ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetWorkOrderHumanResourceDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="a2ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetOfflineSessionWOOperationAssociationsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="b0ce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetMaterialSpecificationTypeIndicatorHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="bece93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllOfflineSessionsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ccce93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetProcessOperationDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="dace93fa-9d54-eb11-845f-000c295a2155">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.ReadingFunctionHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetProcessStepDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="2450a97a-4173-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.ReadingFunctions.GetOutsourceTasksHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e485de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductPickingOrdersHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="1bed5894-4273-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions.GetWorkExceptionsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="29ed5894-4273-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions.GetMaterialShortageItemTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="37ed5894-4273-eb11-8473-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions.GetMaterialShortageItemsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="0e86de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductMaterialReceivesHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="1c86de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductMaterialReturnOrderDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="2a86de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetWarehouseInOutHistoryTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="3886de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetWarehouseInOutHistorysHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="4686de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetWarehouseInOutHistoryDetailsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="5486de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetRealTimeStockInfosHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="6286de8a-a078-eb11-8475-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetRealTimeStockInOutHistorysHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="a9286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetInspectionResultRecordTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="b7286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationReturnMaterialOrderTypeEnumHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="c5286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationASCallOrderHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="d3286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationCallMaterialConfirmHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="e1286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationCallMaterialOrderItemHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="ef286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationReturnMaterialOrderItemHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="fd286132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetReasonsHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+  <ReadingFunctionHandler Id="0b296132-6b7a-eb11-8477-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ReadingFunctionHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationByBatchHandlerShell</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunctionHandler>
+</Items>

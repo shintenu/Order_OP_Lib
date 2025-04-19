@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <BackupAdapterInfo Id="18f93f59-d038-4808-96a7-454c3d602b6e">
+    <UpdateCycle>2000</UpdateCycle>
+    <NumberOfMissingCycle>3</NumberOfMissingCycle>
+    <PendingTimeout>30000</PendingTimeout>
+    <MaxConsecutiveFails>30</MaxConsecutiveFails>
+    <ConsecutiveFailsInterval>900000</ConsecutiveFailsInterval>
+    <Name>Default</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </BackupAdapterInfo>
+  <BackupAdapterInfo Id="fee83308-8c38-4404-9a7c-cb7973d22aec">
+    <UpdateCycle>23000</UpdateCycle>
+    <NumberOfMissingCycle>3</NumberOfMissingCycle>
+    <PendingTimeout>30000</PendingTimeout>
+    <MaxConsecutiveFails>30</MaxConsecutiveFails>
+    <ConsecutiveFailsInterval>900000</ConsecutiveFailsInterval>
+    <Name>DefaultSequential</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </BackupAdapterInfo>
+</Items>

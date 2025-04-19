@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <DatabaseInfo Id="6d09ba51-e1da-496d-9ab0-16bb8992ad92">
+    <CommandTimeout>9999000</CommandTimeout>
+    <ConnectionTimeout>9999000</ConnectionTimeout>
+    <DataSource>WIN-T0UB8U8353R</DataSource>
+    <DatabaseType>MSSQLServer</DatabaseType>
+    <InitialCatalog>U4DM</InitialCatalog>
+    <NumberOfRetries>50</NumberOfRetries>
+    <RetriesDelay>500</RetriesDelay>
+    <Schema></Schema>
+    <ArchiveDatabase>0488e92b-74ec-4b99-a4f7-5f5cd3e114e4</ArchiveDatabase>
+    <Name>MOM</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DatabaseInfo>
+</Items>

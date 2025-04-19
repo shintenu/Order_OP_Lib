@@ -1,0 +1,1559 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <DataModelAssembly Id="eefde825-543c-40a4-9093-2d440f685e77">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="52a428ad-536e-4c31-b1b1-88db075059b5">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.Warehouse_MS_Lib.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="930b637f-13aa-4289-9592-a9cfa3de4887">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.BasicData_Ext_MS_Lib.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6a0386be-a420-47a8-a854-bc953a5a10ab">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Tool_Ext_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c416f6a9-04c9-440d-8073-1d9c47642472">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Tool_Ext_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e112deaf-cdfa-44c6-ac6a-2f9bf25ff7f1">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.BasicData_RF_Lib.RFModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3aa9c80d-39ef-4f9e-aeff-1577eaebd81d">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Common_RF_Lib.RFModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="54b1b195-b05a-4dfe-89b2-0c382e27f194">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Common_RF_Lib.RFModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b640c565-76e9-47f0-bd53-0f2f62464ec8">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="76946336-c1c1-439d-8d30-c7c346f5d0b2">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.Warehouse_MS_Lib.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c4575c19-942f-437d-b3c3-e18e7d938e91">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.BasicData_Ext_MS_Lib.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e76a862b-a55c-439b-b789-231109302a77">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Tool_Ext_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="aca525c8-d286-40bb-9f15-a53fd3ab2f12">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Tool_Ext_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="10e18a58-329b-457b-b366-ec0f9d3baf86">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.BasicData_RF_Lib.RFModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3f29c1fb-1512-4d0f-b8c0-8294143e5d15">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Common_RF_Lib.RFModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ff1f09ce-dab3-445f-a8f5-08528cf0df6a">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Common_RF_Lib.RFModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="db625257-a118-4767-911b-4846c49f6b8b">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="89d15031-5c13-4419-bff2-2734fb616d25">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="06d32e4e-040b-41ef-a219-6b0afd49dc12">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.EquipmentInfo_MS_Lib.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e1398f43-96c2-4c27-8316-5ea03f47d265">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.EquipmentInfo_MS_Lib.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="16e8e476-4be8-424b-8efa-c2b0fe8a778c">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.EquipmentInfo_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2c26a9b4-7c22-4edc-88b3-1a1c90136dae">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.EquipmentInfo_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="fdabbae4-4860-46c2-9c75-453769b026ff">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ee5f618c-8f5c-40f0-a1c8-c10f1efe62e5">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.EquipmentInfo_MS_Lib.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b9178a01-9024-4681-b908-43eac0df9e1a">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.EquipmentInfo_MS_Lib.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1f893b0e-82d8-4ffe-b4d7-b21791407149">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.EquipmentInfo_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="88f2ac88-2b59-4890-b96c-d04f2f85f9b9">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.EquipmentInfo_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4c74e7f2-f793-4593-8cfb-45b860f5dd9e">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="dbf44c0d-9d76-4e1c-82c1-f012ea5e8f62">
+    <AssemblyName>Xunsheng.Mom.ZMKG.FileInfoAPP.FileInfoAPP.FIPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="fa624e31-fa11-4895-b64f-61e827e8aeb9">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0110a5d5-dff1-4336-aadb-74b520bb0fac">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c0150ed6-ed5c-4eed-a358-6f6318d75cec">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6f6a5b10-0671-478a-ad7b-32171e4a9c7d">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9a1f3d7e-3f8e-4d7a-ba43-6ebf3f1cdf21">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.FileInfo_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a4feb557-656e-4faa-a851-47abc3455ed7">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.FileInfo_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0bd4da9e-f3bb-4043-80f9-7fb96c19830a">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4a230aff-af69-4d1d-bb48-096eca4c421b">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="00415ac3-3e60-4b1c-a5c4-5d45e7ff76b4">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2e6ac6d6-14f4-403f-b1ec-eab46124f113">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4fe0eac6-4d9a-4048-b367-f73943da77f6">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.FileInfo_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d529502e-916b-48c8-8f1b-ab2e53915d7b">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.FileInfo_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1cbdd7b8-1345-402b-a005-b6993557ed22">
+    <AssemblyName>Xunsheng.Mom.ZMKG.NotificationApp.NotificationApp.NAPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3b5ff7e5-72c3-4d2c-b8ee-14186b490187">
+    <AssemblyName>Xunsheng.Mom.ZMKG.NotificationApp.NotificationApp.NAPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="58fdc47a-2ef2-4b21-ad6e-8100f4709a49">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Notification_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a02c4858-42ed-4694-8af9-cac6b16e8e3d">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Notification_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5df858ca-8d82-4d52-ba2e-34ac7800484d">
+    <AssemblyName>Xunsheng.Mom.ZMKG.NotificationApp.NotificationApp.NAPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4ce42ef2-1dee-4765-b573-f0c26873117f">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Notification_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="04ac4091-9f2c-4967-b31d-1c4b8fd7fffb">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Notification_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c8279dff-9492-4f41-b2ab-366238727c12">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2b3b2775-adcf-4a48-9f7e-38231565bc27">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WorkException_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ef3fc314-055f-4381-afe4-42c7397ffaca">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WorkException_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5079c8a0-6820-4ef4-a656-848293178fbe">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WIP_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="247f6e5d-e24c-4f82-af40-0dc58bd93048">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WIP_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7d3140bd-e469-473c-ba88-6c6e357e5fec">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Outsourcing_OP_Lib.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="fea6640e-c197-4e7b-9621-abe4f022f716">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Outsourcing_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c408a305-eb46-48c4-ad46-07547cc9149e">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.ProductionProcess_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ccb10334-97e1-4f94-9962-6e96a595b52c">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.ProductionProcess_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5ce09ca1-21ce-49b7-8984-fe3d81896cb3">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Order_RF_Lib.RFModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9144a296-268e-43cd-a9e4-1e3c1c3c9ddd">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Order_RF_Lib.RFModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d7e3101c-730e-449a-960a-57a253f680ff">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="fd86498f-8695-44d1-97fd-42ed66d2ec35">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WorkException_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="134a5ea5-2449-457f-84ba-ce6a0b590880">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WorkException_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4619791d-c8fb-4b0e-a04e-f52d1482003b">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WIP_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="91700835-bdb3-41ef-86a5-9dda071856dd">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.WIP_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a4756741-670e-4dfe-a4f3-12b5eae5b186">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Outsourcing_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="25333777-853e-470c-9895-84a8bac21e10">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.Outsourcing_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="72b4fa0b-b2b1-4a4f-a741-7adf215d9552">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.ProductionProcess_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3a03d44f-6d66-4783-ad9b-ded674a3b85c">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OperationalData.ProductionProcess_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0add0c18-fab5-46ff-aadd-32d2c33f0890">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Order_RF_Lib.RFModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b236cd51-e4a7-44da-b3fd-9f3465893e6e">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReferenceData.Order_RF_Lib.RFModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="96d53ed5-0e69-40e4-9c93-f8a8db983ba4">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="225dafdf-5864-459a-8ec7-f5c1d2f053e9">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6a07757f-eaac-4911-b308-5ac1c779858f">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.Outsourcing_MS_Lib.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="543f939f-b137-460a-9736-fcbf971a984e">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="04234e28-438f-4d0c-8da8-c3cd587ca85b">
+    <AssemblyName>Xunsheng.Mom.ZMKG.MasterData.Outsourcing_MS_Lib.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9a094003-a7cd-4223-b150-116ce6009a16">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="face6d58-bf8c-4db6-9273-244f4f060fe1">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8edc75da-202e-49da-a437-bba6c17bf79d">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="dda33280-d9c9-4dad-9799-c7a7d6e9e68a">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0799a64f-542c-4c92-aad8-c19da20fc67e">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ReportManageApp.ReportManageApp.RMPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5c07c24a-f237-483d-9ffe-4eef09c07db3">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="80f00073-08ac-45a7-aac8-76dd672284ae">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="809a5b94-f8e8-4929-8bf0-4ff0b21d3865">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="df6ff787-2237-415f-91cd-3bcea8237fb5">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a7b6c25b-80ee-4936-86ec-d3551ef23527">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e9c2c02f-0200-418e-875b-99416d39c8a9">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6bdb2a35-1ce5-42de-837f-808d89a95259">
+    <AssemblyName>Siemens.SimaticIT.SystemData.SITUASys.SDModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="12977f8c-339c-4915-9115-1b29600efa93">
+    <AssemblyName>Siemens.SimaticIT.SystemData.SITUASys.SDModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8140e631-2f78-4e4e-8143-66746ce9cdef">
+    <AssemblyName>Siemens.SimaticIT.System.System.SAPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="25f43e01-a491-453a-a774-7d47cb58e244">
+    <AssemblyName>Siemens.SimaticIT.SystemData.SITUASys.SDModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e5dd0810-cd02-4c71-a416-d7c07ab13261">
+    <AssemblyName>Siemens.SimaticIT.SystemData.SITUASys.SDModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="424dcbb6-1367-44bf-b31b-541153f5bcd8">
+    <AssemblyName>Siemens.SimaticIT.System.System.SAPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b1d03499-d8aa-4dbd-8917-e23e3d5e5c64">
+    <AssemblyName>Siemens.SimaticIT.System.System.SAPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="32bbb098-5cde-4e6b-b025-8bffd89fd08b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.PublicModel, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="49af2272-74a9-4267-9b8e-02437790f892">
+    <AssemblyName>Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d1cff0e9-6d61-47c5-865f-a4cdf17af277">
+    <AssemblyName>Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="55e32268-147f-4cf9-a08d-31d79ec84f3c">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="09284888-1447-4b2a-909b-45b7c2b55f31">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MsExt.DNCInt.OEModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="602a2959-31fd-4991-9ee5-85f7e8f479ab">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.Types.ReadingModel, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="99729983-856d-497c-afe9-21bb5d2d4362">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ES_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="16697676-5eba-466e-b72a-e54004955b7f">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f1cdd1c2-041a-4838-a250-355dd836653b">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MAT_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="08b7a1f7-07b4-440a-8897-cf8314e1574c">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4e60d71c-7d26-46cb-a4ed-2a387acf3cef">
+    <AssemblyName>Siemens.SimaticIT.MasterData.EQU_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="bbefee4a-598b-4ae8-b0b1-32e8876134c6">
+    <AssemblyName>Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ec114b3f-101c-4230-91c3-4526f4acc1eb">
+    <AssemblyName>Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="43fae8e4-2b11-4589-9285-a592ed9531d9">
+    <AssemblyName>Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="36b0739e-872a-4dbc-8634-02bec19f880c">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="085667d3-de49-4276-8a9a-5300e513134a">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f23274c2-eb38-458b-9431-871e8df7f6a0">
+    <AssemblyName>Siemens.SimaticIT.MasterData.TSK_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="983d18ef-9b13-4572-ac3d-b25bcea07d5e">
+    <AssemblyName>Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="dabd7c7e-b55f-4da7-97ac-5042a4ea91b4">
+    <AssemblyName>Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="61ac1ab1-da17-4ae0-bf54-607874a0815d">
+    <AssemblyName>Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="781ab136-397f-4907-9890-f61d628b7d16">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="93c43b0a-8bc7-4569-b3bb-da6c0c29346d">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="57ffc8f4-4150-475a-a409-d91d71c5753f">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MatTool.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2feb5930-2006-46f6-9733-126daeec7509">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MatTool.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7805f0ee-605a-4d13-8bd1-31df8f3e4ef2">
+    <AssemblyName>Siemens.SimaticIT.MasterData.BPF_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="22ac5e39-5bdc-41cf-8234-91b0f92a95e5">
+    <AssemblyName>Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6fee4b3e-5148-492c-9e72-ff608fcab632">
+    <AssemblyName>Siemens.SimaticIT.MasterData.CHR_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f804ada4-c9a2-4f28-86ea-6d00789a2f14">
+    <AssemblyName>Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="098a9502-fa12-4f91-a6b1-b9c4d16b84b7">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ATN_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5bc97469-bd45-4301-9922-378d3760979e">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1653bfc2-6510-440c-9287-3a5fa5205041">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8974424b-0622-4eaa-8953-3e032e10e953">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="55ec05e1-0d63-4549-bc2d-27ae76f7c89c">
+    <AssemblyName>Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8af85e76-5565-42e1-ae48-fb564452e4ec">
+    <AssemblyName>Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b7d3d06a-342f-43d8-97f4-2a9732c847e7">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="32e833d6-c6f1-403a-ad4c-d98a31b242b8">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="cc810205-5f45-4c11-98cf-e0d46ba9ae5c">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4596e094-0299-4b74-b886-7c7554f786f8">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="bbda4b70-a993-484d-9619-aa1ed82b4bfc">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="71cc6361-23f3-4d54-9cd7-0ec02a87aed9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1376f546-2d1b-4e99-a318-e98587f613fb">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ad543551-eb24-48c5-b20d-9c16b582497b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6d5a5946-23bb-4b12-a128-46f8a78fc9cf">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="71a1582d-6d5e-43cc-bba9-bd13f33efffb">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="55a9140a-9f1f-44ca-a07b-1cfef0d87d6b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="27f6b1ef-40d4-403b-bb10-2848052a3dfe">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="dffe4ddb-029a-40ba-b607-629eec8cafe9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DNC.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d815b956-b4a9-4080-b41b-a3c3cca109f6">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DNC.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a07b9a65-ab16-465e-8566-d3f6928ba4c6">
+    <AssemblyName>Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e6e07a40-e654-41bd-aec6-05b3e54eecc3">
+    <AssemblyName>Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b95d8596-e82b-46af-9190-5eac3fe3ccdc">
+    <AssemblyName>Siemens.SimaticIT.MasterData.AGW_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="508b602f-d327-4e78-8cf3-440ccd9922f4">
+    <AssemblyName>Siemens.SimaticIT.MasterData.AGW_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4386cdf7-af52-48ab-aabd-6f3c843767b1">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ac131751-750c-4706-b765-5062a197f849">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0323063b-e394-468e-8e9d-6e9b0b47e793">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6cadbfcf-75e2-4e69-9f9a-a0d20d5903b1">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="695452e8-c12a-46b8-9675-fa9a4786040d">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c1e1046b-a505-4ec2-beb8-b336cf7e4dc0">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f865953a-e727-477d-b55e-2406a6fbcdb2">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6d2a0722-dc05-4447-bf48-0eba7b52d5e4">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2a00be48-5035-47ba-83dc-bb2498a68a7b">
+    <AssemblyName>Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a58ebfd0-10bb-42cd-82ce-97c138fb151b">
+    <AssemblyName>Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="65eae48a-2ebe-4668-8792-c73be53f3ad7">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6e8f589a-9221-4b84-8da5-5cdcecdbf87a">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d8aaef50-e5c6-4365-83ea-3f725588febd">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f3cd1b34-b0f4-4471-88e7-8c8fa70be7d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="59de6421-1c5b-43e3-bc66-ab7661c2c0dd">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.TSK_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b8298da9-48f8-4619-87ce-057edf7ea7fd">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.TSK_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8dff9db2-a7e0-415a-8de3-3dd245fee876">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_IPL.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7cbf6e39-5355-4349-a449-77d0eb1d8fb0">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_IPL.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="689463af-7c6c-44b9-b7db-5692d44a545d">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ATN_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="356186ce-6386-498c-bd51-fc989a27079f">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ATN_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c746fc1f-52df-4791-943a-ee2ff3190e28">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.BPF_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="42d614ac-01d4-43d3-818a-fd3789a5b0e2">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.BPF_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="236c4628-d719-4d7d-a851-9204df252165">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9077bfa9-1a63-405e-a7ec-c964a89e5db0">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8c8e760f-c5f9-4b13-a262-83af039b8290">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.OPCUAConnect_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2cae4365-634e-4aa2-87ef-28e3e05bb3b3">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.OPCUAConnect_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f16e4a68-475c-415b-83ba-bb1bdcde1128">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_ITLK.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="fa2d3161-29f9-4a2c-9e40-a3600a63bfa5">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_ITLK.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="19168b2f-f5c7-4b46-8975-5c302f9cea24">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e7a0436e-a7ac-498a-a5f0-671e4c80d984">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f7aa0908-8bae-4cb8-ac58-cdbd208e86e5">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_APSInt.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="eec070cc-5577-4238-b523-d006a1e94246">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_APSInt.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="662cdc38-8638-44a4-8375-1551b31a9f1b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1a4d7e76-21cb-42fc-8f42-a99f7b72bd47">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8d7ae35a-2a6d-49da-953e-d35100cde144">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AGWInt.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8351c2ae-48b1-4487-a65c-cebac504af4b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AGWInt.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="569d4b33-fb5c-4a56-a8dd-f3961a150117">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.AMInt.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ffb485ce-63db-4aa6-92a0-1635df9d286c">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.AMInt.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="950d8070-a54c-415b-8725-fe57595d811f">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DNC.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="611411cd-67e4-42df-a7b2-5c0c04cf8c3a">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DNC.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a62edd37-fe0f-4497-abad-39b4dc982828">
+    <AssemblyName>Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8f137aee-09fa-400a-a472-e85545d1e584">
+    <AssemblyName>Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5bc9ef72-8147-4870-8007-6b36f11dfeff">
+    <AssemblyName>Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="236fef63-12be-49b4-8fde-3ad6f9d7fcc7">
+    <AssemblyName>Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="cd3285a5-b788-4d17-bfb0-96d07ad9e5a8">
+    <AssemblyName>Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1003c7b2-6638-4185-9d74-983d6760c060">
+    <AssemblyName>Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types.ReadingModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="36780676-30c7-4db0-b6aa-31fb0226f3bb">
+    <AssemblyName>Siemens.SimaticIT.SystemData.ES_SD.SDModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="78983577-ef9a-4fb7-b287-33b9ad007d74">
+    <AssemblyName>Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="eb38b492-3932-4732-a866-da2b288d7ffc">
+    <AssemblyName>Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8c85bb71-e948-496e-a8b7-815ad2b3a56f">
+    <AssemblyName>Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="64105a49-73c9-414d-8bef-626ffe4cb340">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7165ee23-ee0b-425b-b2ff-66f2bbc1da90">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MsExt.DNCInt.OEModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ad9ac13f-ddaa-4ed6-8033-af7a5b1aea70">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.Types, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f11ac18f-6a23-4a7d-9480-7c57cbea5604">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ES_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0327c36c-1425-4e76-ba2b-4e0bc42a3216">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6750a08a-bb1e-440b-9d57-ff624574c1dd">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MAT_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4c294e91-28e0-4f96-bba8-e17b911fb45b">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4f186873-a1ce-483b-8711-cc8854118d6b">
+    <AssemblyName>Siemens.SimaticIT.MasterData.EQU_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5b273057-ade5-4c64-a57d-99fb76bd659a">
+    <AssemblyName>Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0908c313-5d3f-4ea8-9282-cf2ab4298b33">
+    <AssemblyName>Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="af34bec8-0041-432b-ad40-4b0d24414438">
+    <AssemblyName>Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="98880608-975e-4c10-b480-36beddbc6351">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="afeb976c-f488-434c-a090-9abd89c40379">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="283b7980-7206-4ccd-a017-a60c0ad0981e">
+    <AssemblyName>Siemens.SimaticIT.MasterData.TSK_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d878e779-4d9c-4d79-b69d-1ad8932358d3">
+    <AssemblyName>Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="792d5fa0-3118-47ae-99c9-d352081f1777">
+    <AssemblyName>Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6efb8fd0-d88d-4f46-b529-e160bee99660">
+    <AssemblyName>Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="639d7712-f9c3-4173-8508-b2c0eef6d9b8">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="212bd127-ce46-40b9-ac37-754494c53198">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f13cd554-6c50-4dee-bb94-32e9bc67682b">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MatTool.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e9fe680c-5603-4f19-a7af-580f078263f5">
+    <AssemblyName>Siemens.SimaticIT.MasterData.MatTool.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="45059a5c-4afa-432d-8600-eeed41b8af67">
+    <AssemblyName>Siemens.SimaticIT.MasterData.BPF_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="bb81e544-9677-457f-aabc-498aeec1f14f">
+    <AssemblyName>Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="50334042-3702-4fd6-a2dd-f63e15b2419d">
+    <AssemblyName>Siemens.SimaticIT.MasterData.CHR_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2b153a3f-25ce-4acc-830a-fba3355de13c">
+    <AssemblyName>Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="97bca76f-284b-4055-8888-6813848c5832">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ATN_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d9c8cd04-dd95-4452-a290-a204b47ef097">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9012ddfa-e8ed-41f9-8d90-8b2164c7323a">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="34e24a5c-36ef-4a1c-8623-48729694f826">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f49db16c-7f2a-4c74-b23c-58bc0dd37986">
+    <AssemblyName>Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e0ebb394-ac8f-4584-949d-2016917314f1">
+    <AssemblyName>Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="03f835a0-d76f-4e59-b4c3-f3e65d0b081d">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ca43eaa3-7a7f-4b90-97ec-286354524ca4">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="32546c8e-d271-4890-9f9a-86e596c621a9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="52b51fdd-5c37-4f64-9bdd-03751df39702">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d7c4b88b-d552-42e5-ac0a-c87b8db0c53a">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="64510a1b-f1c9-4c1c-833c-c3b5ac80c15c">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="369866e9-7fd0-4a5f-b4f8-9f20218f7794">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="602e7542-db98-4b3d-88a6-63467b4d09fa">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="49f18642-235a-4bb6-aebc-a7afde196fa6">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d802b523-3c44-47a3-bf1b-1801086cb1de">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4661eb12-cc8b-45a2-8a91-fe6a54aa87dd">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2f65f14b-84fe-45b6-8be8-7705431fe2e7">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="094d52a0-c61d-4ff7-aacb-e2d3a75f57b1">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DNC.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a5d21bcd-67b5-4a38-a4d0-8225ada20600">
+    <AssemblyName>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DNC.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="95a2b4d5-d31a-49a2-a48a-e2b04bb29fb4">
+    <AssemblyName>Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8e39f6ae-f953-4198-9cdb-ab5bb1560ee4">
+    <AssemblyName>Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="916965ac-fd76-4bc2-9a69-db216ec390e0">
+    <AssemblyName>Siemens.SimaticIT.MasterData.AGW_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0c212891-d3f0-4f46-8456-006813865a1b">
+    <AssemblyName>Siemens.SimaticIT.MasterData.AGW_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7e39220e-e54d-4618-ae9f-fdd6dddd4d27">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.EQU_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8b30aff1-564a-4e9e-9fb9-b2d98740b571">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="11d0a42a-0a3f-4925-8bbc-bc19dedf8a52">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.MAT_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="48ecae04-3332-4094-bff0-744c216f77e5">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="85703657-926d-43a4-a2b8-4de93441a7c5">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="272275d5-4c9f-4055-bb26-5a7b302795b3">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d250b62c-b3e9-41e5-9f6e-ae16a80fa05c">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e01ed96e-543d-4a30-af30-db0b9cc418eb">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e7687cd3-6cdd-49ff-b16b-44dd075ca5d1">
+    <AssemblyName>Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f7eee833-2dcc-4d82-b7a5-6b41be744075">
+    <AssemblyName>Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6b96194e-44dc-4e45-bd33-f10f273d217b">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.CHR_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7d80f50b-4f39-4985-91e5-dac7dc10622f">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e4b9625d-aacc-4c7e-a4ed-194ff4790ec6">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="16e7a1fd-888a-478c-876f-5790854af302">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1872445d-1e3f-4d95-8e6a-5ca0b45d1e72">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.TSK_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2f233d9f-a04a-4ea5-8f8f-a7324500524c">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.TSK_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c4f0c314-ebc5-4e55-968c-f6a0b97233c4">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_IPL.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7a462c83-1841-46b3-bf76-ed47bbcd13c6">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_IPL.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="71d661bd-8b99-4a1d-b16c-07eaa47fd37f">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ATN_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ebc78cc5-1f30-48e6-9c59-c6731327235f">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ATN_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8ca49e67-1f66-4081-bd62-f90098028dea">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.BPF_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="bf025386-43d6-463f-a708-978fe127ae38">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.BPF_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="bd7e8162-acc6-4120-aeaf-e767608894ca">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3d89ff7d-cff6-4cbf-be2c-312f4d4f6ddb">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8dba1e5b-019a-4451-b4d5-231acf3edc30">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.OPCUAConnect_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="36393c43-97cd-4702-8a69-1c73f450875c">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.OPCUAConnect_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a4e79b00-a0e2-403c-b3a0-768f87d507a5">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_ITLK.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="57a7d067-9f40-494e-b890-fe542f5d7e7b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_ITLK.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="06059ee0-ada0-42cc-af1b-4e1d0e73c2f1">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="602d8d7e-3d0e-4fb7-a253-96b5ee25d224">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="571db111-8613-49d4-aa33-df680a27b973">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_APSInt.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7ab45ab8-67d4-4a5b-b9ac-ae714438d6c9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_APSInt.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2333d49e-1044-4f28-bfb7-2cab46b9ec11">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0809d309-5b0e-438e-b302-9a806e136172">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f350eb44-5243-4992-a2ba-6a414d151546">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AGWInt.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="20ed6139-c1fa-4a0b-8f0a-d7518c1624c9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AGWInt.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="be400c4a-995c-480b-ac3d-8bb98d01805e">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.AMInt.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0b9f3b3d-3254-44ca-b4f1-650c89d13314">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.AMInt.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="406540fc-01f0-4e1e-b19c-1b60f3116807">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DNC.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="62b8f5f4-563a-4848-9592-5ff3e3d5139c">
+    <AssemblyName>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DNC.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ce6c83b2-daa3-4109-83e0-49f1c0e978c6">
+    <AssemblyName>Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="171875e4-80a3-4978-b186-6532dd4dd6ed">
+    <AssemblyName>Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d8af4094-f4e4-44fc-9c40-b935cb08e02d">
+    <AssemblyName>Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f540e8fc-391b-44b5-9fae-a0ad9f3cb051">
+    <AssemblyName>Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ea451bec-ece1-4530-bb9e-560991720014">
+    <AssemblyName>Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7ea36f9a-ee88-4424-8cff-2fee85a78337">
+    <AssemblyName>Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types, Version=300.0.101.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="59718985-504b-4f0b-86c8-ca0261f449ed">
+    <AssemblyName>Siemens.SimaticIT.SystemData.ES_SD.SDModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="38394469-f7da-4d83-9d58-490c7f14419b">
+    <AssemblyName>Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3cace853-a74b-4b97-b93c-2a64d6c3faab">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e013953f-b739-4be5-ac03-58e79f5f87de">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f6d33643-41ee-4c3b-9a5c-666dc64e6a49">
+    <AssemblyName>Siemens.SimaticIT.SystemData.DSG_SD.SDModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9bf63f01-bfb9-4949-b008-59cba6249427">
+    <AssemblyName>Siemens.SimaticIT.SystemData.DSG_SD.SDModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7d77a747-710e-43eb-b15a-a31632c31f39">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="15cf6c8a-d3e3-4560-9481-31406c454558">
+    <AssemblyName>Siemens.SimaticIT.SystemData.DSG_SD.SDModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b416d4f0-2b90-477e-b957-9cd56a2e0451">
+    <AssemblyName>Siemens.SimaticIT.SystemData.DSG_SD.SDModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="086a365d-fd70-4553-b985-0e54820d87b9">
+    <AssemblyName>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2281c528-0d25-4078-bd8d-bf10775f51a7">
+    <AssemblyName>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0ecb2308-66e9-4c24-9694-875f3dac41c2">
+    <AssemblyName>Siemens.SimaticIT.MasterData.PRM_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="785b9e97-c52e-4884-860e-30972c29a185">
+    <AssemblyName>Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4d4a31b6-1717-4818-ac80-1256389764c3">
+    <AssemblyName>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a39be893-be52-46da-a1dc-bc8fe25ca2ee">
+    <AssemblyName>Siemens.SimaticIT.MasterData.PRM_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="25a1dcc9-f88a-4ef1-859a-e88d5a9a16d3">
+    <AssemblyName>Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6538d6c1-5943-406a-b9aa-e54b48313d07">
+    <AssemblyName>Siemens.SimaticIT.Reference.Reference.RDPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c7f9cefc-cd4c-4597-8dd0-b788f546823a">
+    <AssemblyName>Siemens.SimaticIT.Reference.Reference.RDPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="912362e0-8c27-448d-8555-d555c585e408">
+    <AssemblyName>Siemens.SimaticIT.Reference.Reference.RDPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0dad8b9e-6e43-43be-b0c3-beeb3df5a14a">
+    <AssemblyName>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e0d74047-f05a-4e68-a04a-cab4a96fde1f">
+    <AssemblyName>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="06ba852f-bf87-4fe5-86ad-d0836dda9de6">
+    <AssemblyName>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f7b969da-a8b6-4613-998d-35da80e198ee">
+    <AssemblyName>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="5e747dbf-f6e3-4451-bd5f-1decec310f01">
+    <AssemblyName>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2420befb-3ff1-4fe0-827f-d1f69224e302">
+    <AssemblyName>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e88a7b92-dee2-4182-aff6-21c9906032d7">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2073937d-3f3d-4f4d-bd94-e2ffb6ac8530">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6d4f91e4-208b-47e2-bb6c-81aa36638b17">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a1319ded-d6b9-44a2-bfe9-c119f16028b5">
+    <AssemblyName>Siemens.SimaticIT.U4DM.WorkInstruction.DSWorkInstruction.WIPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0a22e064-e141-4afe-bba5-dd572a5303df">
+    <AssemblyName>Siemens.SimaticIT.U4DM.WorkInstruction.DSWorkInstruction.WIPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ff533ece-63e1-4cf6-a633-de217c908fef">
+    <AssemblyName>Siemens.SimaticIT.U4DM.WorkInstruction.DSWorkInstruction.WIPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a67de55c-7d51-4440-bf08-6b100720ed35">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_TASK_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="98e55802-0a74-48b9-9b42-8e0c289cf779">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_TASK_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d0b2ae12-d46d-4450-a89f-8b4aaa316f97">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_TASK_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="63ef275a-02b3-4380-8721-115d048f6d0a">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_TASK_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6676586b-9107-4431-aff7-2150b8dbced7">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0cc7e1fc-d2d6-4455-8b28-8b37efb20d39">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_TASK_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="eab3333f-d851-4e7e-bcd4-9cf935ca53d3">
+    <AssemblyName>Siemens.SimaticIT.MasterData.WI_TASK_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="76da1a1b-bcde-4c3e-a7da-3830fcc478a7">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_TASK_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="02c50044-6c7d-4ea3-a629-004b419bd818">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.WI_TASK_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="efe7f6ea-a517-467c-b755-dd8b0bb00087">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="8296c6d8-eed2-46ef-bfea-5f5f7f69cec9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="072f9838-b617-40aa-bd0b-4a54904ade00">
+    <AssemblyName>Siemens.SimaticIT.Material.Material.MTPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="73897e9b-9dbb-47f3-8be9-5fdc3622b56b">
+    <AssemblyName>Siemens.SimaticIT.Material.Material.MTPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6fff204d-60b1-4d27-b509-3bb37b0ee784">
+    <AssemblyName>Siemens.SimaticIT.Material.Material.MTPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="4f7a45b0-26e1-4c15-bd67-e8ad570ba15b">
+    <AssemblyName>Siemens.SimaticIT.U4DM.Material.DSMaterial.DSPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f5a63519-0786-4291-8eb9-c02324ad55cf">
+    <AssemblyName>Siemens.SimaticIT.U4DM.Material.DSMaterial.DSPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d9b5444b-e78e-480b-98cc-af22bd5aec76">
+    <AssemblyName>Siemens.SimaticIT.U4DM.Material.DSMaterial.DSPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f88b0651-8a8d-4461-91fe-1507da5cbbc8">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="12e0f3f4-5eed-4885-9abf-552a0e059502">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="cbd72489-27db-4ee2-b08c-92979bd561a3">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2600d155-8fd9-44a0-b66a-54757cdeac7a">
+    <AssemblyName>Siemens.SimaticIT.U4DM.BPFlow.DSBPFlow.DSPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9b911550-a671-406f-9893-d70d0c0a3527">
+    <AssemblyName>Siemens.SimaticIT.U4DM.BPFlow.DSBPFlow.DSPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ba020732-d47f-45a0-bb69-eb94dd9b7aa4">
+    <AssemblyName>Siemens.SimaticIT.U4DM.BPFlow.DSBPFlow.DSPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="96066157-e69c-4178-9947-b4a35ed1459e">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6bf1748f-8338-4633-b7c8-8170a9f03821">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a486831e-c895-4739-88e8-4320f529c8b0">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ALG_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c1d0c766-6e29-4170-8dd6-9c90bddf28df">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ALG_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="b64f143d-4afd-4b66-a9c2-ed9d3cd91503">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ALG_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0a73a82b-4f34-43a9-8ab1-47ce3f5cbf8d">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ALG_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a4570c1e-46aa-4944-9ca2-dfc7d3307561">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a35634ae-ae69-412d-af02-c8c5470e09cf">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ALG_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="6be351a0-402a-45af-94bc-0e96c3d2c0c5">
+    <AssemblyName>Siemens.SimaticIT.MasterData.ALG_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="389878e2-5415-4f31-92bf-14d8b774a959">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ALG_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="7e247610-a813-4458-854f-1a5a31df01df">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.ALG_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e287236f-2ae9-4326-9794-e19d530e86f1">
+    <AssemblyName>Siemens.SimaticIT.Signals.Signals.SNPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f4fd414c-1a13-4070-99f9-a236eac9f65c">
+    <AssemblyName>Siemens.SimaticIT.Signals.Signals.SNPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c56cb3d6-f8db-43eb-8011-f31a108121de">
+    <AssemblyName>Siemens.SimaticIT.MasterData.SGN_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="2cb5f704-dcb2-4bbb-977c-17b412f8d17f">
+    <AssemblyName>Siemens.SimaticIT.MasterData.SGN_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e91d024b-66ab-419a-a9fd-f0a0820e88b8">
+    <AssemblyName>Siemens.SimaticIT.Signals.Signals.SNPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="56371f85-697e-43f8-b440-de95a134c4d9">
+    <AssemblyName>Siemens.SimaticIT.MasterData.SGN_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3f6f6eea-edec-460c-b7f6-b79c2f44d54f">
+    <AssemblyName>Siemens.SimaticIT.MasterData.SGN_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="3b239add-92c3-45b8-b5f0-d50dd8a5ef6b">
+    <AssemblyName>Siemens.SimaticIT.Task.Task.TSPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="afba1523-cc22-492f-9423-0b557b7290f6">
+    <AssemblyName>Siemens.SimaticIT.Task.Task.TSPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d3153ca6-bb61-4bac-807f-d8580bfc3e40">
+    <AssemblyName>Siemens.SimaticIT.Task.Task.TSPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="89335c89-7ba2-43ce-9068-bbe738039c70">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="c6613756-e5fa-4b5c-a037-a408d7c0e45c">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="0f85a59c-3409-461e-9e2e-aa447587dba2">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="bb6362e5-a0ad-415a-b941-1042b62d9a3f">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="37a444ae-6cbd-4671-b4d6-6bf328dfeaf2">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="a814f8c4-3f99-45e1-b2dc-d1adda54bc0e">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="81a0d359-161a-4976-b0e4-6d67df435c5e">
+    <AssemblyName>Siemens.SimaticIT.AuditTrail.AuditTrail.ATPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="544a2abe-526b-4fb2-bb99-b8b7233425b1">
+    <AssemblyName>Siemens.SimaticIT.AuditTrail.AuditTrail.ATPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="618ac7e7-7b30-4e0f-b901-7989bbfb1e3b">
+    <AssemblyName>Siemens.SimaticIT.AuditTrail.AuditTrail.ATPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="90e68bf0-1c84-47ff-a61b-d3c1a103185e">
+    <AssemblyName>Siemens.SimaticIT.Label.Label.LBPOMModel.PublicModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="20dbf43e-4a11-4794-912f-772251e9e34c">
+    <AssemblyName>Siemens.SimaticIT.MasterData.LBM_MS.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e27544a5-3da6-4409-a94b-80e8e3402c4b">
+    <AssemblyName>Siemens.SimaticIT.MasterData.LBM_MS.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ecceef79-f138-4bec-8c88-c3c9521d6597">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.LBM_OP.OPModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ff9fabce-2c0d-4b0e-8afd-8a45ca35fc74">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.LBM_OP.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="23e3f182-8367-4a53-a9eb-c7505c34a2e5">
+    <AssemblyName>Siemens.SimaticIT.Label.Label.LBPOMModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="dbc1345f-3e92-4137-a60b-b37925501322">
+    <AssemblyName>Siemens.SimaticIT.MasterData.LBM_MS.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="1202a36b-a25c-4c0f-bab6-a7b11a099389">
+    <AssemblyName>Siemens.SimaticIT.MasterData.LBM_MS.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="d6a6c05c-6b39-4c5c-9766-14a937f43866">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.LBM_OP.OPModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="ee4b22dc-2adb-4ca9-b2db-804ff8065acf">
+    <AssemblyName>Siemens.SimaticIT.OperationalData.LBM_OP.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f4da4dac-4229-4bcc-826e-5ae956c5b448">
+    <AssemblyName>Siemens.SimaticIT.Label.Label.LBPOMModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="f5f94db7-d6ba-4792-996b-52c1da2901d4">
+    <AssemblyName>Siemens.SimaticIT.SystemData.Foundation.ReadingModel, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="e046f267-9dfb-4ffe-a5fc-b22e050199b8">
+    <AssemblyName>Siemens.SimaticIT.SystemData.Foundation.Types.ReadingModel, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9892d679-8089-4bbb-abbb-a418ee970140">
+    <AssemblyName>Siemens.SimaticIT.SystemData.Foundation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+  <DataModelAssembly Id="9b0a17a8-779c-4f4e-ba47-9551527984cd">
+    <AssemblyName>Siemens.SimaticIT.SystemData.Foundation.Types, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataModelAssembly>
+</Items>

@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <SysDatabaseInfo Id="3c2c10ff-2e83-498b-aec3-74aded79b088">
+    <DataSource>WIN-T0UB8U8353R</DataSource>
+    <DatabaseType>MSSQLServer</DatabaseType>
+    <InitialCatalog>SIT_UA_tmp</InitialCatalog>
+    <Schema></Schema>
+    <ConnectionTimeout>15000</ConnectionTimeout>
+    <CommandTimeout>30000</CommandTimeout>
+    <NumberOfRetries>50</NumberOfRetries>
+    <RetriesDelay>500</RetriesDelay>
+    <Name>TemporaryFileStore</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SysDatabaseInfo>
+  <SysDatabaseInfo Id="4636dc7a-3c6d-4d3b-a7e3-4f43cc93adeb">
+    <DataSource>WIN-T0UB8U8353R</DataSource>
+    <DatabaseType>MSSQLServer</DatabaseType>
+    <InitialCatalog>SIT_UA_sys</InitialCatalog>
+    <Schema></Schema>
+    <ConnectionTimeout>15000</ConnectionTimeout>
+    <CommandTimeout>30000</CommandTimeout>
+    <NumberOfRetries>50</NumberOfRetries>
+    <RetriesDelay>500</RetriesDelay>
+    <Name>SystemFileStore</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SysDatabaseInfo>
+  <SysDatabaseInfo Id="56e1658f-d06f-44d3-96eb-350b1b683327">
+    <DataSource>WIN-T0UB8U8353R</DataSource>
+    <DatabaseType>MSSQLServer</DatabaseType>
+    <InitialCatalog>SIT_UA_Eng</InitialCatalog>
+    <Schema></Schema>
+    <ConnectionTimeout>15000</ConnectionTimeout>
+    <CommandTimeout>90000</CommandTimeout>
+    <NumberOfRetries>50</NumberOfRetries>
+    <RetriesDelay>500</RetriesDelay>
+    <Name>EngineeringRepository</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SysDatabaseInfo>
+</Items>

@@ -1,0 +1,53 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using System.Threading.Tasks;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class CreateCriticalProceduresFromSAPHandlerShell 
+    {
+        /// <summary>
+        /// SAP集成关键工序（批量）
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns></returns>
+        [HandlerEntryPoint]
+        private CreateCriticalProceduresFromSAP.Response CreateCriticalProceduresFromSAPHandler(CreateCriticalProceduresFromSAP command)
+        {
+            var CurrentUser = platform.Principal.Identity;
+            try
+            {
+                var tasks = new List<Task<CreateCriticalProcedureFromSAP.Response>>();
+                foreach (var paramter in command.CriticalProcedureParameterTypes)
+                {
+                    var task = platform.SendCommand<CreateCriticalProcedureFromSAP, CreateCriticalProcedureFromSAP.Response>(new CreateCriticalProcedureFromSAP() { CriticalProcedureParameterType = paramter });
+                    tasks.Add(task);
+                }
+                Task.WaitAll(tasks.ToArray());
+
+                var task_failed = tasks.Where(o => o.Result.Succeeded == false).FirstOrDefault();
+
+                if (task_failed != null)
+                    throw new Exception("集成创建关键工序失败：" + task_failed.Result.Error.ErrorMessage);
+
+
+                //响应
+                return new CreateCriticalProceduresFromSAP.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new CreateCriticalProceduresFromSAP.Response { Error = new ExecutionError(-999, ex.Message) };
+            }
+        }
+    }
+}

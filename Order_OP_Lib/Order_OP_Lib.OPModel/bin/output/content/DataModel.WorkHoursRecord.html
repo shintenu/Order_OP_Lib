@@ -1,0 +1,107 @@
+<!doctype html>
+<html><head><title>WorkHoursRecord</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="WorkHoursRecord">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_DataModel.WorkHoursRecord">
+<meta name="udoc:page_type" content="Entity">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>WorkHoursRecord Entity</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>工时记录表</p>
+</section>
+<section name="Properties"><h3>Properties</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="FlowCardOperator_Name"><b>FlowCardOperator</b></td>
+<td id="FlowCardOperator_Type">String</td>
+<td id="FlowCardOperator_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="FlowCardOperator_Description">
+<p>操作者<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="WorkHours_Name"><b>WorkHours</b></td>
+<td id="WorkHours_Type">Decimal</td>
+<td id="WorkHours_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="WorkHours_Description"><p>工时</p>
+</td>
+</tr>
+<tr><td id="Year_Name"><b>Year</b></td>
+<td id="Year_Type">Int32</td>
+<td id="Year_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Year_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="Month_Name"><b>Month</b></td>
+<td id="Month_Type">Int32</td>
+<td id="Month_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Month_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="FlowCard_Name"><b>FlowCard</b></td>
+<td id="FlowCard_Type"><a class="documentation-search-link" href="?document=Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel&amp;dest=WorkOrder">WorkOrder</a>
+</td>
+<td id="FlowCard_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="FlowCard_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="TemporaryTaskManagement_Name"><b>TemporaryTaskManagement</b></td>
+<td id="TemporaryTaskManagement_Type"><a href="DataModel.TemporaryTaskManagement.html">TemporaryTaskManagement</a>
+</td>
+<td id="TemporaryTaskManagement_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="TemporaryTaskManagement_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="WorkOrderOperation_Name"><b>WorkOrderOperation</b></td>
+<td id="WorkOrderOperation_Type"><a class="documentation-search-link" href="?document=Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel&amp;dest=WorkOrderOperation">WorkOrderOperation</a>
+</td>
+<td id="WorkOrderOperation_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="WorkOrderOperation_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="WorkExceptionId_Name"><b>WorkExceptionId</b></td>
+<td id="WorkExceptionId_Type">Guid</td>
+<td id="WorkExceptionId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="WorkExceptionId_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="IsReview_Name"><b>IsReview</b></td>
+<td id="IsReview_Type">Boolean</td>
+<td id="IsReview_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="IsReview_Description">
+<p>-<br>Default: false </p>
+</td>
+</tr>
+</table>
+</section>
+<section name="Relationships"><aside><h3>Relationships</h3>
+<ul><li>One WorkOrder entity can be related to many WorkHoursRecord entities (cascade deletion).
+</li><li>One <a href=DataModel.TemporaryTaskManagement.html>TemporaryTaskManagement</a> entity can be related to many WorkHoursRecord entities (cascade deletion). Backward navigation is possible between these two entities through the TemporaryTaskManagement.<b>WorkHoursRecords</b> property.
+</li><li>One WorkOrderOperation entity can be related to many WorkHoursRecord entities (cascade deletion).
+</li></ul>
+</aside>
+</section>
+</body>
+</html>

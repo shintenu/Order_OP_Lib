@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <App Id="35a18261-489c-4482-a09b-3a064955866e">
+    <Version>01.04.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.System</Name>
+    <ShortName>System</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>System</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="8acdd03f-6dfa-40cf-869d-afd5196c45a9">
+    <Version>32.00.00</Version>
+    <Author>Siemens.SimaticIT.U4DM</Author>
+    <CompanyName>Siemens.SimaticIT.U4DM</CompanyName>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM</Name>
+    <ShortName>AppU4DM</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="4725895e-1a20-4388-aee1-bbd8ad9870da">
+    <Version>01.02.03</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.DataSegregation</Name>
+    <ShortName>DataSegregation</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>DataSegregation</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="bb8f3615-7cbe-4b30-ad7d-dcbd119f2d15">
+    <Version>02.01.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Label</Name>
+    <ShortName>Label</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="c7e26508-4170-4dd8-a1df-a514e3693233">
+    <Version>02.01.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.AuditTrail</Name>
+    <ShortName>AuditTrail</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>AuditTrail</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="862bf7ff-c656-491d-9491-ee523a2b3150">
+    <Version>05.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.BasicDataApp</Name>
+    <ShortName>BasicDataApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="f0d353f6-697f-41e6-9ec3-54009da5b864">
+    <Version>05.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp</Name>
+    <ShortName>EquipmentInfoApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="dfcf1725-e88e-4dbb-9f5c-831ace26fa75">
+    <Version>02.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.NotificationApp</Name>
+    <ShortName>NotificationApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="df7f0a0c-92a7-48cb-9d3f-e5e17fa5946a">
+    <Version>03.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.OutsourcingManageApp</Name>
+    <ShortName>OutsourcingManageApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="c0c59ede-5a36-4dca-8984-f7d39e311ca1">
+    <Version>01.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.ReportManageApp</Name>
+    <ShortName>ReportManageApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="b7d5e1e4-4412-4451-9f2c-9dd72b5aecb7">
+    <Version>02.01.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Personnel</Name>
+    <ShortName>Personnel</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="bcf469d2-be05-4b84-99fb-543994cec31d">
+    <Version>02.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp</Name>
+    <ShortName>WIPApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="4e668aad-331f-4b73-97dc-2af3f1328c6e">
+    <Version>03.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.FileInfoAPP</Name>
+    <ShortName>FileInfoAPP</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="4e35e4aa-dd70-4417-b9d9-1428f1121520">
+    <Version>04.01.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Reference</Name>
+    <ShortName>Reference</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="f0292201-c2c0-4846-846e-02a84eab76fc">
+    <Version>03.01.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Material</Name>
+    <ShortName>Material</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="d401e0ac-f25e-4fdd-a8ea-f9562571ae97">
+    <Version>05.00.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.BPFlow</Name>
+    <ShortName>BPFlow</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="51fe377c-df17-4416-9394-bd094fad4462">
+    <Version>04.00.02</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Signals</Name>
+    <ShortName>Signals</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="a26fec8c-6148-49b5-a52d-5056b07aa79e">
+    <Version>02.02.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Automation</Name>
+    <ShortName>Automation</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="96320383-ddb6-4869-a9a7-885fffb4ece1">
+    <Version>06.00.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Equipment</Name>
+    <ShortName>Equipment</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="33457bda-fdf2-4a92-94da-4f30aa1862ac">
+    <Version>04.00.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.WorkInstruction</Name>
+    <ShortName>WorkInstruction</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="c602e815-8871-4fd9-a86f-0ca974b8d491">
+    <Version>01.02.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.ApplicationLog</Name>
+    <ShortName>ApplicationLog</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="f18e96ef-d810-483d-a161-cf5357824e3d">
+    <Version>09.00.00</Version>
+    <Author>Siemens.SimaticIT</Author>
+    <CompanyName>Siemens.SimaticIT</CompanyName>
+    <Name>Siemens.SimaticIT.Task</Name>
+    <ShortName>Task</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="adcc0cdf-1e7d-4d90-b74b-439bae952a47">
+    <Version>01.01.00</Version>
+    <Author>Siemens.OpcenterEX.FN</Author>
+    <CompanyName>Siemens.OpcenterEX.FN</CompanyName>
+    <Name>Siemens.OpcenterEX.FN.Defect</Name>
+    <ShortName>Defect</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="4ac89ef4-5044-48bc-9b23-7515813c7d7e">
+    <Version>06.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp</Name>
+    <ShortName>OrderApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="aeb7e926-45f8-4294-8ef2-fe658ea53b0f">
+    <Version>04.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp</Name>
+    <ShortName>ProductionProcessApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+  <App Id="d676af72-2493-41fd-977b-5f0642f6f34e">
+    <Version>01.00.00</Version>
+    <Author>Xunsheng.Mom.ZMKG</Author>
+    <CompanyName>Xunsheng.Mom.ZMKG</CompanyName>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp</Name>
+    <ShortName>WorkExceptionApp</ShortName>
+    <Solution>670ccbdd-a9af-ea11-8427-000c29b311d9</Solution>
+    <SystemAppLabel>Undefined</SystemAppLabel>
+    <IsSystemEntity>false</IsSystemEntity>
+  </App>
+</Items>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Solution Id="670ccbdd-a9af-ea11-8427-000c29b311d9">
+    <Version>01.00</Version>
+    <Build>177</Build>
+    <Name>U4DM</Name>
+    <IsDataSegregationEnabled>true</IsDataSegregationEnabled>
+    <IsSystemEntity>false</IsSystemEntity>
+  </Solution>
+</Items>

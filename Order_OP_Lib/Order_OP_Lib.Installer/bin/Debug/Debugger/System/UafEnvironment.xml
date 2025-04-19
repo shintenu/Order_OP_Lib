@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <UafEnvironment Id="8fb50134-12e0-4486-83bd-9eb9f5574946">
+    <Type>StandAlone</Type>
+    <Name>UA Environment</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </UafEnvironment>
+</Items>

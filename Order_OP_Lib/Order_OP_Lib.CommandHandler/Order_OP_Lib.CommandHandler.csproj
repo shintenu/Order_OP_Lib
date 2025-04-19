@@ -1,0 +1,993 @@
+﻿<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5AA10AAB-F6E4-42B0-8D81-8C6EC5BD604A}</ProjectGuid>
+    <ProjectTypeGuids>{59ED0FD4-15A5-47D7-821B-139455AEDEF4};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Xunsheng.Mom.ZMKG.Order_OP_Lib.CommandHandler</RootNamespace>
+    <AssemblyName>Xunsheng.Mom.ZMKG.Order_OP_Lib.CommandHandler</AssemblyName>
+    <Name>Order_OP_Lib.CommandHandler</Name>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FunctionalBlockType>Library</FunctionalBlockType>
+    <FunctionalBlockVersion>06.00.00</FunctionalBlockVersion>
+    <FunctionalBlockName>Order_OP_Lib</FunctionalBlockName>
+    <FunctionalBlockPrefix>Xunsheng.Mom.ZMKG</FunctionalBlockPrefix>
+    <SitPlatformVersion>3.2</SitPlatformVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <StartAction>Program</StartAction>
+    <StartProgram>$(SITUnifiedVSToolingPlatformBin)\Worker.exe</StartProgram>
+    <StartArguments>/name:"%COMPUTERNAME%.Default WorkerRoleDefinition (x64).0" /debug:true /debugPath:"$(SolutionDir)$(SolutionName)\$(SolutionName).Installer\bin\Debug"  /debugPathFile:"$(SolutionDir)$(SolutionName)Paths.xml" /registryPath:"$(SolutionDir)$(SolutionName)\$(SolutionName).Installer\bin\Debug\Debugger"</StartArguments>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.OpcenterEX.FN.DEF_MS_01.00.01\model\bin\Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.OpcenterEX.FN.DEF_MS_01.00.01\model\bin\Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.OpcenterEX.FN.DEF_MS_01.00.01\model\bin\Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.OpcenterEX.FN.DEF_MS_01.00.01\model\bin\Siemens.OpcenterEX.FN.MasterData.DEF_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ATN_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ATN_MS_02.02.00\model\bin\Siemens.SimaticIT.MasterData.ATN_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ATN_MS_02.02.00\model\bin\Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ATN_MS_02.02.00\model\bin\Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ATN_MS_02.02.00\model\bin\Siemens.SimaticIT.MasterData.ATN_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.BPF_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.BPF_MS_03.00.02\model\bin\Siemens.SimaticIT.MasterData.BPF_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.BPF_MS_03.00.02\model\bin\Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.BPF_MS_03.00.02\model\bin\Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.BPF_MS_03.00.02\model\bin\Siemens.SimaticIT.MasterData.BPF_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.CHR_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_MS_02.00.01\model\bin\Siemens.SimaticIT.MasterData.CHR_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_MS_02.00.01\model\bin\Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_MS_02.00.01\model\bin\Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_MS_02.00.01\model\bin\Siemens.SimaticIT.MasterData.CHR_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.EQU_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_MS_05.00.02\model\bin\Siemens.SimaticIT.MasterData.EQU_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_MS_05.00.02\model\bin\Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_MS_05.00.02\model\bin\Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_MS_05.00.02\model\bin\Siemens.SimaticIT.MasterData.EQU_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ES_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.ES_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.ES_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.FB_MS_BOM_32.00.00\model\bin\Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.FB_MS_BOM_32.00.00\model\bin\Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.FB_MS_BOM_32.00.00\model\bin\Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.FB_MS_BOM_32.00.00\model\bin\Siemens.SimaticIT.MasterData.FB_MS_BOM.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MatTool.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MatTool_32.00.00\model\bin\Siemens.SimaticIT.MasterData.MatTool.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MatTool.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MatTool_32.00.00\model\bin\Siemens.SimaticIT.MasterData.MatTool.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MatTool.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MatTool_32.00.00\model\bin\Siemens.SimaticIT.MasterData.MatTool.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MatTool.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MatTool_32.00.00\model\bin\Siemens.SimaticIT.MasterData.MatTool.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MAT_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.MAT_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.OPCUAConnect_MS_01.02.00\model\bin\Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.OPCUAConnect_MS_01.02.00\model\bin\Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.OPCUAConnect_MS_01.02.00\model\bin\Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.OPCUAConnect_MS_01.02.00\model\bin\Siemens.SimaticIT.MasterData.OPCUAConnect_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.PRM_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.PRM_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.PRM_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.PRM_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.PRM_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.PRM_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.PRM_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.TSK_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.TSK_MS_06.00.02\model\bin\Siemens.SimaticIT.MasterData.TSK_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.TSK_MS_06.00.02\model\bin\Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.TSK_MS_06.00.02\model\bin\Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.TSK_MS_06.00.02\model\bin\Siemens.SimaticIT.MasterData.TSK_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.WI_MS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.WI_MS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_MS_02.00.02\model\bin\Siemens.SimaticIT.MasterData.WI_MS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.CHR_OP_03.00.00\model\bin\Siemens.SimaticIT.OperationalData.CHR_OP.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.EQU_OP_05.01.00\model\bin\Siemens.SimaticIT.OperationalData.EQU_OP.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.MAT_OP_03.01.00\model\bin\Siemens.SimaticIT.OperationalData.MAT_OP.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.WI_OP_02.01.00\model\bin\Siemens.SimaticIT.OperationalData.WI_OP.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UDM_RF_04.00.02\model\bin\Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UDM_RF_04.00.02\model\bin\Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UDM_RF_04.00.02\model\bin\Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UDM_RF_04.00.02\model\bin\Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.ES_SD.SDModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_SD_02.00.02\model\bin\Siemens.SimaticIT.SystemData.ES_SD.SDModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_SD_02.00.02\model\bin\Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_SD_02.00.02\model\bin\Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.ES_SD_02.00.02\model\bin\Siemens.SimaticIT.SystemData.ES_SD.SDModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_COMMON_BIN_32.00.00\model\bin\Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_COMMON_BIN_32.00.00\model\bin\Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_COMMON_BIN_32.00.00\model\bin\Siemens.SimaticIT.U4DM.CommonBin.FB_COMMON_BIN.CMModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AGWInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AGWInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AGWInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AGWInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AMMS_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AMMS_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AMMS_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_AMMS_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_AMMS.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_BOP_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_BOP_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_BOP_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_BOP_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_BOP.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_CERT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_CERT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_CERT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_CERT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_CERT.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_IPL_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_IPL_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_IPL_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_IPL_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_ITLK_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_ITLK_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_ITLK_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_MS_ITLK_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MasterData.FB_MS_ITLK.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.T4EAInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.T4EAInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.T4EAInt_32.00.00\model\bin\Siemens.SimaticIT.U4DM.MsExt.T4EAInt.OEModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.IdGenerate_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.IdGenerate.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.Runtime_32.00.00\model\bin\Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_PluginBase_32.00.00\model\bin\Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_PluginBase_32.00.00\model\bin\Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_PluginBase_32.00.00\model\bin\Siemens.SimaticIT.U4DM.PluginBase.FB_PluginBase.PBModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.RD.FB.ConfigKey_32.00.00\model\bin\Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.RD.FB.ConfigKey_32.00.00\model\bin\Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.RD.FB.ConfigKey_32.00.00\model\bin\Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.RD.FB.ConfigKey_32.00.00\model\bin\Siemens.SimaticIT.U4DM.RD.FB.ReferenceData.ConfigKey.RFModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_RD_SERV_32.00.00\model\bin\Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_RD_SERV_32.00.00\model\bin\Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_RD_SERV_32.00.00\model\bin\Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.U4DM.FB_RD_SERV_32.00.00\model\bin\Siemens.SimaticIT.U4DM.ReferenceData.FB_RD_SERV.RFModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_MS_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_MS_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_MS_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_MS_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.MasterData.FB_MS_MAT.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Commands">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Commands.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Siemens.SimaticIT.UADM.FB_OP_MAT_32.00.00\model\bin\Siemens.SimaticIT.UADM.OperationalData.FB_OP_MAT.OPModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Siemens.SimaticIT.SystemData.Foundation">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIT.SystemData.Foundation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.Foundation.Types">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIT.SystemData.Foundation.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.Foundation.ProjectionModel">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIT.SystemData.Foundation.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.Foundation.ReadingModel">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIT.SystemData.Foundation.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.Foundation.Types.ReadingModel">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIT.SystemData.Foundation.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Siemens.SimaticIT.SystemData.Foundation.Types.ProjectionModel">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIT.SystemData.Foundation.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SimaticIT.Unified">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\SimaticIT.Unified.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SimaticIT.Unified.Common">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\SimaticIT.Unified.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SimaticIT.Handler">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\SimaticIT.Handler.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SimaticIT.DataModel">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\SimaticIT.DataModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SimaticIT.SDK.Diagnostics">
+      <HintPath>$(SITUnifiedVSToolingPlatformBin)\SimaticIT.SDK.Diagnostics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.MasterData.BasicData_Ext_MS_Lib.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Xunsheng.Mom.ZMKG.BasicData_Ext_MS_Lib_01.00.00\model\bin\Xunsheng.Mom.ZMKG.MasterData.BasicData_Ext_MS_Lib.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Xunsheng.Mom.ZMKG.FileInfo_MS_Lib_02.00.00\model\bin\Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types">
+      <HintPath>..\..\SimaticITPackages\Xunsheng.Mom.ZMKG.FileInfo_MS_Lib_02.00.00\model\bin\Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Xunsheng.Mom.ZMKG.FileInfo_MS_Lib_02.00.00\model\bin\Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types.ReadingModel">
+      <HintPath>..\..\SimaticITPackages\Xunsheng.Mom.ZMKG.FileInfo_MS_Lib_02.00.00\model\bin\Xunsheng.Mom.ZMKG.MasterData.FileInfo_MS_Lib.MSModel.Types.ReadingModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.MasterData.Warehouse_MS_Lib.MSModel.ProjectionModel">
+      <HintPath>..\..\SimaticITPackages\Xunsheng.Mom.ZMKG.Warehouse_MS_Lib_02.00.00\model\bin\Xunsheng.Mom.ZMKG.MasterData.Warehouse_MS_Lib.MSModel.ProjectionModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.dll</HintPath>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.dll</HintPath>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.ProjectionModel, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.ProjectionModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ProjectionModel, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ProjectionModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Order_OP_Lib.OPModel\bin\Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ReadingModel.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AbortFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AbortFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AbortFlowCard_MultiHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AbortFlowCard_MultiHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotPlanWorkOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotPlanWorkOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotProductionOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotProductionOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotProductionOrderToFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotProductionOrderToFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotWorkHoursByWorkOrderIdsHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotWorkHoursByWorkOrderIdsHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotWorkHoursRecordHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotWorkHoursRecordHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotWorkHoursRecord_MultiHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AllotWorkHoursRecord_MultiHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AnalyzePDM_NoHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\AnalyzePDM_NoHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ChangeFlowCardStatusToEditHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ChangeFlowCardStatusToEditHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ChangeFlowCardStatusToEdit_MultiHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ChangeFlowCardStatusToEdit_MultiHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ConfirmWorkOrderAsFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ConfirmWorkOrderAsFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateBillOfComponentFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateBillOfComponentFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateBillOfComponentHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateBillOfComponentHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateBillOfComponentsFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateBillOfComponentsFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateCriticalProcedureFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateCriticalProcedureFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateCriticalProcedureHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateCriticalProcedureHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateCriticalProceduresFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateCriticalProceduresFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateFlowCardsForReWorkHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateFlowCardsForReWorkHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateFlowCardsHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateFlowCardsHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreatePlanWorkOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreatePlanWorkOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateProductionOrderFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateProductionOrderFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateProductionOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateProductionOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateProductionOrderTypeHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateProductionOrderTypeHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateSerialNumberInfoFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateSerialNumberInfoFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateSerialNumberInfoHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateSerialNumberInfoHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateSerialNumberInfosFromSAPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateSerialNumberInfosFromSAPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateTemporaryTaskManagementHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateTemporaryTaskManagementHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateWorkOrderAsFlowCardFromProcessHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateWorkOrderAsFlowCardFromProcessHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateWorkOrderAsFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateWorkOrderAsFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateWorkOrderAsFlowCardsFromAsPlannedBOPHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\CreateWorkOrderAsFlowCardsFromAsPlannedBOPHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteBillOfComponentHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteBillOfComponentHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteCriticalProcedureHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteCriticalProcedureHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteFlowCard_MultiHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteFlowCard_MultiHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeletePlanWorkOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeletePlanWorkOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteProductionOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteProductionOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteProductionOrderTypeHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteProductionOrderTypeHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteSerialNumberInfoHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteSerialNumberInfoHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteTemporaryTaskManagementHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteTemporaryTaskManagementHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteWorkHoursRecordHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteWorkHoursRecordHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteWorkOrderAsFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\DeleteWorkOrderAsFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\EditWorkOrderAsFlowCardAfterUploadFileHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\EditWorkOrderAsFlowCardAfterUploadFileHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\EditWorkOrderAsFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\EditWorkOrderAsFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ReleaseFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ReleaseFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ReleaseFlowCard_MultiHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\ReleaseFlowCard_MultiHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\SettledTemporaryTaskManagementHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\SettledTemporaryTaskManagementHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateBillOfComponentHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateBillOfComponentHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateCriticalProcedureHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateCriticalProcedureHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdatePlanWorkOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdatePlanWorkOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateProductionOrderHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateProductionOrderHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateProductionOrderTypeHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateProductionOrderTypeHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateSerialNumberInfoHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateSerialNumberInfoHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateTemporaryTaskManagementHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateTemporaryTaskManagementHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateWorkhourToFlowCardHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\Commands\UpdateWorkhourToFlowCardHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\MyUtility\CommandHelper.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\MyUtility\NumberHelper.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AbortFlowCard\AbortFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AbortFlowCard\AbortFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotPlanWorkOrder\AllotPlanWorkOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotPlanWorkOrder\AllotPlanWorkOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotProductionOrderToFlowCard\AllotProductionOrderToFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotProductionOrderToFlowCard\AllotProductionOrderToFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotProductionOrder\AllotProductionOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotProductionOrder\AllotProductionOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotWorkHoursRecord\AllotWorkHoursRecordPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotWorkHoursRecord\AllotWorkHoursRecordPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotWorkHoursRecord_Multi\AllotWorkHoursRecord_MultiPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\AllotWorkHoursRecord_Multi\AllotWorkHoursRecord_MultiPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ChangeFlowCardStatusToEdit\ChangeFlowCardStatusToEditPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ChangeFlowCardStatusToEdit\ChangeFlowCardStatusToEditPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ConfirmWorkOrderAsFlowCard\ConfirmWorkOrderAsFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ConfirmWorkOrderAsFlowCard\ConfirmWorkOrderAsFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateBillOfComponent\CreateBillOfComponentPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateBillOfComponent\CreateBillOfComponentPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateCriticalProcedure\CreateCriticalProcedurePreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateCriticalProcedure\CreateCriticalProcedurePreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateFlowCardsForReWork\CreateFlowCardsForReWorkPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateFlowCardsForReWork\CreateFlowCardsForReWorkPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateFlowCards\CreateFlowCardsPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateFlowCards\CreateFlowCardsPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreatePlanWorkOrder\CreatePlanWorkOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreatePlanWorkOrder\CreatePlanWorkOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateProductionOrderType\CreateProductionOrderTypePreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateProductionOrderType\CreateProductionOrderTypePreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateProductionOrder\CreateProductionOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateProductionOrder\CreateProductionOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateReworkOrder\CreateReworkOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateReworkOrder\CreateReworkOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateSerialNumberInfo\CreateSerialNumberInfoPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateSerialNumberInfo\CreateSerialNumberInfoPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateTemporaryTaskManagement\CreateTemporaryTaskManagementPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateTemporaryTaskManagement\CreateTemporaryTaskManagementPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateWorkOrderAsFlowCardFromProcess\CreateWorkOrderAsFlowCardFromProcessPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateWorkOrderAsFlowCardFromProcess\CreateWorkOrderAsFlowCardFromProcessPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateWorkOrderAsFlowCardsFromAsPlannedBOP\CreateWorkOrderAsFlowCardsFromAsPlannedBOPPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateWorkOrderAsFlowCardsFromAsPlannedBOP\CreateWorkOrderAsFlowCardsFromAsPlannedBOPPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateWorkOrderAsFlowCard\CreateWorkOrderAsFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\CreateWorkOrderAsFlowCard\CreateWorkOrderAsFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteBillOfComponent\DeleteBillOfComponentPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteBillOfComponent\DeleteBillOfComponentPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteCriticalProcedure\DeleteCriticalProcedurePreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteCriticalProcedure\DeleteCriticalProcedurePreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteFlowCard\DeleteFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteFlowCard\DeleteFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeletePlanWorkOrder\DeletePlanWorkOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeletePlanWorkOrder\DeletePlanWorkOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteProductionOrderType\DeleteProductionOrderTypePreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteProductionOrderType\DeleteProductionOrderTypePreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteProductionOrder\DeleteProductionOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteProductionOrder\DeleteProductionOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteSerialNumberInfo\DeleteSerialNumberInfoPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteSerialNumberInfo\DeleteSerialNumberInfoPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteTemporaryTaskManagement\DeleteTemporaryTaskManagementPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteTemporaryTaskManagement\DeleteTemporaryTaskManagementPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteWorkHoursRecord\DeleteWorkHoursRecordPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteWorkHoursRecord\DeleteWorkHoursRecordPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteWorkOrderAsFlowCard\DeleteWorkOrderAsFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\DeleteWorkOrderAsFlowCard\DeleteWorkOrderAsFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\EditWorkOrderAsFlowCard\EditWorkOrderAsFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\EditWorkOrderAsFlowCard\EditWorkOrderAsFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ReleaseFlowCard\ReleaseFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ReleaseFlowCard\ReleaseFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ReleaseFlowCard_Multi\ReleaseFlowCard_MultiPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\ReleaseFlowCard_Multi\ReleaseFlowCard_MultiPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\SettledTemporaryTaskManagement\SettledTemporaryTaskManagementPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\SettledTemporaryTaskManagement\SettledTemporaryTaskManagementPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateBillOfComponent\UpdateBillOfComponentPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateBillOfComponent\UpdateBillOfComponentPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateCriticalProcedure\UpdateCriticalProcedurePreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateCriticalProcedure\UpdateCriticalProcedurePreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdatePlanWorkOrder\UpdatePlanWorkOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdatePlanWorkOrder\UpdatePlanWorkOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateProductionOrderType\UpdateProductionOrderTypePreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateProductionOrderType\UpdateProductionOrderTypePreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateProductionOrder\UpdateProductionOrderPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateProductionOrder\UpdateProductionOrderPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateSerialNumberInfo\UpdateSerialNumberInfoPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateSerialNumberInfo\UpdateSerialNumberInfoPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateTemporaryTaskManagement\UpdateTemporaryTaskManagementPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateTemporaryTaskManagement\UpdateTemporaryTaskManagementPreCheckHandlerExecution.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateWorkhourToFlowCard\UpdateWorkhourToFlowCardPreCheckHandler.cs" />
+    <Compile Include="Order_OP_Lib.OPModel\PreChecks\UpdateWorkhourToFlowCard\UpdateWorkhourToFlowCardPreCheckHandlerExecution.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CommandHandler.coutput">
+      <Visible>false</Visible>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeCompile">
+  </Target>
+  <Target Name="AfterCompile">
+  </Target>
+  -->
+</Project>

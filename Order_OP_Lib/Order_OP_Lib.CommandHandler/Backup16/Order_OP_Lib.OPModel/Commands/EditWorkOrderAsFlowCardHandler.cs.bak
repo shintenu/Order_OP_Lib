@@ -1,0 +1,93 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using Siemens.SimaticIT.SDK.Diagnostics.Tracing;
+using Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Commands;
+using Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.DataModel;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class EditWorkOrderAsFlowCardHandlerShell
+    {
+        /// <summary>
+        /// This is the handler the MES engineer should write
+        /// This is the ENTRY POINT for the user in VS IDE
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns></returns>
+        [HandlerEntryPoint]
+        private EditWorkOrderAsFlowCard.Response EditWorkOrderAsFlowCardHandler(EditWorkOrderAsFlowCard command)
+        {
+            ITracer tracer = platform.Tracer;
+            try
+            {
+                var CurrentUser = platform.Principal.Identity;
+
+                var editWorkOrderInstance = new EditWorkOrder
+                {
+                    //ActualStartTime = command.ActualStartTime,
+                    //DueDate = command.DueDate,
+                    //FinalMaterialId = command.FinalMaterialId,
+                    //Notes = command.Notes,
+                    //Plant = command.Plant,
+                    NId = command.NId,
+                    Name = command.Name,
+                    ParentBatch = command.ParentBatch,
+                    ProductionTypeNId = command.ProductionTypeNId,
+                    ERPOrder = command.ERPOrder,
+                    BatchId = command.BatchId,
+                    Priority = command.Priority,
+                    PlannedTargetQuantity = command.PlannedTargetQuantity,
+                    Id = command.Id,
+                    EstimatedEndTime = command.EstimatedEndTime,
+                    EstimatedStartTime = command.EstimatedStartTime,
+                    InitialQuantity = command.InitialQuantity,
+                    ActualEndTime = command.ActualEndTime
+                };
+
+                var resp = platform.CallCommand<EditWorkOrder, EditWorkOrder.Response>(editWorkOrderInstance);
+                if (!resp.Succeeded)
+                    throw new Exception("调用平台更新工作订单失败！" + resp.Error.ErrorMessage);
+                var wo = platform.Query<IWorkOrder>().Include("Facets").SingleOrDefault(x => x.Id == command.Id);
+                
+                var readFacet = wo.Facets.OfType<IFlowCardFct>().SingleOrDefault();
+
+                if (readFacet == null)
+                {
+                    var createFlowCardFct = platform.Create<IFlowCardFct>();
+
+                    createFlowCardFct.TeamNId = command.TeamNId;
+                    createFlowCardFct.PlanWorkOrderId = command.PlanWorkOrderId;
+
+                    wo.Facets.Add(createFlowCardFct);
+                }
+                else
+                {
+                    readFacet.TeamNId = command.TeamNId;
+                    readFacet.PlanWorkOrderId = command.PlanWorkOrderId;
+                }
+
+
+                platform.Submit(wo);
+
+
+                //响应
+                return new EditWorkOrderAsFlowCard.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new EditWorkOrderAsFlowCard.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}

@@ -1,0 +1,1661 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <FunctionRight Id="1ba0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>1ea0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>21a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>35a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>ebe7c09c-c5a4-4064-83b9-7f4353721df0</Id>
+    </FunctionRights>
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1aa0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_invoke_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="1ea0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>36a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>39a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>f0e5c594-b2f8-4ed8-a337-9b7b30486997</Id>
+      <Id>83361ad9-581a-4acd-977d-991f40fdfb1e</Id>
+      <Id>116fdade-bedf-4b70-878f-09119ec3eb23</Id>
+      <Id>58eedbea-cb9e-416f-99d9-84476e08f415</Id>
+      <Id>6d77e605-918b-410b-8dbf-f27510e1ab9f</Id>
+      <Id>6e910d98-d4ac-49ff-a9ca-f953f94e355e</Id>
+      <Id>f62fd7fa-7ddc-4ba3-94da-c297a92ea341</Id>
+      <Id>a191e6e9-bfdd-4c37-b1f3-29d43ddac85b</Id>
+      <Id>91b14fba-589a-403a-b314-bceec8e13651</Id>
+      <Id>960a81f1-810e-4ab2-a86c-77abd5c41202</Id>
+      <Id>9519acfb-c75e-47bf-93c3-0433df95ddfa</Id>
+      <Id>d4277d45-1a19-4e5e-aad1-04b08e6f91ec</Id>
+      <Id>7642f9d6-141f-4fe4-8267-e14565287a37</Id>
+      <Id>f63dd644-e2f3-445d-bb86-6b9828b30bce</Id>
+      <Id>075e9e06-969d-4ac4-b63f-98378edce96f</Id>
+      <Id>47906904-fa51-4a09-81fb-01498ecc4cc3</Id>
+      <Id>563d1df6-d7f0-4ca5-840e-fc2153e27d42</Id>
+      <Id>9e78ff32-f052-48c1-bec5-106277a4852e</Id>
+      <Id>9e436816-be6c-4b52-974a-a9a89b75aa02</Id>
+      <Id>1cf87813-63ca-4237-8aaf-be89c6ff7250</Id>
+      <Id>dccd1a8c-4eb2-4106-a168-49a03f54347c</Id>
+      <Id>0114049a-afb3-4967-a025-1b87387dff6e</Id>
+      <Id>4c5f444c-9553-47b2-884d-289051106be4</Id>
+      <Id>f75c8c36-ffa3-45b0-a7b5-b56e8ef39659</Id>
+      <Id>01b62586-e949-4703-89ec-7e4c0ac2b419</Id>
+      <Id>12698855-88aa-4790-b82a-a1f79e1d1956</Id>
+      <Id>1bedd957-574f-4e11-9893-8da88ec4562b</Id>
+      <Id>556b5e1b-bb0f-49a0-9597-679bdbda5b77</Id>
+      <Id>08102481-f8cf-4e03-ad96-e37452b6ddc6</Id>
+      <Id>c1dc5f3a-26fa-49e0-bb41-72c4c2f8a55d</Id>
+      <Id>32698671-a78e-48e5-a417-4db3fd448641</Id>
+      <Id>cd0e7443-44c1-4384-af13-85c68146c7ba</Id>
+      <Id>13511c59-7460-4fa5-970f-69e26ffaff9c</Id>
+      <Id>f03dc29b-90ad-4848-8470-fc70e52e79a9</Id>
+      <Id>8a3d80a9-0b0f-4fda-ab54-f3eb9737d0c8</Id>
+      <Id>641e12d0-40d7-447c-88c2-1d8a275d2f12</Id>
+      <Id>3d83e1b8-1462-4e32-b268-612ea66e7a96</Id>
+      <Id>8edc0587-e61f-4710-a72c-711e2f2329bb</Id>
+      <Id>caea5ccd-3ba1-4493-b76b-3330e865baad</Id>
+      <Id>30c7012f-ae65-466e-816f-b4eefaa7ed57</Id>
+      <Id>d68ccf06-bc50-4fe3-8fc9-08a86adc3000</Id>
+      <Id>2eaf4b5d-5d6c-4feb-aafd-1e7a2ffaae23</Id>
+      <Id>2dbf497b-dd97-4ef2-9770-af0e9a4cee5c</Id>
+      <Id>a5765549-8ebf-41c0-b3c8-9ecb40050c82</Id>
+      <Id>13734fb1-d233-4747-8e16-6766a7a12980</Id>
+      <Id>78b6cb9d-37e7-4daa-b1bd-b172279d9434</Id>
+      <Id>84395489-9a65-4fd4-bcc8-92189dc981ac</Id>
+      <Id>c324a39e-5e4e-40e1-adde-dbc8e70d0e20</Id>
+      <Id>3e266001-7086-4753-9b11-cbb2ba1ddb20</Id>
+      <Id>1b978e8a-2325-4000-9e6f-a94f1d58e5c2</Id>
+      <Id>c95e2525-5b48-480b-923f-ec50486ca22c</Id>
+      <Id>fbf9cfd4-2eca-4ac0-b3cd-d13972b43d77</Id>
+      <Id>c6249692-9ada-4ce2-a49d-153e82e67035</Id>
+      <Id>2cf8c646-e8f2-4140-a6ff-b910f17cd60d</Id>
+      <Id>3fbd8dd2-08bd-4d0c-922f-5411b6425ed7</Id>
+      <Id>a6b10c94-42cb-44fc-b3f0-f2d72c305a3e</Id>
+      <Id>f59eea99-798c-4e70-8680-5358fbe86e4c</Id>
+      <Id>226c8fe1-985a-47dd-a1f6-8b638e741d8b</Id>
+      <Id>a0cde3a9-84d7-4025-8091-f11ec9ae5acb</Id>
+      <Id>413db923-a122-4237-b323-171c0d2b4b97</Id>
+      <Id>45434873-b914-4ae9-b542-96bc12bd3116</Id>
+      <Id>0f820357-4559-436f-bbda-a01dba24d2d6</Id>
+      <Id>f0de0955-a9a4-4bf0-908a-fc7594766929</Id>
+      <Id>3f7ff351-a8ab-4c48-8ad4-6e8f245e5f5b</Id>
+      <Id>8041bf9e-2b5f-4f17-814a-87a1dcec00e6</Id>
+      <Id>d8691696-f37b-4543-8346-eac422818e50</Id>
+      <Id>29cb9435-5e00-4f24-b9b8-4a973e1cde11</Id>
+      <Id>223d0f32-40b0-46b8-863c-14f923bef4a1</Id>
+      <Id>7606babc-a8b3-4c7a-9117-695038486db8</Id>
+      <Id>a0381389-371c-4f54-9eef-92648b2982a1</Id>
+      <Id>b78987aa-ef61-4036-9662-220eeb25039a</Id>
+      <Id>27fe65fd-87fa-4ae5-a30d-3e21000a3dd3</Id>
+      <Id>fb6b5460-b74c-4a05-bd8c-8b65720ffe5b</Id>
+      <Id>e3d6c34d-f1a5-46bd-85e4-2936221cb3db</Id>
+      <Id>466d5df2-8e88-4bd4-8f26-31a8d1d83bff</Id>
+      <Id>0ae45b31-75ff-4327-97be-9f6f69145c5d</Id>
+      <Id>a440bd45-0c95-4110-ae77-621fa7739862</Id>
+      <Id>1fbe5eec-8efc-42b2-9524-45f4367f5917</Id>
+      <Id>67f2f0e5-d754-4a30-9094-b7fe5245add8</Id>
+      <Id>377a72e4-dd2b-4023-a649-0b004a1fb4a8</Id>
+      <Id>dc92d718-4fb5-4d1c-970e-88d8eda8e79b</Id>
+      <Id>815a9269-fb42-43a8-858f-60cd98276c77</Id>
+      <Id>51bea465-512a-4de1-b494-ef9801f68887</Id>
+      <Id>321c0ecc-6d64-4206-b56b-880f14fc39d9</Id>
+      <Id>58fb6d59-b067-4939-b404-bf3c4d3d0370</Id>
+      <Id>b3eef6e3-23d0-4893-abb0-b7ec7dac428e</Id>
+      <Id>43d53420-9e40-4efc-a62f-1a74ebb44520</Id>
+      <Id>d385d023-66a4-47bc-82c2-9bfed001b8fa</Id>
+      <Id>439bb0b8-60f2-4b6d-8bb8-c7fd9911890e</Id>
+      <Id>619ea1b6-5954-4bf4-bbb8-1d3356885a3d</Id>
+      <Id>9279748c-629a-481b-a051-1d0f41ed7ccc</Id>
+      <Id>8345dd28-edad-45b3-aa68-0794359a3d00</Id>
+      <Id>2a9fdaea-05d0-46b2-a201-822209d8e3e5</Id>
+      <Id>315abc7f-3f5b-4940-9521-dfa9c04cb518</Id>
+      <Id>ddc245f9-7112-4e9a-992d-954900ba455c</Id>
+      <Id>ad4a4005-081c-4343-a61e-1ff68e1ba581</Id>
+      <Id>9e3b49c4-9dd2-4c06-9ff4-c6d8abbd7610</Id>
+      <Id>39fdff14-cffd-4cd8-977b-f094a01192af</Id>
+      <Id>e2a17e03-af5b-416d-bc87-516e30883e16</Id>
+      <Id>28f93dcd-e683-40b4-8a53-d9fd1de9c90a</Id>
+      <Id>6be29ea8-7d06-4152-82c2-bc4b90bef0b0</Id>
+      <Id>2fb6e5c4-5a61-4d3f-9ba7-6785a0f847c4</Id>
+      <Id>15c8e0db-9b90-44ad-b74e-184a17fff6d8</Id>
+      <Id>87acaee7-c371-4805-926c-5ae23ee7e33b</Id>
+      <Id>fafd84e4-b3f0-4462-9b96-80eb51e1dfa0</Id>
+      <Id>ea03c4e2-4116-41e4-a7b6-d48dbe27b337</Id>
+      <Id>bffc8470-677a-40ba-8ec0-bb6d39f6841e</Id>
+      <Id>6f3c00e2-c16e-4650-af15-9c53a341c158</Id>
+      <Id>35fdd3fa-58dd-4a7e-99a9-bbf452af789d</Id>
+      <Id>80e3c5fa-3c8d-409f-a96d-bf18fa2ec319</Id>
+      <Id>4c5c7658-bae3-48a6-9589-cac812a57c00</Id>
+      <Id>47376015-fd81-4537-bc26-6964b56b61fa</Id>
+      <Id>a09381c1-0884-493b-96d9-1f68d2305846</Id>
+      <Id>74586c23-157d-4474-a51b-aa6ae6555ef6</Id>
+    </FunctionRights>
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1da0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_invoke_engineering_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="21a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>20a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_invoke_business_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="ebe7c09c-c5a4-4064-83b9-7f4353721df0">
+    <FunctionRights>
+      <Id>6310fe41-7217-4d28-91f3-e6e204297b3b</Id>
+      <Id>2964bcda-2f35-47eb-af03-42bd149ab839</Id>
+      <Id>c0f1b990-32cc-4a40-a568-2b3de99bb579</Id>
+      <Id>b5c46b7d-f261-452b-9a56-58cfd1d17d6a</Id>
+      <Id>92fee6fc-8316-4690-9b55-31055e998319</Id>
+      <Id>b065266b-ad3d-4aa3-90c5-0f9fa1725a0b</Id>
+      <Id>3d291437-f348-4778-89d0-4baa955a2f81</Id>
+      <Id>c0f1772d-549b-4ff9-85aa-0e963d8c8512</Id>
+      <Id>cb5f428e-e061-41f5-b86f-99d2707f8340</Id>
+      <Id>194259b6-b5c4-462b-9d22-cb94e174447a</Id>
+      <Id>a8b6089f-a400-4fa5-8b9b-9a85bb8500c5</Id>
+      <Id>216592b2-7ccc-4e89-8a43-156c4b530d92</Id>
+      <Id>9fdfb59a-cc32-439e-a290-8fcf15fa698a</Id>
+    </FunctionRights>
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>403d05e7-b87b-4f47-bd92-6ae745dbf4e8</SecurableObject>
+    <Name>fr_invoke_administration_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="24a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>25a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>26a0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>09a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>23a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_fire_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="25a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>09a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>28a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_fire_engineering_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="26a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>09a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2ba0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_fire_business_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="29a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>2ca0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>2fa0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>30a0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0aa0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>23a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_subscribe_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2ca0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>31a0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0aa0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>28a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_subscribe_engineering_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2fa0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>34a0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0aa0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2ba0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_subscribe_business_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="30a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>31a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>34a0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0ba0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>23a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_unsubscribe_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="31a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>0ba0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>28a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_unsubscribe_engineering_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="34a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>0ba0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2ba0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_unsubscribe_business_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="46a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>47a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>48a0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>09a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>40a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_fire_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="47a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>09a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>42a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_fire_engineering_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="48a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>09a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>44a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_fire_business_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="49a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>4aa0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>4ba0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>4ca0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0aa0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>40a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_subscribe_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4aa0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>4da0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0aa0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>42a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_subscribe_engineering_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4ba0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>4ea0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0aa0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>44a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_subscribe_business_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4ca0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>4da0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>4ea0aa59-885b-e511-827c-0050569f6b31</Id>
+    </FunctionRights>
+    <Operation>0ba0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>40a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_unsubscribe_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4da0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>0ba0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>42a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_unsubscribe_engineering_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4ea0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>0ba0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>44a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_unsubscribe_business_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="35a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>36a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>39a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>f0e5c594-b2f8-4ed8-a337-9b7b30486997</Id>
+    </FunctionRights>
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2ea0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_read_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="36a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>d19bac23-8b66-4ea2-b417-3c1ccab6fa90</Id>
+      <Id>2f9f7b08-c5b1-46b7-9920-9a506ecfdf05</Id>
+      <Id>c50976bc-4374-41fe-9643-f1f73cb37ebb</Id>
+      <Id>7bae8ba6-3c53-44a2-9138-d877389d145b</Id>
+      <Id>cc13674d-70fb-4098-be0d-22dc1a7f0fda</Id>
+      <Id>3f1ea8ce-8ad8-44f5-ac52-7fd7b7bc3378</Id>
+      <Id>11990593-6df6-43a1-a9d4-5934042e41dd</Id>
+      <Id>5c9c4fea-f122-4202-99ba-2709c78d2f2c</Id>
+      <Id>2a9d5d3a-e215-4297-81d2-34a419f707a0</Id>
+      <Id>f95906cd-b2ec-42f2-b676-d78fde9790db</Id>
+      <Id>22935240-dc7a-48e6-b2f5-be8b23c29214</Id>
+      <Id>015cd48a-187e-4fc7-9154-b4da07af48f1</Id>
+      <Id>f1cb10b8-07fc-42e2-b817-2d8279a45293</Id>
+      <Id>8c7325f6-38e8-445e-b66b-7ef247b65c14</Id>
+      <Id>500cbcb6-43a2-4476-8426-5aa051d8d551</Id>
+      <Id>c54212d5-56f6-4ecf-afe8-894c03e93868</Id>
+      <Id>b11418ce-b9e2-4772-a452-91ca92196e3a</Id>
+      <Id>38b0ce15-3eff-4f83-b686-74e286b1a61a</Id>
+      <Id>f42ac571-7771-4e39-bce6-93d485abe73d</Id>
+      <Id>5e0ec269-e435-42a0-b26e-532b9b9b31a2</Id>
+      <Id>e8c32924-e093-40e2-b38f-f1b04245309b</Id>
+      <Id>482b60ca-0c59-4b78-a4ea-33e1e52b191b</Id>
+      <Id>be1460f1-bc1a-41a8-9db1-9c7ca638a502</Id>
+      <Id>5dc87ea0-03d3-4f63-bb84-42b48e7ecfb5</Id>
+      <Id>a839f277-f887-4f76-b792-df931312f0bd</Id>
+      <Id>f11d20e8-216a-413b-8609-99f477f0b960</Id>
+      <Id>b23051a0-0895-4bb5-b14a-b4b3fb138feb</Id>
+      <Id>b442e4b5-b228-499a-85c7-5da5b9efd6de</Id>
+      <Id>bf717c32-2aa2-46f2-8edf-ee140fd1e8a6</Id>
+      <Id>f5babbef-17df-4be7-a90b-fb42e15670b0</Id>
+      <Id>59955b25-9e88-41e2-8ede-238158ee4cc9</Id>
+      <Id>3fb15387-dd52-452f-8900-ac812c42ff7e</Id>
+      <Id>53a3cf55-f9f1-4ffb-959a-5a73018d9ed7</Id>
+      <Id>5b4bb536-cd4f-47dd-9d32-b9bf135addc8</Id>
+      <Id>f694fd61-77df-43f5-8363-a53163bed654</Id>
+      <Id>443b95e5-6d47-4c86-8d7d-d629af206935</Id>
+      <Id>9c8baa6a-1640-4889-945d-657b3cd518a5</Id>
+      <Id>d17c7011-d119-4083-a5a3-3161389d7932</Id>
+      <Id>08de4d31-d54f-4949-a43c-d281fc35e3ec</Id>
+      <Id>7a056cb1-3ed9-4a61-9d35-c6ea48376eec</Id>
+      <Id>a91a2f98-93ed-4c44-8dcc-2ddab12616a2</Id>
+      <Id>1d5f2c22-ed69-49b2-97a5-eaaf950d9e0f</Id>
+      <Id>6d1a4f28-8919-4068-b206-8cad0f05ec78</Id>
+      <Id>69a9c1ab-0bf3-43f4-8040-2ce83075a2eb</Id>
+      <Id>038b4e09-cb90-4ad1-9c5b-afd45a36ecdc</Id>
+    </FunctionRights>
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>33a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_read_engineering_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="39a0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>38a0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_read_business_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f0e5c594-b2f8-4ed8-a337-9b7b30486997">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>9a9e5370-083f-44d2-b925-15c838cc80f0</SecurableObject>
+    <Name>fr_read_administration_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3ca0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights />
+    <Operation>0da0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3ba0aa59-885b-e511-827c-0050569f6b31</SecurableObject>
+    <Name>fr_view_screen_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="39c51a5b-6e79-4f6c-b364-63ae2572a0ba">
+    <FunctionRights>
+      <Id>e1cc771a-7122-4672-ba9a-37a574af6c5c</Id>
+      <Id>6568c8d6-56e4-4677-b98f-d17ddaad3e13</Id>
+    </FunctionRights>
+    <Operation>23bf8ddd-0050-4f8f-a8a5-298214faadda</Operation>
+    <SecurableObject>bbcf86ec-2623-42fb-9cf5-63be04a2fc6c</SecurableObject>
+    <Name>fr_execute_reading_function_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="e1cc771a-7122-4672-ba9a-37a574af6c5c">
+    <FunctionRights>
+      <Id>d7d26ab9-476e-4636-af8d-fa82d5fddfe7</Id>
+    </FunctionRights>
+    <Operation>23bf8ddd-0050-4f8f-a8a5-298214faadda</Operation>
+    <SecurableObject>0c21ba2a-b61e-4711-966f-de2cabac1413</SecurableObject>
+    <Name>fr_execute_engineering_reading_function_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6568c8d6-56e4-4677-b98f-d17ddaad3e13">
+    <FunctionRights />
+    <Operation>23bf8ddd-0050-4f8f-a8a5-298214faadda</Operation>
+    <SecurableObject>b964085a-b00d-47ab-94a2-fcacb827f417</SecurableObject>
+    <Name>fr_execute_business_reading_function_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="346c9db9-bdb6-47e2-8517-3e13ad4207dd">
+    <FunctionRights>
+      <Id>6ba52e83-9c1e-4164-913a-140f49143a42</Id>
+    </FunctionRights>
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>0eaad773-1bbc-4c26-895b-71eec8ef2a12</SecurableObject>
+    <Name>fr_read_webrequest_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6ba52e83-9c1e-4164-913a-140f49143a42">
+    <FunctionRights>
+      <Id>351e0048-b6b5-4973-b5f4-57b01d82e41d</Id>
+    </FunctionRights>
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>ed4289a9-785b-4f50-b7b7-cf46ca2a2017</SecurableObject>
+    <Name>fr_read_administration_webrequest_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="351e0048-b6b5-4973-b5f4-57b01d82e41d">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>dc521472-8bd0-4c71-80c0-25213e0099ca</SecurableObject>
+    <Name>fr_read_monitoring</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d19bac23-8b66-4ea2-b417-3c1ccab6fa90">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b8e22671-db39-4bc5-a0cb-d529c605fdd9</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.FunctionalBlockReference</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2f9f7b08-c5b1-46b7-9920-9a506ecfdf05">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1d2c6ae9-77d1-4f00-bf1e-31c1f9d359c9</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.CommandDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c50976bc-4374-41fe-9643-f1f73cb37ebb">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5ffdb299-4220-4048-8658-a2949b769c94</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.HandlerDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="7bae8ba6-3c53-44a2-9138-d877389d145b">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>a2096552-b855-4d33-9346-0c88c9e68b8c</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.CommandPomDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="cc13674d-70fb-4098-be0d-22dc1a7f0fda">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>6b7b37fb-ad54-4a75-9087-47c5bdb89858</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EventDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3f1ea8ce-8ad8-44f5-ac52-7fd7b7bc3378">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5718f198-c7c3-47e6-b577-178074103032</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EventHandlerDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="11990593-6df6-43a1-a9d4-5934042e41dd">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>50ea30c7-58a6-4b7c-aeec-49a572257373</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EventSubscriptionDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="5c9c4fea-f122-4202-99ba-2709c78d2f2c">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>249baca8-6d06-4855-9507-84bd9429a891</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.HostRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2a9d5d3a-e215-4297-81d2-34a419f707a0">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>19b471d7-ad7f-4291-b23b-4754b461aa29</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Package</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f95906cd-b2ec-42f2-b676-d78fde9790db">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>148eec28-66be-4814-8959-64033e897dc8</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.ProjectDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="22935240-dc7a-48e6-b2f5-be8b23c29214">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>19ed8b07-44e1-45f7-8ee0-74b693f18548</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SignalDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="015cd48a-187e-4fc7-9154-b4da07af48f1">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>46859984-6333-4f1e-9250-72cf6193eeb1</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SolutionDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f1cb10b8-07fc-42e2-b817-2d8279a45293">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>68ab4098-5109-44cf-9c42-8f77adae4eaf</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SubscriptionFilterDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="8c7325f6-38e8-445e-b66b-7ef247b65c14">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>667a3449-3cba-41b2-8d51-7d124d6b7733</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Tag</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="500cbcb6-43a2-4476-8426-5aa051d8d551">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>873fb957-c4f3-48f0-a5f5-ec17ff34ab27</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.VersionInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c54212d5-56f6-4ecf-afe8-894c03e93868">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>28004ffe-d393-48b8-aced-c806d04f2257</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.WorkerDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b11418ce-b9e2-4772-a452-91ca92196e3a">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>01d0b99d-e159-4df4-9fde-525355008f48</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.WorkerRoleDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="38b0ce15-3eff-4f83-b686-74e286b1a61a">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>751c4bbb-c3c8-4c17-bbbe-0fd2cd9b848d</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DatabaseInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f42ac571-7771-4e39-bce6-93d485abe73d">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>d9b614d5-b5c9-4554-a647-836ad8e72341</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DataModelAssembly</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="5e0ec269-e435-42a0-b26e-532b9b9b31a2">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>14c59a17-1f2a-49cf-933c-2c51a0cd8e46</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DataProvider</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="e8c32924-e093-40e2-b38f-f1b04245309b">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>36418e04-f9f7-4618-93d7-2db131b84088</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DomainStorageInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="482b60ca-0c59-4b78-a4ea-33e1e52b191b">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>827359c8-c7d4-44a5-bd83-3f457c65e634</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.InformationRepository</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="be1460f1-bc1a-41a8-9db1-9c7ca638a502">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>bd9177f6-3dcd-4e99-816f-d8b3ce012fb7</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EntityDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="5dc87ea0-03d3-4f63-bb84-42b48e7ecfb5">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>57c5fb42-0e76-4e07-8b6c-e84982284d06</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.CertificateRoles</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a839f277-f887-4f76-b792-df931312f0bd">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>c420ce1f-e503-4260-97c8-7e577dc9dd7f</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Role</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f11d20e8-216a-413b-8609-99f477f0b960">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>4522a9f9-410b-432b-9947-fe4b88b38ccd</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Domain</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b23051a0-0895-4bb5-b14a-b4b3fb138feb">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>54b7ca02-d335-4811-a594-bd8ec9a13138</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.FilteringTag</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b442e4b5-b228-499a-85c7-5da5b9efd6de">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>795fc910-2f1f-4144-a5c3-3e0345a7a26c</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SecurableObject</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="bf717c32-2aa2-46f2-8edf-ee140fd1e8a6">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>faf399e7-3068-474c-96cd-6196a480b762</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SecurableCategory</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f5babbef-17df-4be7-a90b-fb42e15670b0">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>836dafb3-c8f5-405c-b0b7-929db3411642</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SecurableObjectExtendedInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="59955b25-9e88-41e2-8ede-238158ee4cc9">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3ac98152-a331-41f3-beb1-feaf13ee0645</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Operation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3fb15387-dd52-452f-8900-ac812c42ff7e">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>986c335c-94c3-4982-8a0b-10da11a114e5</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.FunctionRight</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="53a3cf55-f9f1-4ffb-959a-5a73018d9ed7">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5c72e1a1-55a3-4827-bfa9-ff2ea0129b7e</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.RoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="5b4bb536-cd4f-47dd-9d32-b9bf135addc8">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2f75d2c7-cb80-4144-ad70-732eb3a7dc20</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.GroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f694fd61-77df-43f5-8363-a53163bed654">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>a9da691e-84ef-4534-99c0-12aba134e4c6</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="443b95e5-6d47-4c86-8d7d-d629af206935">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>235496a7-61f9-4d63-983d-c8722b50bb21</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIApplication</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9c8baa6a-1640-4889-945d-657b3cd518a5">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>8666c8b7-d793-41e0-8e1f-fec74b854965</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIModule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d17c7011-d119-4083-a5a3-3161389d7932">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>9eb71664-1fd7-48f2-825f-072e629c1b70</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIComponent</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="08de4d31-d54f-4949-a43c-d281fc35e3ec">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>58e8878b-2dcd-4e36-bc02-8346b79d7696</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SWACComponent</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="7a056cb1-3ed9-4a61-9d35-c6ea48376eec">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>90791a46-52c0-4360-b790-9fdd77fd948e</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIScreen</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a91a2f98-93ed-4c44-8dcc-2ddab12616a2">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>d9bc494c-b82d-46dd-a54e-699355759d94</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceViews.Engineering.DataModel.ReadingModel.PublicRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="1d5f2c22-ed69-49b2-97a5-eaaf950d9e0f">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>722816fc-bc1c-44dc-b263-ee9a6568b210</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceViews.Engineering.DataModel.ReadingModel.PublicUserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6d1a4f28-8919-4068-b206-8cad0f05ec78">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>d2370586-2887-49f7-ba97-d488147f1fbb</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.GovernanceViews.Engineering.DataModel.ReadingModel.PublicGroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="69a9c1ab-0bf3-43f4-8040-2ce83075a2eb">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1a184c0b-cdfa-4e59-85d7-3222cf1e0044</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.Platform.Common.QoS.PublicGroup</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="038b4e09-cb90-4ad1-9c5b-afd45a36ecdc">
+    <FunctionRights />
+    <Operation>0ca0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>7323b7e8-2445-4d2b-b976-ef0c9e1f781f</SecurableObject>
+    <Name>FR_read_Siemens.SimaticIT.Platform.Common.QoS.PublicUser</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6310fe41-7217-4d28-91f3-e6e204297b3b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>24514bcc-a598-48fd-aa0d-3fcb14824c92</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.Start</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2964bcda-2f35-47eb-af03-42bd149ab839">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b3b66d15-6051-4045-afac-001f59823099</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.Stop</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c0f1b990-32cc-4a40-a568-2b3de99bb579">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>313f8e39-3f2d-46b7-9ee7-2c89f97d2c25</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.Enable</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b5c46b7d-f261-452b-9a56-58cfd1d17d6a">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>963b7303-9b79-48df-999e-a8be6100602c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.Disable</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="92fee6fc-8316-4690-9b55-31055e998319">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>ecce8bb0-d460-44c3-8cbe-56ba16635c61</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.Deploy</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b065266b-ad3d-4aa3-90c5-0f9fa1725a0b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3195ea0b-3175-4c79-b9e1-2900e75e3dcc</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.ScaffoldDatabase</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3d291437-f348-4778-89d0-4baa955a2f81">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3f914df4-0fed-446e-874b-3d856b073914</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.GetCurrentSolutionPackageToDeployInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c0f1772d-549b-4ff9-85aa-0e963d8c8512">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b9489d96-6f00-407a-b8d0-70cb82fe54b2</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.GetSysGovernancePackage</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="cb5f428e-e061-41f5-b86f-99d2707f8340">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>34b97abd-1b88-4fa0-a091-a6acaf536667</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.GetHostsInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="194259b6-b5c4-462b-9d22-cb94e174447a">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>7069a7a1-b598-471d-b757-522983f1f041</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.GetNodeStatus</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a8b6089f-a400-4fa5-8b9b-9a85bb8500c5">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3b3dae31-28eb-44e0-9e3f-641996389a5d</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.CreateHost</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="216592b2-7ccc-4e89-8a43-156c4b530d92">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>08d82609-2852-4838-b8fc-e4f383c57737</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.DeleteHost</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9fdfb59a-cc32-439e-a290-8fcf15fa698a">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>61ed8957-ac79-4c42-8f7a-834acbc50fff</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Administration.UpdateHost</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="83361ad9-581a-4acd-977d-991f40fdfb1e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>24f5fbe4-0e33-4c5f-987d-06935af598fc</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="116fdade-bedf-4b70-878f-09119ec3eb23">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>fff28991-cf42-4ac6-a82e-dc3397c2a95b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="58eedbea-cb9e-416f-99d9-84476e08f415">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b16e4329-9f39-428b-a009-cc6e6331955b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6d77e605-918b-410b-8dbf-f27510e1ab9f">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>0a277711-1711-4bd4-95da-ad710ef5b32d</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddCommandToWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6e910d98-d4ac-49ff-a9ca-f953f94e355e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>f10dce7a-490d-4176-b134-244b10b286f0</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddCommandsToWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f62fd7fa-7ddc-4ba3-94da-c297a92ea341">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>dd3bd8de-66a3-4db8-a36e-62cd7b5c231b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddWorkerRoleToHostRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a191e6e9-bfdd-4c37-b1f3-29d43ddac85b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>a0d869bc-83a2-4bec-ac95-d12101cc916c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveWorkerRoleFromHostRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="91b14fba-589a-403a-b314-bceec8e13651">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>6c45f3e0-c430-4798-883a-3456e51c7a78</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveCommandFromWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="960a81f1-810e-4ab2-a86c-77abd5c41202">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>de8e61bc-b73a-49da-bf88-cbe365a88f12</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveCommandsFromWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9519acfb-c75e-47bf-93c3-0433df95ddfa">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5180119d-a060-438c-b76f-5c0d9d0e172b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ApplyUMAC</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d4277d45-1a19-4e5e-aad1-04b08e6f91ec">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>67af7a18-fb7c-45f8-a32d-6c81f50b6232</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.PublicApplyUMAC</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="7642f9d6-141f-4fe4-8267-e14565287a37">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5c496c86-9102-4597-a8cd-8379f6d2f738</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddSubscriptionToWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f63dd644-e2f3-445d-bb86-6b9828b30bce">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>4d2dc627-d511-4494-a9ce-f8e3f7654af8</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveSubscriptionFromWorkerRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="075e9e06-969d-4ac4-b63f-98378edce96f">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>a011dbc9-d70e-4f9f-8c54-885b00d1ca1c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="47906904-fa51-4a09-81fb-01498ecc4cc3">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>cac4631e-59c4-4fd3-b45b-10baae25dcc0</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddFilterToEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="563d1df6-d7f0-4ca5-840e-fc2153e27d42">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>07107d48-404b-4167-9b2c-6277a929d252</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateFilterInEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9e78ff32-f052-48c1-bec5-106277a4852e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>38d4d315-f3cc-43d7-98b3-dd838dc3c839</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveFilterFromEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9e436816-be6c-4b52-974a-a9a89b75aa02">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>0387eedb-8671-48e9-8f35-423d8c2f9dcf</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="1cf87813-63ca-4237-8aaf-be89c6ff7250">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b4ade2ae-cdb7-415e-b292-cf858c9141cb</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="dccd1a8c-4eb2-4106-a168-49a03f54347c">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>9a93497e-0149-4dd6-85c5-ee69aa611411</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RenameEventSubscription</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="0114049a-afb3-4967-a025-1b87387dff6e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2c3cb27f-0c15-4933-a019-e4fc5669e4ee</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4c5f444c-9553-47b2-884d-289051106be4">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2a23e503-f078-45b5-87b7-f78cd3426840</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f75c8c36-ffa3-45b0-a7b5-b56e8ef39659">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3cc7acda-e56d-4f8c-b91c-0a00293183f7</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="01b62586-e949-4703-89ec-7e4c0ac2b419">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>103bb16d-d5e4-451b-9d5f-7f9472323d0c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateDomain</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="12698855-88aa-4790-b82a-a1f79e1d1956">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>168c2125-8f40-408e-a887-629be474f3e7</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateDomain</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="1bedd957-574f-4e11-9893-8da88ec4562b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>274eeae7-bcea-4de1-9cae-335e5ac61167</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteDomain</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="556b5e1b-bb0f-49a0-9597-679bdbda5b77">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b26a6fad-ec43-47ff-9253-b5c3bae113c9</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateUserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="08102481-f8cf-4e03-ad96-e37452b6ddc6">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>6f810309-0093-4df7-a154-25454f386bb4</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.PublicCreateUserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c1dc5f3a-26fa-49e0-bb41-72c4c2f8a55d">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>911c0991-5ceb-4b2a-839a-66b690b2bdd8</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteUserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="32698671-a78e-48e5-a417-4db3fd448641">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>bf862b4c-a35e-4e68-8159-740799aa5c1a</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.PublicDeleteUserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="cd0e7443-44c1-4384-af13-85c68146c7ba">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>909c22b7-159b-49dc-93f9-97363aa87689</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateGroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="13511c59-7460-4fa5-970f-69e26ffaff9c">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>6d1c16fa-5ee0-4fd6-844e-214f3f8d28ce</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.PublicCreateGroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f03dc29b-90ad-4848-8470-fc70e52e79a9">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>dc00b048-931d-40a5-bab4-2ee497c690cd</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteGroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="8a3d80a9-0b0f-4fda-ab54-f3eb9737d0c8">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>d8b44e41-28e1-4c8d-9815-38f766d0dedd</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.PublicDeleteGroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="641e12d0-40d7-447c-88c2-1d8a275d2f12">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5a6c8428-fb8b-45d7-b54a-663dddec469f</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddFunctionRightToRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3d83e1b8-1462-4e32-b268-612ea66e7a96">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>56465660-1644-406f-96f3-482c12d0dcae</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveFunctionRightFromRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="8edc0587-e61f-4710-a72c-711e2f2329bb">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>db4f3bd9-9e12-417b-bc34-89ad718d0e73</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateUIModule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="caea5ccd-3ba1-4493-b76b-3330e865baad">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2d8e9a96-8512-4f48-84a4-8a6b4835f18b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteUIModule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="30c7012f-ae65-466e-816f-b4eefaa7ed57">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>d46cfe01-b641-4960-99c6-2f94de6367e7</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateUIModule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d68ccf06-bc50-4fe3-8fc9-08a86adc3000">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>8fb76786-b984-4718-beca-17a11ee3162f</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ReadUIModuleManifest</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2eaf4b5d-5d6c-4feb-aafd-1e7a2ffaae23">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>c24d3997-91e6-4ea6-97af-acc7dcb7bad3</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ReadUIComponentManifest</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2dbf497b-dd97-4ef2-9770-af0e9a4cee5c">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>ae9b1aa3-31d4-4acf-824c-d98890e4f0b1</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateDataProvider</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a5765549-8ebf-41c0-b3c8-9ecb40050c82">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>0e8ed9ec-2ab3-4bdc-b448-20e037f6897d</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.GenerateUIModule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="13734fb1-d233-4747-8e16-6766a7a12980">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>a5062250-aaa8-4519-8bdb-0dab7b18d3de</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateUIApplication</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="78b6cb9d-37e7-4daa-b1bd-b172279d9434">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>35c0286b-1417-4fd1-998d-6340db0f3413</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteUIApplication</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="84395489-9a65-4fd4-bcc8-92189dc981ac">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>718edb6f-04e9-4375-bf60-955633dd517c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateUIApplication</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c324a39e-5e4e-40e1-adde-dbc8e70d0e20">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>23689aad-5ce5-4918-9813-c7460711dee5</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ReadUIApplicationManifest</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3e266001-7086-4753-9b11-cbb2ba1ddb20">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>51e020f2-d5a0-46b4-92f3-43fd8f8d5016</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeployUIApplication</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="1b978e8a-2325-4000-9e6f-a94f1d58e5c2">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>00a15bc4-0104-420c-a93f-f6ed7c1e7cf1</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RetrieveAppList</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c95e2525-5b48-480b-923f-ec50486ca22c">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>9c9788fd-cc93-424c-b2c7-e6666758708e</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateWorkerRoleToHostRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="fbf9cfd4-2eca-4ac0-b3cd-d13972b43d77">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>e5548b55-7388-4d03-92f4-a89e53abf9b3</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.GenerateDebugRegistry</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="c6249692-9ada-4ce2-a49d-153e82e67035">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>bffd38f6-62a7-448c-bd68-070df2327e74</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateSolution</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2cf8c646-e8f2-4140-a6ff-b910f17cd60d">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>5ffbe545-e049-4360-b15b-6b047691955a</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateSolution</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3fbd8dd2-08bd-4d0c-922f-5411b6425ed7">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>eb3ee26d-02d0-495c-b018-e309aa3399b1</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteSolution</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a6b10c94-42cb-44fc-b3f0-f2d72c305a3e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>46b396b6-f6a4-4b52-a868-8ce740bdf488</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddUIAppToSolutionPackage</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f59eea99-798c-4e70-8680-5358fbe86e4c">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>cec56532-9be7-4171-8a1b-015ec99de351</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveUIAppFromSolutionPackage</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="226c8fe1-985a-47dd-a1f6-8b638e741d8b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>37f390c1-016a-480d-b150-0cdc4c38a48b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.BuildSolutionPackage</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a0cde3a9-84d7-4025-8091-f11ec9ae5acb">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b32c01a1-77db-4f1f-8f07-fd3693cc3e68</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.BackupSolution</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="413db923-a122-4237-b323-171c0d2b4b97">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>07853fc8-3050-4780-a677-00aa599dfdb5</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RestoreSolution</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="45434873-b914-4ae9-b542-96bc12bd3116">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>4ece74eb-7b36-4a5e-8aca-c5237d8cf706</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RetrieveSolutionBackupPackages</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="0f820357-4559-436f-bbda-a01dba24d2d6">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>9ff73217-367c-4152-999c-5e139b3a6312</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateSWACComponent</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="f0de0955-a9a4-4bf0-908a-fc7594766929">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>24be0faf-da47-4135-81cd-4911bee25558</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteSWACComponent</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="3f7ff351-a8ab-4c48-8ad4-6e8f245e5f5b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b126a98a-b227-4aba-89b5-03351bbbaf5c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddSolutionApp</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="8041bf9e-2b5f-4f17-814a-87a1dcec00e6">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>9ff53149-e41c-46c2-92ad-96e3c22acf26</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateSolutionApp</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d8691696-f37b-4543-8346-eac422818e50">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>99eb4872-bf99-4d0a-b0ee-430979b5f764</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ReloadSolutionApp</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="29cb9435-5e00-4f24-b9b8-4a973e1cde11">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>e4789c27-048b-411d-840e-a457f96d103a</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveSolutionApp</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="223d0f32-40b0-46b8-863c-14f923bef4a1">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>f57eb1a7-a3f4-4a4e-8247-999878ae955a</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveFunctionRightsFromRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="7606babc-a8b3-4c7a-9117-695038486db8">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1975592f-12f9-4a05-a903-1b5e7d42d1bb</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddFunctionRightsToRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a0381389-371c-4f54-9eef-92648b2982a1">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>583220f8-ca30-4aa9-8e2d-11a008f618e3</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateCommands</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b78987aa-ef61-4036-9662-220eeb25039a">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b52234e4-0f76-4101-9a3e-798460f88f9e</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RetrieveSolutionApps</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="27fe65fd-87fa-4ae5-a30d-3e21000a3dd3">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>f0272530-f614-4dc9-8694-bc401102b533</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteEventSubscriptions</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="fb6b5460-b74c-4a05-bd8c-8b65720ffe5b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>79925459-70cf-4572-8aa3-78aec68d4761</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateEventSubscriptions</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="e3d6c34d-f1a5-46bd-85e4-2936221cb3db">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>ee38b830-5c0d-4ddd-809d-ae392d53f28f</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeployDiagrams</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="466d5df2-8e88-4bd4-8f26-31a8d1d83bff">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>3af794a4-7259-4717-90b3-c23bdb1f7a70</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CopyRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="0ae45b31-75ff-4327-97be-9f6f69145c5d">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1886a3ed-a8b6-439b-8e73-a597b48937a7</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RefreshAppCatalog</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a440bd45-0c95-4110-ae77-621fa7739862">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>ecdc62a3-188c-4971-8cde-024eae08a0b8</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.AddAppExtension</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="1fbe5eec-8efc-42b2-9524-45f4367f5917">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>f51e1b84-8e7b-40e2-9000-071befc8415c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateAppExtension</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="67f2f0e5-d754-4a30-9094-b7fe5245add8">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1855a9a7-6f5d-4a49-a934-ab6bbebcdcda</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RemoveAppExtension</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="377a72e4-dd2b-4023-a649-0b004a1fb4a8">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>81b4ffd7-1c05-43ce-86da-69ce2418c863</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ReloadAppExtension</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="dc92d718-4fb5-4d1c-970e-88d8eda8e79b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>43e75d7d-707b-484c-9c17-d6b80cdb9576</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="815a9269-fb42-43a8-858f-60cd98276c77">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>12d33289-fce4-49f0-9ce7-d38046dc29cc</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="51bea465-512a-4de1-b494-ef9801f68887">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>a4271136-0425-4085-b381-8ccec9107f40</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="321c0ecc-6d64-4206-b56b-880f14fc39d9">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>cef7d661-2069-4035-a692-40be1dcf182b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.SetATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="58fb6d59-b067-4939-b404-bf3c4d3d0370">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>18acf4c4-0139-48d0-89a8-9951034f18b9</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.EnableAuditTrail</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="b3eef6e3-23d0-4893-abb0-b7ec7dac428e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>94e61f0c-1643-4403-be42-e26c4606e1bd</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DisableAuditTrail</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="43d53420-9e40-4efc-a62f-1a74ebb44520">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>c282ad52-1daf-4d32-b0a8-62e4a93353a8</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ApplyATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d385d023-66a4-47bc-82c2-9bfed001b8fa">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>38a89f2f-d23b-4b06-bbe0-01f730b5e698</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ExportATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="439bb0b8-60f2-4b6d-8bb8-c7fd9911890e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>e9c761f4-1678-4cdf-b67e-2613843cb1c3</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ImportATConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="619ea1b6-5954-4bf4-bbb8-1d3356885a3d">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>b9871b4a-1a5c-469c-af76-c4a33e1e0705</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.RetrieveExportedATConfigurationList</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9279748c-629a-481b-a051-1d0f41ed7ccc">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>8e6b155e-8e5b-4467-880d-88e883d5a1c8</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateMTConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="8345dd28-edad-45b3-aa68-0794359a3d00">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>83ab39cd-ec55-454f-9479-e43622cc570c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateMTConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2a9fdaea-05d0-46b2-a201-822209d8e3e5">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>99f154b0-99d2-4854-960d-56e7274868e5</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteMTConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="315abc7f-3f5b-4940-9521-dfa9c04cb518">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>70cbe285-6f68-41ca-a2ef-32fe3439e218</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateMTCleaningCondition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="ddc245f9-7112-4e9a-992d-954900ba455c">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>4298623b-56eb-43d2-8af9-9e5a0f416009</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateMTCleaningCondition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="ad4a4005-081c-4343-a61e-1ff68e1ba581">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>d6cd3083-9313-4130-bfd8-6cbe7fb665c2</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteMTCleaningCondition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="9e3b49c4-9dd2-4c06-9ff4-c6d8abbd7610">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>56c6ebce-e0a7-40e6-a506-94751ea841a2</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateMTSchedule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="39fdff14-cffd-4cd8-977b-f094a01192af">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>987e11f2-6cf4-4ef5-99ce-b548db1a176d</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateMTSchedule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="e2a17e03-af5b-416d-bc87-516e30883e16">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>ddb6f604-1da3-411b-8dea-8d3296b87a79</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteMTSchedule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="28f93dcd-e683-40b4-8a53-d9fd1de9c90a">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>e52c056a-b567-47c6-a083-7907f51b9b87</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateMTRule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6be29ea8-7d06-4152-82c2-bc4b90bef0b0">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>6d79ebc9-600e-4566-b8a3-90978258a39b</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.SetMTRules</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="2fb6e5c4-5a61-4d3f-9ba7-6785a0f847c4">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>8466a3c3-600d-4b08-ba98-fc0eb05c76fa</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteMTRules</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="15c8e0db-9b90-44ad-b74e-184a17fff6d8">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>bd998694-622f-4350-b674-277cf6524a88</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.EnableMaintenance</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="87acaee7-c371-4805-926c-5ae23ee7e33b">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>2df5c9f3-bf24-4492-840b-d33937b1b5b1</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DisableMaintenance</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="fafd84e4-b3f0-4462-9b96-80eb51e1dfa0">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1a29ec04-3740-4652-be7d-f4a1d4b8642d</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.GetTimeZones</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="ea03c4e2-4116-41e4-a7b6-d48dbe27b337">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>39fdb6b5-a3e0-43a2-8a90-e7f542264671</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateArchiveDatabaseInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="bffc8470-677a-40ba-8ec0-bb6d39f6841e">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>31162d0c-724b-44f6-8063-eb446628d5cc</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.CreateMTCopySchedule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="6f3c00e2-c16e-4650-af15-9c53a341c158">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>c8fe3ea4-bc76-48f1-8b55-b19dee05b351</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateMTCopySchedule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="35fdd3fa-58dd-4a7e-99a9-bbf452af789d">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>63ecce97-ae80-4937-91e5-ade89526a3b0</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.DeleteMTCopySchedule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="80e3c5fa-3c8d-409f-a96d-bf18fa2ec319">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>1f58b63d-b751-478a-850e-f4045eb339f4</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdatePreCheckConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="4c5c7658-bae3-48a6-9589-cac812a57c00">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>235c5d94-fb61-4ebf-b726-e19dd2ce6812</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.SuspendArchiving</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="47376015-fd81-4537-bc26-6964b56b61fa">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>f5986214-c2d5-4914-9f25-78fdd751602c</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.ResumeArchiving</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="a09381c1-0884-493b-96d9-1f68d2305846">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>fb59bfee-b06e-4715-807b-bdc486099cb7</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.Purge</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="74586c23-157d-4474-a51b-aa6ae6555ef6">
+    <FunctionRights />
+    <Operation>08a0aa59-885b-e511-827c-0050569f6b31</Operation>
+    <SecurableObject>8d3774b5-ce6f-4c4a-bd75-b296f5665fe6</SecurableObject>
+    <Name>FR_invoke_Siemens.SimaticIT.Unified.Engineering.UpdateCommandActionConfiguration</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+  <FunctionRight Id="d7d26ab9-476e-4636-af8d-fa82d5fddfe7">
+    <FunctionRights />
+    <Operation>23bf8ddd-0050-4f8f-a8a5-298214faadda</Operation>
+    <SecurableObject>efb98538-9925-46d7-b848-938b2703ab02</SecurableObject>
+    <Name>FR_execute_Siemens.SimaticIT.Engineering.ReadingFunctions.GetDatabaseResourceInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </FunctionRight>
+</Items>

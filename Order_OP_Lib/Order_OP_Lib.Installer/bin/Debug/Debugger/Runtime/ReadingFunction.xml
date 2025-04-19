@@ -1,0 +1,1401 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <ReadingFunction Id="715dd446-9eec-45ca-a5d6-010fe45bdc4e">
+    <AssemblyName>Siemens.SimaticIT.Engineering.ReadingFunctions, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <Handler>4dc9051d-e5ee-4b87-9953-8d46fba655de</Handler>
+    <ShortName>GetDatabaseResourceInfo</ShortName>
+    <Name>Siemens.SimaticIT.Engineering.ReadingFunctions.GetDatabaseResourceInfo</Name>
+    <ReadingFunctionType>ENG</ReadingFunctionType>
+    <IsSystemEntity>true</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="470ecbdd-a9af-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>ed694eed-8a23-44cf-a05e-b9d07b58b855</FunctionalBlock>
+    <Handler>4a0ecbdd-a9af-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetUserPreferences</ShortName>
+    <App>35a18261-489c-4482-a09b-3a064955866e</App>
+    <Name>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions.GetUserPreferences</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="510ecbdd-a9af-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>ed694eed-8a23-44cf-a05e-b9d07b58b855</FunctionalBlock>
+    <Handler>540ecbdd-a9af-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetExportImportOperations</ShortName>
+    <App>35a18261-489c-4482-a09b-3a064955866e</App>
+    <Name>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions.GetExportImportOperations</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="5b0ecbdd-a9af-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>ed694eed-8a23-44cf-a05e-b9d07b58b855</FunctionalBlock>
+    <Handler>5e0ecbdd-a9af-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetExportImportOperationsDetails</ShortName>
+    <App>35a18261-489c-4482-a09b-3a064955866e</App>
+    <Name>Siemens.SimaticIT.System.System.SAPOMModel.ReadingFunctions.GetExportImportOperationsDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="1e39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>5dd2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetItlkParametersDetails</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetItlkParametersDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="2839cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>6bd2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>DM_MaterialAndMaterial</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.DM_MaterialAndMaterial</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="3239cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>79d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetItlkCheckHistoryParamValues</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetItlkCheckHistoryParamValues</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="3c39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>87d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetFullEquipment</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetFullEquipment</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="4639cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>95d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllProcessMachines</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllProcessMachines</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="5a39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>b1d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllItlkCheckProcessToOpLinkAssociation</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllItlkCheckProcessToOpLinkAssociation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="6439cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>bfd2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetEquipmentForToBeUsedMachine</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetEquipmentForToBeUsedMachine</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="6e39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>cdd2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetEquipmentForEqSpecification</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetEquipmentForEqSpecification</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="7839cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>dbd2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADM_DMMaterialTrackingUnitAndMTU</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADM_DMMaterialTrackingUnitAndMTU</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="8239cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>e9d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllToolCompatibleMachines</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolCompatibleMachines</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="5039cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>a3d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllItlkCheckWOOpAssociation</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllItlkCheckWOOpAssociation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="8c39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>f7d2a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetLinkableEquipment</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetLinkableEquipment</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="9639cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>05d3a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllToolDefinitionCompatibleMachine</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolDefinitionCompatibleMachine</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="a039cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>13d3a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllItlkCheckWOStepAssociation</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllItlkCheckWOStepAssociation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="aa39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>21d3a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetDefectGroupSpecifications</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetDefectGroupSpecifications</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b439cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>2fd3a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetUnitsFromWorkCenter</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetUnitsFromWorkCenter</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="be39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>3dd3a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetUnitsFromBufferLocation</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetUnitsFromBufferLocation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c839cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>4bd3a3f7-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetCharacteristicRepresentation</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetCharacteristicRepresentation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d239cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>52cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAlternativeGroupsFromWorkOrderId</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAlternativeGroupsFromWorkOrderId</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="dc39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>60cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetQualityInspectionSamples</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetQualityInspectionSamples</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e639cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>6ecd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetUnitsFromPlant</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetUnitsFromPlant</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f039cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>7ccd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetQualityForGenealogy</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetQualityForGenealogy</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="fa39cb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>8acd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetStartableItemsOnWOStep</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetStartableItemsOnWOStep</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="043acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>98cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetCompletableItemsOnWOStep</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetCompletableItemsOnWOStep</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="0e3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>a6cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllPrintJobFiles</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllPrintJobFiles</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="183acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>b4cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAlternativeGroupsFromProcessId</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAlternativeGroupsFromProcessId</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="223acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>c2cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetPrintJobFilesFromAssociations</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetPrintJobFilesFromAssociations</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="2c3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>d0cd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetWOByProcessRevision</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetWOByProcessRevision</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="363acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>decd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetStepForCatalog</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetStepForCatalog</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="403acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>eccd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllEquipmentFor3DPrinter</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllEquipmentFor3DPrinter</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="4a3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>facd93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllToolDefinitionAutomationNodeType</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolDefinitionAutomationNodeType</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="543acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>08ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllToolAutomationNodeInstance</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllToolAutomationNodeInstance</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="5e3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>16ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetToolDefinationsBySetPoint</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetToolDefinationsBySetPoint</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="683acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>24ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetToolBySetPoint</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetToolBySetPoint</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="723acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>32ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetDNCItemsFromAssociations</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetDNCItemsFromAssociations</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="7c3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>40ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetOperationToStepLink</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetOperationToStepLink</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="863acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>4ece93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetWOSteps</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetWOSteps</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="903acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>5cce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllWorkOrderPrintJobFileAssociation</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllWorkOrderPrintJobFileAssociation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="9a3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>6ace93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetBufferHistory</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetBufferHistory</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="a43acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>78ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllMaterialDefinitionsForAllMaterialSpecificationTypes</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllMaterialDefinitionsForAllMaterialSpecificationTypes</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ae3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>86ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetCertificationDetails</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetCertificationDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b83acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>94ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetWorkOrderHumanResourceDetails</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetWorkOrderHumanResourceDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c23acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>a2ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetOfflineSessionWOOperationAssociations</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetOfflineSessionWOOperationAssociations</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="cc3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>b0ce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetMaterialSpecificationTypeIndicator</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetMaterialSpecificationTypeIndicator</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d63acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>bece93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetAllOfflineSessions</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetAllOfflineSessions</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e03acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>ccce93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetProcessOperationDetails</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetProcessOperationDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ea3acb1f-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>23fdcae1-80df-41c6-8efa-dbce47bece3b</FunctionalBlock>
+    <Handler>dace93fa-9d54-eb11-845f-000c295a2155</Handler>
+    <ShortName>UADMGetProcessStepDetails</ShortName>
+    <App>8acdd03f-6dfa-40cf-869d-afd5196c45a9</App>
+    <Name>Siemens.SimaticIT.U4DM.AppU4DM.AppU4DM.DMPOMModel.ReadingFunctions.UADMGetProcessStepDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="2433ef49-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>427f2a9e-8727-46a3-be7c-68f25f10fbdd</FunctionalBlock>
+    <Handler>2733ef49-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetSessionSegregationTags</ShortName>
+    <App>4725895e-1a20-4388-aee1-bbd8ad9870da</App>
+    <Name>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.ReadingFunctions.GetSessionSegregationTags</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="2e33ef49-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>427f2a9e-8727-46a3-be7c-68f25f10fbdd</FunctionalBlock>
+    <Handler>3133ef49-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetEntityMetadata</ShortName>
+    <App>4725895e-1a20-4388-aee1-bbd8ad9870da</App>
+    <Name>Siemens.SimaticIT.DataSegregation.DataSegregation.DSPOMModel.ReadingFunctions.GetEntityMetadata</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="761ad65b-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e7eaf886-3ac6-4e48-a195-5c053bf7c0bb</FunctionalBlock>
+    <Handler>791ad65b-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetPersonImage</ShortName>
+    <App>b7d5e1e4-4412-4451-9f2c-9dd72b5aecb7</App>
+    <Name>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.ReadingFunctions.GetPersonImage</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="801ad65b-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e7eaf886-3ac6-4e48-a195-5c053bf7c0bb</FunctionalBlock>
+    <Handler>831ad65b-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetPersonSegregationTags</ShortName>
+    <App>b7d5e1e4-4412-4451-9f2c-9dd72b5aecb7</App>
+    <Name>Siemens.SimaticIT.Personnel.Personnel.PRPOMModel.ReadingFunctions.GetPersonSegregationTags</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="2bd5c579-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>99ad6b88-4ca3-40ff-ae61-4cd5335cd388</FunctionalBlock>
+    <Handler>2ed5c579-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>RF_GetEquipmentHierarchy</ShortName>
+    <App>96320383-ddb6-4869-a9a7-885fffb4ece1</App>
+    <Name>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions.RF_GetEquipmentHierarchy</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="35d5c579-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>99ad6b88-4ca3-40ff-ae61-4cd5335cd388</FunctionalBlock>
+    <Handler>38d5c579-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>RF_GetFilteredEquipmentConfigurationList</ShortName>
+    <App>96320383-ddb6-4869-a9a7-885fffb4ece1</App>
+    <Name>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions.RF_GetFilteredEquipmentConfigurationList</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="85c3b585-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>f52a05f0-157f-4f3e-b7b0-5f65c7be60c0</FunctionalBlock>
+    <Handler>89c3b585-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>OPCUAConnect_RF_GetAutomationNodes</ShortName>
+    <App>96320383-ddb6-4869-a9a7-885fffb4ece1</App>
+    <Name>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions.OPCUAConnect_RF_GetAutomationNodes</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d8119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>9827af23-3786-4708-8c5b-c360ae9efcd9</FunctionalBlock>
+    <Handler>db119e97-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetDetailsForAuthoringTool</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetDetailsForAuthoringTool</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="3fd5c579-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>99ad6b88-4ca3-40ff-ae61-4cd5335cd388</FunctionalBlock>
+    <Handler>42d5c579-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetEquipmentConfigurationsWithFilter</ShortName>
+    <App>96320383-ddb6-4869-a9a7-885fffb4ece1</App>
+    <Name>Siemens.SimaticIT.Equipment.Equipment.EQPOMModel.ReadingFunctions.GetEquipmentConfigurationsWithFilter</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="6fc3b585-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>f52a05f0-157f-4f3e-b7b0-5f65c7be60c0</FunctionalBlock>
+    <Handler>73c3b585-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>OPCUAConnect_RF_GetAutomationNodeTypes</ShortName>
+    <App>96320383-ddb6-4869-a9a7-885fffb4ece1</App>
+    <Name>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions.OPCUAConnect_RF_GetAutomationNodeTypes</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="7ac3b585-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>f52a05f0-157f-4f3e-b7b0-5f65c7be60c0</FunctionalBlock>
+    <Handler>7ec3b585-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>OPCUAConnect_RF_GetAutomationNodeInstances</ShortName>
+    <App>96320383-ddb6-4869-a9a7-885fffb4ece1</App>
+    <Name>Siemens.SimaticIT.Equipment.OPCUAConnect.EEPOMModel.ReadingFunctions.OPCUAConnect_RF_GetAutomationNodeInstances</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e2119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>9827af23-3786-4708-8c5b-c360ae9efcd9</FunctionalBlock>
+    <Handler>e5119e97-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetWorkInstructionsForWorkInstructionList</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetWorkInstructionsForWorkInstructionList</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ec119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>9827af23-3786-4708-8c5b-c360ae9efcd9</FunctionalBlock>
+    <Handler>ef119e97-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetDetailsForInstanceViewer</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetDetailsForInstanceViewer</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f6119e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>9827af23-3786-4708-8c5b-c360ae9efcd9</FunctionalBlock>
+    <Handler>f9119e97-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>RetrieveDefinitionDCItems</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.RetrieveDefinitionDCItems</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="00129e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>9827af23-3786-4708-8c5b-c360ae9efcd9</FunctionalBlock>
+    <Handler>03129e97-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GeSketchImage</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GeSketchImage</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="0a129e97-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>9827af23-3786-4708-8c5b-c360ae9efcd9</FunctionalBlock>
+    <Handler>0d129e97-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetFailuresNotAssignedToCharacteristicSpecification</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WorkInstruction.WIPOMModel.ReadingFunctions.GetFailuresNotAssignedToCharacteristicSpecification</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="80307eb5-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>5e40b594-1382-498f-a8bb-a969d4594ac7</FunctionalBlock>
+    <Handler>84307eb5-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>WITask_GetWorkInstructionList</ShortName>
+    <App>33457bda-fdf2-4a92-94da-4f30aa1862ac</App>
+    <Name>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.ReadingFunctions.WITask_GetWorkInstructionList</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d1c87dcd-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.U4DM.Material.DSMaterial.DSPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>f4b1a07a-c4b7-4e1a-ac5e-a14783e6f270</FunctionalBlock>
+    <Handler>d5c87dcd-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>DSMaterial_GetBufferFromMTU</ShortName>
+    <App>f0292201-c2c0-4846-846e-02a84eab76fc</App>
+    <Name>Siemens.SimaticIT.U4DM.Material.DSMaterial.DSPOMModel.ReadingFunctions.DSMaterial_GetBufferFromMTU</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b70d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>608c31ba-6dc1-4e68-a276-6b9ced6ac4b9</FunctionalBlock>
+    <Handler>ba0d65df-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetJSONProcessDefinitionDesign</ShortName>
+    <App>d401e0ac-f25e-4fdd-a8ea-f9562571ae97</App>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetJSONProcessDefinitionDesign</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c10d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>608c31ba-6dc1-4e68-a276-6b9ced6ac4b9</FunctionalBlock>
+    <Handler>c40d65df-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetWorkProcedureTree</ShortName>
+    <App>d401e0ac-f25e-4fdd-a8ea-f9562571ae97</App>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetWorkProcedureTree</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="cb0d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>608c31ba-6dc1-4e68-a276-6b9ced6ac4b9</FunctionalBlock>
+    <Handler>ce0d65df-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetJSONWorkProcessDesign</ShortName>
+    <App>d401e0ac-f25e-4fdd-a8ea-f9562571ae97</App>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetJSONWorkProcessDesign</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d50d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>608c31ba-6dc1-4e68-a276-6b9ced6ac4b9</FunctionalBlock>
+    <Handler>d80d65df-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetWorkProcessesForWorkProcessList</ShortName>
+    <App>d401e0ac-f25e-4fdd-a8ea-f9562571ae97</App>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetWorkProcessesForWorkProcessList</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="df0d65df-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>608c31ba-6dc1-4e68-a276-6b9ced6ac4b9</FunctionalBlock>
+    <Handler>e20d65df-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetStartNewWorkProcessDescriptor</ShortName>
+    <App>d401e0ac-f25e-4fdd-a8ea-f9562571ae97</App>
+    <Name>Siemens.SimaticIT.BPFlow.BPFlow.BPPOMModel.ReadingFunctions.GetStartNewWorkProcessDescriptor</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="462046f7-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e27078a3-5432-4987-b52e-01c332b0bdfb</FunctionalBlock>
+    <Handler>492046f7-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>ApplicationLog_GetApplicationLogEntities</ShortName>
+    <App>c602e815-8871-4fd9-a86f-0ca974b8d491</App>
+    <Name>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions.ApplicationLog_GetApplicationLogEntities</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="502046f7-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e27078a3-5432-4987-b52e-01c332b0bdfb</FunctionalBlock>
+    <Handler>532046f7-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>ApplicationLog_FetchApplicationLogMessages</ShortName>
+    <App>c602e815-8871-4fd9-a86f-0ca974b8d491</App>
+    <Name>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions.ApplicationLog_FetchApplicationLogMessages</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="5a2046f7-aaaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e27078a3-5432-4987-b52e-01c332b0bdfb</FunctionalBlock>
+    <Handler>5d2046f7-aaaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetRuleAndExecutionInformation</ShortName>
+    <App>c602e815-8871-4fd9-a86f-0ca974b8d491</App>
+    <Name>Siemens.SimaticIT.ApplicationLog.ApplicationLog.ALPOMModel.ReadingFunctions.GetRuleAndExecutionInformation</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b6592b15-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Task.Task.TSPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>1eefc8ec-221a-4834-ae83-3930b0905522</FunctionalBlock>
+    <Handler>b9592b15-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetTasksForTaskList</ShortName>
+    <App>f18e96ef-d810-483d-a161-cf5357824e3d</App>
+    <Name>Siemens.SimaticIT.Task.Task.TSPOMModel.ReadingFunctions.GetTasksForTaskList</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ab743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>ae743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetAutomationDescriptor</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetAutomationDescriptor</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b5743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>b8743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetAutomationNodeParameters</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetAutomationNodeParameters</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="bf743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>c2743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>ConfigureAutomationChannel</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.ConfigureAutomationChannel</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c9743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>cc743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>CheckAutomationChannelConnection</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.CheckAutomationChannelConnection</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d3743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>d6743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>BrowseOpcUaNodes</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.BrowseOpcUaNodes</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="dd743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>e0743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetArrayValuesForAutomationNodeTypeParameters</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetArrayValuesForAutomationNodeTypeParameters</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e0ef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>aff7a0e8-df78-417b-ab05-bd10c374923c</FunctionalBlock>
+    <Handler>e3ef282d-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetAttachmentsNotAssignedToFailure</ShortName>
+    <App>adcc0cdf-1e7d-4d90-b74b-439bae952a47</App>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetAttachmentsNotAssignedToFailure</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="eaef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>aff7a0e8-df78-417b-ab05-bd10c374923c</FunctionalBlock>
+    <Handler>edef282d-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetAttachmentFile</ShortName>
+    <App>adcc0cdf-1e7d-4d90-b74b-439bae952a47</App>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetAttachmentFile</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f4ef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>aff7a0e8-df78-417b-ab05-bd10c374923c</FunctionalBlock>
+    <Handler>f7ef282d-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetFailuresNotBindedToAttachment</ShortName>
+    <App>adcc0cdf-1e7d-4d90-b74b-439bae952a47</App>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetFailuresNotBindedToAttachment</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="feef282d-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>aff7a0e8-df78-417b-ab05-bd10c374923c</FunctionalBlock>
+    <Handler>01f0282d-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetFailures</ShortName>
+    <App>adcc0cdf-1e7d-4d90-b74b-439bae952a47</App>
+    <Name>Siemens.OpcenterEX.FN.Defect.Defect.DFPOMModel.ReadingFunctions.GetFailures</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f9eccb9f-9f54-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e2c77d0a-b068-4642-a859-593251921bea</FunctionalBlock>
+    <Handler>e97453f8-0278-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetCheckItemTypeEnum</ShortName>
+    <App>862bf7ff-c656-491d-9491-ee523a2b3150</App>
+    <Name>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.ReadingFunctions.GetCheckItemTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="03edcb9f-9f54-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>e2c77d0a-b068-4642-a859-593251921bea</FunctionalBlock>
+    <Handler>f77453f8-0278-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetToolCheckTasks</ShortName>
+    <App>862bf7ff-c656-491d-9491-ee523a2b3150</App>
+    <Name>Xunsheng.Mom.ZMKG.BasicDataApp.BasicDataApp.BDPOMModel.ReadingFunctions.GetToolCheckTasks</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e7743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>ea743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>GetArrayValuesForAutomationNodeInstanceParameters</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.GetArrayValuesForAutomationNodeInstanceParameters</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c8080c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>9b286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetInspectionResultRecordResultEnum</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetInspectionResultRecordResultEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f1743821-abaf-ea11-8427-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>c8b6f9a7-fc7e-4338-9179-0e2b8d8c4612</FunctionalBlock>
+    <Handler>f4743821-abaf-ea11-8427-000c29b311d9</Handler>
+    <ShortName>RetrieveServerCertificate</ShortName>
+    <App>a26fec8c-6148-49b5-a52d-5056b07aa79e</App>
+    <Name>Siemens.SimaticIT.Automation.Automation.AGPOMModel.ReadingFunctions.RetrieveServerCertificate</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f0080c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>d3286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetStationCallMaterialConfirm</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationCallMaterialConfirm</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d7520f33-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>70ca18df-bf70-4d2e-a002-e3227e32e92f</FunctionalBlock>
+    <Handler>f8c2a9a7-a175-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetRepairTypeEnum</ShortName>
+    <App>f0d353f6-697f-41e6-9ec3-54009da5b864</App>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetRepairTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e1520f33-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>70ca18df-bf70-4d2e-a002-e3227e32e92f</FunctionalBlock>
+    <Handler>06c3a9a7-a175-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetMaintenanceItemTypeEnum</ShortName>
+    <App>f0d353f6-697f-41e6-9ec3-54009da5b864</App>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetMaintenanceItemTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="eb520f33-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>70ca18df-bf70-4d2e-a002-e3227e32e92f</FunctionalBlock>
+    <Handler>14c3a9a7-a175-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetEquipmentMaintenancePlans</ShortName>
+    <App>f0d353f6-697f-41e6-9ec3-54009da5b864</App>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetEquipmentMaintenancePlans</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f5520f33-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>70ca18df-bf70-4d2e-a002-e3227e32e92f</FunctionalBlock>
+    <Handler>22c3a9a7-a175-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetEquipmentMaintenanceTasks</ShortName>
+    <App>f0d353f6-697f-41e6-9ec3-54009da5b864</App>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetEquipmentMaintenanceTasks</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ff520f33-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>70ca18df-bf70-4d2e-a002-e3227e32e92f</FunctionalBlock>
+    <Handler>30c3a9a7-a175-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetEquipmentRepairRecords</ShortName>
+    <App>f0d353f6-697f-41e6-9ec3-54009da5b864</App>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetEquipmentRepairRecords</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="09530f33-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>70ca18df-bf70-4d2e-a002-e3227e32e92f</FunctionalBlock>
+    <Handler>3ec3a9a7-a175-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetScrapRecords</ShortName>
+    <App>f0d353f6-697f-41e6-9ec3-54009da5b864</App>
+    <Name>Xunsheng.Mom.ZMKG.EquipmentInfoApp.EquipmentInfoApp.EAPOMModel.ReadingFunctions.GetScrapRecords</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="a5d55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>f43ca298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetWorkOrderAsFlowCards</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetWorkOrderAsFlowCards</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ffd55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>723da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetGanttChartData</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetGanttChartData</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="dc080c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>b7286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetStationReturnMaterialOrderTypeEnum</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationReturnMaterialOrderTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e6080c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>c5286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetMaterialSpecificationASCallOrder</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationASCallOrder</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="04090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>ef286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetStationReturnMaterialOrderItem</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationReturnMaterialOrderItem</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="0e090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>fd286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetReasons</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetReasons</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="18090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>0b296132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetMaterialSpecificationByBatch</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationByBatch</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="22090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>19296132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetStationCallMaterialConfirmsByCallOrderId</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationCallMaterialConfirmsByCallOrderId</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="2c090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>27296132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetBillOfComponentsByProductPickingOrder</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetBillOfComponentsByProductPickingOrder</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="36090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>35296132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetMaterialSpecificationsAsBoCByProductPickingOrder</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationsAsBoCByProductPickingOrder</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="40090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>43296132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetMaterialSpecificationAsStock</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationAsStock</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="4a090c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>51296132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetMaterialSpecificationAsShortageItem</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetMaterialSpecificationAsShortageItem</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b70b2a8e-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>d5aa13e4-374b-4e1f-b97c-1d7400007b00</FunctionalBlock>
+    <Handler>1bed5894-4273-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetWorkExceptions</ShortName>
+    <App>d676af72-2493-41fd-977b-5f0642f6f34e</App>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions.GetWorkExceptions</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c10b2a8e-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>d5aa13e4-374b-4e1f-b97c-1d7400007b00</FunctionalBlock>
+    <Handler>29ed5894-4273-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetMaterialShortageItemTypeEnum</ShortName>
+    <App>d676af72-2493-41fd-977b-5f0642f6f34e</App>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions.GetMaterialShortageItemTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="cb0b2a8e-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>d5aa13e4-374b-4e1f-b97c-1d7400007b00</FunctionalBlock>
+    <Handler>37ed5894-4273-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetMaterialShortageItems</ShortName>
+    <App>d676af72-2493-41fd-977b-5f0642f6f34e</App>
+    <Name>Xunsheng.Mom.ZMKG.WorkExceptionApp.WorkExceptionApp.WEPOMModel.ReadingFunctions.GetMaterialShortageItems</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f7f75b6f-cab1-ea11-8429-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.AuditTrail.AuditTrail.ATPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>fcf12111-8779-4667-a7bf-6c03b30e3523</FunctionalBlock>
+    <Handler>faf75b6f-cab1-ea11-8429-000c29b311d9</Handler>
+    <ShortName>GetDeployedRoles</ShortName>
+    <App>c7e26508-4170-4dd8-a1df-a514e3693233</App>
+    <Name>Siemens.SimaticIT.AuditTrail.AuditTrail.ATPOMModel.ReadingFunctions.GetDeployedRoles</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="4779507b-cab1-ea11-8429-000c29b311d9">
+    <AssemblyName>Siemens.SimaticIT.Label.Label.LBPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>6a1a0f56-12e9-4ac6-ae8c-e49937c542ab</FunctionalBlock>
+    <Handler>4a79507b-cab1-ea11-8429-000c29b311d9</Handler>
+    <ShortName>GetPrintLabelDescriptor</ShortName>
+    <App>bb8f3615-7cbe-4b30-ad7d-dcbd119f2d15</App>
+    <Name>Siemens.SimaticIT.Label.Label.LBPOMModel.ReadingFunctions.GetPrintLabelDescriptor</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d8287db6-a054-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.NotificationApp.NotificationApp.NAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>760883bf-baf4-4e95-aad8-2d36ac8b1cff</FunctionalBlock>
+    <Handler>da82806b-9f78-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetNotification_OP</ShortName>
+    <App>dfcf1725-e88e-4dbb-9f5c-831ace26fa75</App>
+    <Name>Xunsheng.Mom.ZMKG.NotificationApp.NotificationApp.NAPOMModel.ReadingFunctions.GetNotification_OP</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="67b23959-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>59472bd5-8ea1-4365-9885-33115dc17a5a</FunctionalBlock>
+    <Handler>1650a97a-4173-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetFilesByFileIds</ShortName>
+    <App>df7f0a0c-92a7-48cb-9d3f-e5e17fa5946a</App>
+    <Name>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.ReadingFunctions.GetFilesByFileIds</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="71b23959-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>59472bd5-8ea1-4365-9885-33115dc17a5a</FunctionalBlock>
+    <Handler>2450a97a-4173-eb11-8473-000c295a2155</Handler>
+    <ShortName>GetOutsourceTasks</ShortName>
+    <App>df7f0a0c-92a7-48cb-9d3f-e5e17fa5946a</App>
+    <Name>Xunsheng.Mom.ZMKG.OutsourcingManageApp.OutsourcingManageApp.OMPOMModel.ReadingFunctions.GetOutsourceTasks</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d2080c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>a9286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetInspectionResultRecordTypeEnum</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetInspectionResultRecordTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c50ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>4686de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetWarehouseInOutHistoryDetails</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetWarehouseInOutHistoryDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="cf0ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>5486de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetRealTimeStockInfos</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetRealTimeStockInfos</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d90ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>6286de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetRealTimeStockInOutHistorys</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetRealTimeStockInOutHistorys</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="fa080c3a-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>cc4704e0-4dbd-4484-9dc3-600b0b9c72ec</FunctionalBlock>
+    <Handler>e1286132-6b7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetStationCallMaterialOrderItem</ShortName>
+    <App>aeb7e926-45f8-4294-8ef2-fe658ea53b0f</App>
+    <Name>Xunsheng.Mom.ZMKG.ProductionProcessApp.ProductionProcessApp.PPPOMModel.ReadingFunctions.GetStationCallMaterialOrderItem</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="7f0ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>e485de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetProductPickingOrders</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductPickingOrders</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="890ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>f285de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetProductPickingOrderDetails</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductPickingOrderDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="930ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>0086de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetProductMaterialReturnOrders</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductMaterialReturnOrders</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="9d0ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>0e86de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetProductMaterialReceives</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductMaterialReceives</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="a70ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>1c86de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetProductMaterialReturnOrderDetails</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetProductMaterialReturnOrderDetails</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b10ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>2a86de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetWarehouseInOutHistoryTypeEnum</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetWarehouseInOutHistoryTypeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="bb0ae077-a254-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>101dc47b-7467-40f7-abd1-a1d72346c70d</FunctionalBlock>
+    <Handler>3886de8a-a078-eb11-8475-000c295a2155</Handler>
+    <ShortName>GetWarehouseInOutHistorys</ShortName>
+    <App>bcf469d2-be05-4b84-99fb-543994cec31d</App>
+    <Name>Xunsheng.Mom.ZMKG.WIPApp.WIPApp.WPPOMModel.ReadingFunctions.GetWarehouseInOutHistorys</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="afd55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>023da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetProductionOrders</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetProductionOrders</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="b9d55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>103da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetPlanWorkOrders</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetPlanWorkOrders</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="c3d55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>1e3da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetControlCodeEnum</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetControlCodeEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="cdd55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>2c3da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetTemporaryTaskManagementStatusEnum</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetTemporaryTaskManagementStatusEnum</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="d7d55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>3a3da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetBillOfComponents</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetBillOfComponents</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="e1d55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>483da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetWorkHoursRecords</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetWorkHoursRecords</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="ebd55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>563da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetAsPlannedBoPByMaterialNId</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetAsPlannedBoPByMaterialNId</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+  <ReadingFunction Id="f5d55841-a154-eb11-845f-000c295a2155">
+    <AssemblyName>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <FunctionalBlock>7c8bbc1e-e317-47ac-a0b7-1ccae74f003e</FunctionalBlock>
+    <Handler>643da298-6a7a-eb11-8477-000c295a2155</Handler>
+    <ShortName>GetWorkOrdersFromProductionOrder</ShortName>
+    <App>4ac89ef4-5044-48bc-9b23-7515813c7d7e</App>
+    <Name>Xunsheng.Mom.ZMKG.OrderApp.OrderApp.OAPOMModel.ReadingFunctions.GetWorkOrdersFromProductionOrder</Name>
+    <ReadingFunctionType>Undefined</ReadingFunctionType>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ReadingFunction>
+</Items>

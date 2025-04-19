@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <ArchiveDatabaseInfo Id="0488e92b-74ec-4b99-a4f7-5f5cd3e114e4">
+    <CommandTimeout>9999000</CommandTimeout>
+    <ConnectionTimeout>9999000</ConnectionTimeout>
+    <DataSource>WIN-T0UB8U8353R</DataSource>
+    <DatabaseType>MSSQLServer</DatabaseType>
+    <InitialCatalog>U4DMArchiving</InitialCatalog>
+    <NumberOfRetries>50</NumberOfRetries>
+    <RetriesDelay>500</RetriesDelay>
+    <Schema></Schema>
+    <Name>MOMArchive</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ArchiveDatabaseInfo>
+</Items>

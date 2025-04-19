@@ -1,0 +1,14 @@
+<projectmanifest>
+  <datamodels>
+    <datamodel>
+      <assembly>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+      <mode>WR</mode>
+      <domain>OperationalData</domain>
+    </datamodel>
+    <datamodel>
+      <assembly>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+      <mode>RD</mode>
+      <domain>OperationalData</domain>
+    </datamodel>
+  </datamodels>
+</projectmanifest>

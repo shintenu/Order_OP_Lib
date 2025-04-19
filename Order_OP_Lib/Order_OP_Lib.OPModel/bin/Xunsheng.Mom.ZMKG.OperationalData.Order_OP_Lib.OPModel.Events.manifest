@@ -1,0 +1,79 @@
+<eventroot>
+<events>
+        <event>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnProductionOrderCreated</name>
+                <shortname>OnProductionOrderCreated</shortname>
+                <description> 生产订单创建完成</description>
+                <assembly>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                <dotneteventtype></dotneteventtype>
+                <eventtype>Application</eventtype>
+                <domain>OperationalData</domain>
+                <taglist>
+                </taglist>
+                <securable>true</securable>
+        </event>
+        <event>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderCreated</name>
+                <shortname>OnWorkOrderCreated</shortname>
+                <description> 生产订单创建完成</description>
+                <assembly>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                <dotneteventtype></dotneteventtype>
+                <eventtype>Application</eventtype>
+                <domain>OperationalData</domain>
+                <taglist>
+                </taglist>
+                <securable>true</securable>
+        </event>
+        <event>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderVerified</name>
+                <shortname>OnWorkOrderVerified</shortname>
+                <description> 生产订单创建完成</description>
+                <assembly>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                <dotneteventtype></dotneteventtype>
+                <eventtype>Application</eventtype>
+                <domain>OperationalData</domain>
+                <taglist>
+                </taglist>
+                <securable>true</securable>
+        </event>
+        <event>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OrderEvent</name>
+                <shortname>OrderEvent</shortname>
+                <description></description>
+                <assembly>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                <dotneteventtype></dotneteventtype>
+                <eventtype>Application</eventtype>
+                <domain>OperationalData</domain>
+                <taglist>
+                </taglist>
+                <securable>true</securable>
+        </event>
+</events>
+<event_handlers>
+        <event_handler>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnProductionOrderCreated_HandlerShell</name>
+                <assembly></assembly>
+                <event_name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnProductionOrderCreated</event_name>
+                <target_cpu></target_cpu>
+                <dependencies></dependencies>
+        </event_handler>
+        <event_handler>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderCreated_HandlerShell</name>
+                <assembly></assembly>
+                <event_name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderCreated</event_name>
+                <target_cpu></target_cpu>
+                <dependencies></dependencies>
+        </event_handler>
+        <event_handler>
+                <name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderVerified_HandlerShell</name>
+                <assembly></assembly>
+                <event_name>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderVerified</event_name>
+                <target_cpu></target_cpu>
+                <dependencies></dependencies>
+        </event_handler>
+</event_handlers>
+<signals>
+</signals>
+<event_subscriptions>
+</event_subscriptions>
+</eventroot>

@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Role Id="0ea0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>1ba0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>24a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>29a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>30a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>46a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>49a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>4ca0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>35a0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>3ca0aa59-885b-e511-827c-0050569f6b31</Id>
+      <Id>39c51a5b-6e79-4f6c-b364-63ae2572a0ba</Id>
+      <Id>346c9db9-bdb6-47e2-8517-3e13ad4207dd</Id>
+    </FunctionRights>
+    <IsSystemRole>true</IsSystemRole>
+    <Name>SysAdmin</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Role>
+  <Role Id="8fa0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>a91a2f98-93ed-4c44-8dcc-2ddab12616a2</Id>
+      <Id>1d5f2c22-ed69-49b2-97a5-eaaf950d9e0f</Id>
+      <Id>6d1a4f28-8919-4068-b206-8cad0f05ec78</Id>
+      <Id>038b4e09-cb90-4ad1-9c5b-afd45a36ecdc</Id>
+      <Id>69a9c1ab-0bf3-43f4-8040-2ce83075a2eb</Id>
+    </FunctionRights>
+    <IsSystemRole>true</IsSystemRole>
+    <Name>AccessControlViewer</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Role>
+  <Role Id="9fa0aa59-885b-e511-827c-0050569f6b31">
+    <FunctionRights>
+      <Id>a91a2f98-93ed-4c44-8dcc-2ddab12616a2</Id>
+      <Id>1d5f2c22-ed69-49b2-97a5-eaaf950d9e0f</Id>
+      <Id>6d1a4f28-8919-4068-b206-8cad0f05ec78</Id>
+      <Id>038b4e09-cb90-4ad1-9c5b-afd45a36ecdc</Id>
+      <Id>69a9c1ab-0bf3-43f4-8040-2ce83075a2eb</Id>
+      <Id>d4277d45-1a19-4e5e-aad1-04b08e6f91ec</Id>
+      <Id>13511c59-7460-4fa5-970f-69e26ffaff9c</Id>
+      <Id>08102481-f8cf-4e03-ad96-e37452b6ddc6</Id>
+      <Id>8a3d80a9-0b0f-4fda-ab54-f3eb9737d0c8</Id>
+      <Id>32698671-a78e-48e5-a417-4db3fd448641</Id>
+    </FunctionRights>
+    <IsSystemRole>true</IsSystemRole>
+    <Name>AccessControlAdmin</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Role>
+  <Role Id="fff822cb-2c18-4ef3-a21e-ebdec7152abe">
+    <FunctionRights>
+      <Id>351e0048-b6b5-4973-b5f4-57b01d82e41d</Id>
+    </FunctionRights>
+    <IsSystemRole>true</IsSystemRole>
+    <Name>SystemMonitoring</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Role>
+</Items>

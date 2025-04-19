@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <MTCleaningCondition Id="45ecc17e-ff0d-40c1-b976-c5f41e7e85a1">
+    <Name>All_ToBeCleaned_Entities</Name>
+    <Expression>[{  "Op": "and",  "FId": "ToBeCleaned",  "Tp": "boolean",  "EqOp": "=",  "Val": true }]</Expression>
+    <IsSystemEntity>true</IsSystemEntity>
+  </MTCleaningCondition>
+</Items>

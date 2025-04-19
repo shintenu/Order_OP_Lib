@@ -1,0 +1,221 @@
+<!doctype html>
+<html><head><title>CreateWorkOrderAsFlowCard</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="CreateWorkOrderAsFlowCard">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_Commands.CreateWorkOrderAsFlowCard">
+<meta name="udoc:page_type" content="Command">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>CreateWorkOrderAsFlowCard Command</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>This command creates a Work Order.</p>
+</section>
+<section name="Properties"><h3>Input</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="NId_Name"><b>NId</b></td>
+<td id="NId_Type">String</td>
+<td id="NId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="NId_Description">
+<p>Natural identifier of the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Name_Name"><b>Name</b></td>
+<td id="Name_Type">String</td>
+<td id="Name_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Name_Description">
+<p>Name of the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="EstimatedStartTime_Name"><b>EstimatedStartTime</b></td>
+<td id="EstimatedStartTime_Type">DateTimeOffset</td>
+<td id="EstimatedStartTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="EstimatedStartTime_Description"><p>Time when the Work Order is estimated to start.</p>
+</td>
+</tr>
+<tr><td id="EstimatedEndTime_Name"><b>EstimatedEndTime</b></td>
+<td id="EstimatedEndTime_Type">DateTimeOffset</td>
+<td id="EstimatedEndTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="EstimatedEndTime_Description"><p>Time when the Work Order is estimated to end.</p>
+</td>
+</tr>
+<tr><td id="DueDate_Name"><b>DueDate</b></td>
+<td id="DueDate_Type">DateTimeOffset</td>
+<td id="DueDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="DueDate_Description"><p>Date when the Work Order is expected to be completed.</p>
+</td>
+</tr>
+<tr><td id="FinalMaterialId_Name"><b>FinalMaterialId</b></td>
+<td id="FinalMaterialId_Type">Guid</td>
+<td id="FinalMaterialId_Attributes" class="adjust"></td>
+<td id="FinalMaterialId_Description"><p>Identifier of the Final Material.</p>
+</td>
+</tr>
+<tr><td id="ParentOrderId_Name"><b>ParentOrderId</b></td>
+<td id="ParentOrderId_Type">Guid</td>
+<td id="ParentOrderId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ParentOrderId_Description"><p>Identifier of the parent Work Order.</p>
+</td>
+</tr>
+<tr><td id="ReworkOfOrderId_Name"><b>ReworkOfOrderId</b></td>
+<td id="ReworkOfOrderId_Type">Guid</td>
+<td id="ReworkOfOrderId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ReworkOfOrderId_Description"><p>Identifier of the Work Order created as a result of rework. </p>
+</td>
+</tr>
+<tr><td id="InitialQuantity_Name"><b>InitialQuantity</b></td>
+<td id="InitialQuantity_Type">decimal</td>
+<td id="InitialQuantity_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="InitialQuantity_Description"><p>Initial quantity of material required to start the Work Order.</p>
+</td>
+</tr>
+<tr><td id="Plant_Name"><b>Plant</b></td>
+<td id="Plant_Type">String</td>
+<td id="Plant_Attributes" class="adjust"></td>
+<td id="Plant_Description">
+<p>Plant where the Work Order is executed.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Notes_Name"><b>Notes</b></td>
+<td id="Notes_Type">String</td>
+<td id="Notes_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Notes_Description">
+<p>Notes related to the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ProcessId_Name"><b>ProcessId</b></td>
+<td id="ProcessId_Type">Guid</td>
+<td id="ProcessId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProcessId_Description"><p>Identifier of the Process.</p>
+</td>
+</tr>
+<tr><td id="ProductionTypeNId_Name"><b>ProductionTypeNId</b></td>
+<td id="ProductionTypeNId_Type">String</td>
+<td id="ProductionTypeNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProductionTypeNId_Description">
+<p>Natural identifier of the Production Type. Possible values of Production Type are: <strong>FullQuantity</strong>, <strong>TransferBatch</strong>, <strong>FullSerialized</strong>, <strong>Serialized</strong>, <strong>FlexibleBatch</strong> and <strong>FlexibleSerialized</strong>.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ERPOrder_Name"><b>ERPOrder</b></td>
+<td id="ERPOrder_Type">String</td>
+<td id="ERPOrder_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ERPOrder_Description">
+<p>ERP Order related to this Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ParentBatch_Name"><b>ParentBatch</b></td>
+<td id="ParentBatch_Type">String</td>
+<td id="ParentBatch_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ParentBatch_Description">
+<p>Parent batch of this Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="BatchId_Name"><b>BatchId</b></td>
+<td id="BatchId_Type">String</td>
+<td id="BatchId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="BatchId_Description">
+<p>Identifier of the batch of the Work Order provided that the Production Type of the Work Order is of type <strong>TransferBatch</strong> or <strong>FullQuantity</strong>.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Priority_Name"><b>Priority</b></td>
+<td id="Priority_Type">Int32</td>
+<td id="Priority_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Priority_Description"><p>Priority of the Work Order.</p>
+</td>
+</tr>
+<tr><td id="Sequence_Name"><b>Sequence</b></td>
+<td id="Sequence_Type">Int32</td>
+<td id="Sequence_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Sequence_Description"><p>Sequence of the Work Order among other Work Orders generated by the Processes within the same AsPlanned.</p>
+</td>
+</tr>
+<tr><td id="Enterprise_Name"><b>Enterprise</b></td>
+<td id="Enterprise_Type">String</td>
+<td id="Enterprise_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Enterprise_Description">
+<p>Identifier of the Equipment Graph Configuration.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="PlannedTargetQuantity_Name"><b>PlannedTargetQuantity</b></td>
+<td id="PlannedTargetQuantity_Type">decimal</td>
+<td id="PlannedTargetQuantity_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="PlannedTargetQuantity_Description"><p>(only if the Production Type is <strong>FlexibleBatch</strong> or <strong>FlexibleSerialized</strong>) Value indicating the quantity of Material that the Work Order is expected to produce.</p>
+</td>
+</tr>
+<tr><td id="ActualTargetQuantity_Name"><b>ActualTargetQuantity</b></td>
+<td id="ActualTargetQuantity_Type">decimal</td>
+<td id="ActualTargetQuantity_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ActualTargetQuantity_Description"><p>Value indicating the actual quantity of the Material produced by the Work Order.</p>
+</td>
+</tr>
+<tr><td id="TargetQuantity_Name"><b>TargetQuantity</b></td>
+<td id="TargetQuantity_Type">decimal</td>
+<td id="TargetQuantity_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="TargetQuantity_Description"><p>Value indicating the target quantity of the Material produced by the Work Order.</p>
+</td>
+</tr>
+<tr><td id="TeamNId_Name"><b>TeamNId</b></td>
+<td id="TeamNId_Type">String</td>
+<td id="TeamNId_Attributes" class="adjust"></td>
+<td id="TeamNId_Description">
+<p>-<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="PlanWorkOrderId_Name"><b>PlanWorkOrderId</b></td>
+<td id="PlanWorkOrderId_Type">Guid</td>
+<td id="PlanWorkOrderId_Attributes" class="adjust"></td>
+<td id="PlanWorkOrderId_Description"><p>-</p>
+</td>
+</tr>
+</table>
+</section>
+<section name="Output"><h3>Output</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="Id_Name"><b>Id</b></td>
+<td id="Id_Type">Guid</td>
+<td id="Id_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Id_Description"><p>Identifier of the Work Order.</p>
+</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

@@ -1,0 +1,40 @@
+VERSION '01.13'
+
+///生产订单创建完成
+[@Guid(eebb0562-c9f7-4ef7-81a4-37de1c7a7a57)]
+EVENT OnProductionOrderCreated
+WITH
+    Id AS Guid
+
+///生产订单创建完成
+[@Guid(100c2480-7114-4e62-8272-5146582cacff)]
+EVENT OnWorkOrderCreated
+WITH
+    Ids AS list of Guid
+
+///生产订单创建完成
+[@Guid(10d0e178-f36c-4e8d-9761-b1bfc36cc881)]
+EVENT OnWorkOrderVerified
+WITH
+    Id AS Guid
+
+[@Guid(e9ee1908-540b-4ed7-aad6-8dd533c6f258)]
+EVENT OrderEvent
+WITH
+    [Optional]
+    Id AS Guid
+    [Optional]
+    Ids AS list of Guid
+
+[Reliable]
+[@Guid(539e05ca-593f-4a70-b6b1-4993bf0260d6)]
+EVENTHANDLER OnProductionOrderCreated_Handler LINKED TO Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnProductionOrderCreated
+
+[Reliable]
+[@Guid(255b4e6c-9464-4797-9a5f-8441a2222d40)]
+EVENTHANDLER OnWorkOrderCreated_Handler LINKED TO Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderCreated
+
+[Reliable]
+[@Guid(79a06690-c38e-45a1-8b61-c88b21013899)]
+EVENTHANDLER OnWorkOrderVerified_Handler LINKED TO Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events.OnWorkOrderVerified
+

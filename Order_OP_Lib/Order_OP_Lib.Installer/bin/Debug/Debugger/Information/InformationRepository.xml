@@ -1,0 +1,296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <InformationRepository Id="656116ae-e81d-42f5-ada5-a97f8f2c3a0a">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>50632f4e-b0a8-4c43-916a-33b13e2bea63</Id>
+    </Storage>
+    <Name>BasicDataApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="b85e2f92-2344-4443-adc0-abf17cc7fa1c">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>f0a9ff89-123e-43ea-b3b2-9161b94e7032</Id>
+    </Storage>
+    <Name>EquipmentInfoApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="b9b6c341-0602-4a93-b0b4-c7e86e9ab947">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>4eea3cba-a3b6-4828-b431-9574106f05a6</Id>
+    </Storage>
+    <Name>FileInfoAPP</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="7519e255-2800-4f78-96f0-5ab5981d35a7">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>8ff370e4-cb49-4900-835a-f31df4a3b1cf</Id>
+    </Storage>
+    <Name>NotificationApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="8ac1c3f9-e107-4522-80ce-c990c69089a6">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>c4604475-861e-4d32-9d27-dcb6140ed95b</Id>
+    </Storage>
+    <Name>OrderApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="a2c365f8-e363-401e-b10a-91b6ce585a67">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>7be4c966-04ac-4f7d-a656-39e8d45fea44</Id>
+    </Storage>
+    <Name>OutsourcingManageApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="3f9c03bf-f45c-4839-bd36-940634cbba69">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>1dcc856b-e64d-4b7c-aa6a-4ff9f8a19e10</Id>
+    </Storage>
+    <Name>ProductionProcessApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="1793cdea-efb7-42e5-b90f-ed0be38c8454">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>e6e2ed96-c005-40f2-8eab-e4a109ae05cb</Id>
+    </Storage>
+    <Name>ReportManageApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="87df8c60-85aa-49d5-9092-017c95d8efe2">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>924a3a0a-f8c2-40e6-8265-59101bfa5d13</Id>
+    </Storage>
+    <Name>WIPApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="f5a02ca5-580f-43e3-bdf9-e5a37242d899">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>1acefac2-fc6c-43f5-8d54-7e693c17451c</Id>
+    </Storage>
+    <Name>WorkExceptionApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="4e3e3018-8c82-4cd0-b531-28c7505c06ea">
+    <DefaultDatabase>6d09ba51-e1da-496d-9ab0-16bb8992ad92</DefaultDatabase>
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>8ec82466-fb97-40db-ae7d-c3117111b49e</Id>
+      <Id>7b7ddfac-57d2-483d-8501-6969f3daf711</Id>
+      <Id>3e98948c-08ad-42b4-bbbd-f8155b8135d0</Id>
+      <Id>bfbe11e1-39cd-42ac-8ae0-10f67f439023</Id>
+      <Id>3f6150cb-a36c-4cc1-b32d-a0d767d1f542</Id>
+      <Id>4db841f0-50b1-43a4-a705-7b0a21507b5e</Id>
+      <Id>4f5eba8c-fb41-460f-bfac-da625a1bc009</Id>
+      <Id>f27f35c9-af00-4aa4-bd16-2c482d76e306</Id>
+      <Id>317614a3-9a68-413b-8cf7-c0bc30dcc022</Id>
+      <Id>a1780ba2-50ec-4369-8fa1-71e31e1b35e9</Id>
+      <Id>b0630aac-99f4-43a6-adf8-f9c26b6ca83e</Id>
+      <Id>dd2dfe42-9906-4a26-bee3-3be7ab286edf</Id>
+      <Id>9d562a7e-cbce-4084-a008-5e0babf1307c</Id>
+      <Id>4b05152a-26d8-4cf5-a029-9a4837c584bf</Id>
+      <Id>b6c3143a-f733-483e-b233-6ff425ad2689</Id>
+      <Id>cb1bed15-7ab4-462a-bc12-22a44b2ae281</Id>
+      <Id>619ba000-5979-4efc-ad01-5c97cd73e913</Id>
+      <Id>1c4e5ff1-66fb-45c2-aa84-b269d60e45cf</Id>
+      <Id>0d3e9b88-93a6-45a3-b103-4f3fc46b31a9</Id>
+      <Id>c104c776-c5e8-405b-810f-1ac82a534d7b</Id>
+      <Id>df02f19d-53b0-447d-8b1e-bff71043b28c</Id>
+      <Id>0e377823-c344-4356-bac6-f7c533091a45</Id>
+      <Id>5455337b-4893-4efa-8398-b5c296dc60db</Id>
+      <Id>1e00a95e-8ca1-4e62-82ad-f9cfbab39c0a</Id>
+      <Id>6ab6b789-7d51-44f3-8020-714dbcb1580b</Id>
+      <Id>614b75f0-49c1-4168-a057-57e2331c344c</Id>
+      <Id>cfff485f-3403-43ac-a746-387c31e87495</Id>
+      <Id>6834c6a1-c9e8-4899-830a-a7b862bcf10a</Id>
+      <Id>db17de86-eed8-4966-8ff8-c681febf8673</Id>
+      <Id>0bb0a41a-137c-4fbb-93e2-394560242712</Id>
+      <Id>0bd31f36-adb8-4126-97e9-ba4c6d21291c</Id>
+    </Storage>
+    <Name>MOM-READ</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="bfe82e06-a631-4b54-b5c8-50d4d3830162">
+    <DefaultDatabase>6d09ba51-e1da-496d-9ab0-16bb8992ad92</DefaultDatabase>
+    <Mode>WR</Mode>
+    <Storage>
+      <Id>07d99f70-6246-4e0b-99f7-2896ae8ff2dd</Id>
+      <Id>4c4e947a-a993-4643-9a52-2ca990d8aa4c</Id>
+      <Id>c459b0f4-41da-4274-9532-1a80913e6f6c</Id>
+      <Id>f7e4150c-6603-44be-b2ac-1e60303f575f</Id>
+      <Id>93b69b70-8821-4095-82f8-445dd34e5065</Id>
+      <Id>b26bc2c4-9dcf-4298-9766-cd3fd847e44a</Id>
+      <Id>59a881ef-7e99-473c-8b3c-7f79b7505262</Id>
+      <Id>de48282f-02e6-4ea1-aa9b-c01a059ce57f</Id>
+      <Id>4f2104f8-1e15-4179-b946-8adb8b05b6e8</Id>
+      <Id>db2ba64e-ff2c-4a7a-a938-d70df15a8928</Id>
+      <Id>63923546-178e-4266-9c30-e83375d92672</Id>
+      <Id>1074a11b-2bf7-4356-af89-29ba6992d15c</Id>
+      <Id>f1cc5162-cd72-44bf-a2f7-929691c01d54</Id>
+      <Id>38039a4d-9b74-4014-9f6e-50460855f6cd</Id>
+      <Id>219668e0-722e-4e02-b4c4-4895f3f6f456</Id>
+      <Id>844fdf5a-05b7-48d9-8c98-e3107da9ae38</Id>
+      <Id>6b9b8b4c-86c3-4c87-b83a-13e973deb35e</Id>
+      <Id>e58cd79f-8e47-4dd8-bddd-86b8fb6ef5a4</Id>
+      <Id>a4088fd6-2480-4cb6-ae65-dd34a2811517</Id>
+      <Id>08124586-bd5b-4ee9-b4c7-8412ebebf917</Id>
+      <Id>98df59bb-47c3-4587-b8e9-8419baafa181</Id>
+      <Id>ea911147-df76-4ff8-bebf-b51cdad93a98</Id>
+      <Id>25e18fd9-951d-4def-bbad-5a6c6ea6522a</Id>
+      <Id>99f5231e-0cab-4044-be71-25f0a4ab45ff</Id>
+      <Id>be33ae9d-5f2f-493c-a417-4ec2aac44bc7</Id>
+      <Id>e9e67a00-2f4b-4f43-8631-281f9be237f8</Id>
+      <Id>1360d9a1-e006-4289-85bc-268500e9920d</Id>
+      <Id>ff2f547a-e2e5-4fbd-b75d-42db93f99712</Id>
+      <Id>78192ec1-83d1-4030-9d35-f62ec1e8958a</Id>
+      <Id>895116dd-32a5-4f55-a71b-f16b31f9ee9b</Id>
+      <Id>3b1e2e60-0b83-4994-a6d9-35202ceebd88</Id>
+    </Storage>
+    <Name>MOM-WRITE</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="23b56b2b-5cec-403e-924f-df9145b788ae">
+    <DefaultDatabase>6d09ba51-e1da-496d-9ab0-16bb8992ad92</DefaultDatabase>
+    <Mode>ES</Mode>
+    <Storage />
+    <Name>MOM-EVENTSTORE</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="df949803-a7e9-43d9-a682-b249c9ae3f8d">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>fc54a740-7d6c-4b54-8f1d-f7465ef16ad5</Id>
+    </Storage>
+    <Name>System</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="49400716-2ada-4f57-afc5-9ffa9c58961c">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>67f1c976-b617-4e20-b322-6f81b498a106</Id>
+    </Storage>
+    <Name>AppU4DM</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="dbf57412-bbf6-442f-a917-1b4f7afdc158">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>e4f608c4-6f7f-4396-933c-1919ed3fbb43</Id>
+    </Storage>
+    <Name>DataSegregation</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="048e016a-4cba-4cc3-90c8-d50b7099fbdf">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>3250e0bf-c3b8-43ac-824d-1b8608113e41</Id>
+    </Storage>
+    <Name>Personnel</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="e978739d-89bc-4714-a20e-53a0ebcf8f63">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>2165bdd5-fc72-4bb9-9ebb-7f020ab45cc6</Id>
+    </Storage>
+    <Name>Reference</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="abcb602c-ae46-40bd-9fd6-95e162bc732e">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>2e58fd90-d260-4b5c-8500-5aebf7c3f3df</Id>
+    </Storage>
+    <Name>Equipment</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="b0e65481-017b-4511-b7c9-7da9650ccf36">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>db358d7c-cc72-4eb7-b7d7-e547cff85798</Id>
+    </Storage>
+    <Name>WorkInstruction</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="547996fe-5c6c-4452-bc9f-2892bcac90f4">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>f6f67a89-4d88-41fc-9dfc-e68b6d36c6a7</Id>
+    </Storage>
+    <Name>Material</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="d7ba0efa-b7b3-4694-b3d6-9ec99d4f6c40">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>56ac60eb-e171-4ff9-90ea-42271b82ec78</Id>
+    </Storage>
+    <Name>BPFlow</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="819847ee-a4ac-4cbf-9e7b-f83a9cbfe62d">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>a8a41395-3eea-460a-8762-c2ff4e3c0cf2</Id>
+    </Storage>
+    <Name>ApplicationLog</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="123fab6d-efc7-4ec7-8dbd-465b55f8bdd5">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>b55cf987-1067-4926-91c9-529c0307bd17</Id>
+    </Storage>
+    <Name>Signals</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="660d344c-83b3-4dd8-8501-87f8293a40bd">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>66d9e2e0-2264-4748-9741-a8625530152c</Id>
+    </Storage>
+    <Name>Task</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="eacaeba8-efff-46f9-bc55-fb6ff5917ee8">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>4dd07e01-15f5-452f-b053-466179684e12</Id>
+    </Storage>
+    <Name>Automation</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="e773226e-54f4-42f2-a590-977d2a558e4a">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>517fd628-d130-4b98-8a1a-399ac2bac4d3</Id>
+    </Storage>
+    <Name>Defect</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="e395ec4b-5051-471a-a564-9365210be21e">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>3059887e-db01-4e2d-b33d-589a396d5348</Id>
+    </Storage>
+    <Name>AuditTrail</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+  <InformationRepository Id="dc6fc0dc-9128-434e-aa8d-8af4dd92c18c">
+    <Mode>RD</Mode>
+    <Storage>
+      <Id>ea51a3c5-583e-4e23-994e-192e9d998ec4</Id>
+    </Storage>
+    <Name>Label</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </InformationRepository>
+</Items>

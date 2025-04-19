@@ -1,0 +1,255 @@
+<!doctype html>
+<html><head><title>ProductionOrderParameterType</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="ProductionOrderParameterType">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_Types.ProductionOrderParameterType">
+<meta name="udoc:page_type" content="Parameter Type">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>ProductionOrderParameterType Parameter Type</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>生产订单参数</p>
+</section>
+<section name="Properties"><h3>Properties</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="MRPController_Name"><b>MRPController</b></td>
+<td id="MRPController_Type">String</td>
+<td id="MRPController_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="MRPController_Description">
+<p>MRP控制者<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="No_Name"><b>No</b></td>
+<td id="No_Type">String</td>
+<td id="No_Attributes" class="adjust"></td>
+<td id="No_Description">
+<p>生产订单编号<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="Note_Name"><b>Note</b></td>
+<td id="Note_Type">String</td>
+<td id="Note_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Note_Description">
+<p>备注<br>Maximum length: 4000 </p>
+</td>
+</tr>
+<tr><td id="PlanEndDate_Name"><b>PlanEndDate</b></td>
+<td id="PlanEndDate_Type">DateTimeOffset</td>
+<td id="PlanEndDate_Attributes" class="adjust"></td>
+<td id="PlanEndDate_Description"><p>计划完成时间</p>
+</td>
+</tr>
+<tr><td id="PlanStartDate_Name"><b>PlanStartDate</b></td>
+<td id="PlanStartDate_Type">DateTimeOffset</td>
+<td id="PlanStartDate_Attributes" class="adjust"></td>
+<td id="PlanStartDate_Description"><p>计划开始时间</p>
+</td>
+</tr>
+<tr><td id="ProductionManager_Name"><b>ProductionManager</b></td>
+<td id="ProductionManager_Type">String</td>
+<td id="ProductionManager_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProductionManager_Description">
+<p>生产管理者<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="Qty_Name"><b>Qty</b></td>
+<td id="Qty_Type">Decimal</td>
+<td id="Qty_Attributes" class="adjust"></td>
+<td id="Qty_Description"><p>计划数量</p>
+</td>
+</tr>
+<tr><td id="LastUpdatePerson_Name"><b>LastUpdatePerson</b></td>
+<td id="LastUpdatePerson_Type">String</td>
+<td id="LastUpdatePerson_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="LastUpdatePerson_Description">
+<p>最后更新人<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="MaterialNId_Name"><b>MaterialNId</b></td>
+<td id="MaterialNId_Type">String</td>
+<td id="MaterialNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="MaterialNId_Description">
+<p>物料Id<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ReleaseDate_Name"><b>ReleaseDate</b></td>
+<td id="ReleaseDate_Type">DateTimeOffset</td>
+<td id="ReleaseDate_Attributes" class="adjust"></td>
+<td id="ReleaseDate_Description"><p>下达日期</p>
+</td>
+</tr>
+<tr><td id="TurntoPlanWoQty_Name"><b>TurntoPlanWoQty</b></td>
+<td id="TurntoPlanWoQty_Type">Decimal</td>
+<td id="TurntoPlanWoQty_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="TurntoPlanWoQty_Description"><p>已转工单数量</p>
+</td>
+</tr>
+<tr><td id="UpdateDate_Name"><b>UpdateDate</b></td>
+<td id="UpdateDate_Type">DateTimeOffset</td>
+<td id="UpdateDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="UpdateDate_Description"><p>更新时间</p>
+</td>
+</tr>
+<tr><td id="WarehouseNId_Name"><b>WarehouseNId</b></td>
+<td id="WarehouseNId_Type">String</td>
+<td id="WarehouseNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="WarehouseNId_Description">
+<p>库存地点<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Status_Name"><b>Status</b></td>
+<td id="Status_Type">String</td>
+<td id="Status_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Status_Description">
+<p>状态<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="Creator_Name"><b>Creator</b></td>
+<td id="Creator_Type">String</td>
+<td id="Creator_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Creator_Description">
+<p>创建人<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="CreateDate_Name"><b>CreateDate</b></td>
+<td id="CreateDate_Type">DateTimeOffset</td>
+<td id="CreateDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="CreateDate_Description"><p>创建时间</p>
+</td>
+</tr>
+<tr><td id="ProductionOrderTypeId_Name"><b>ProductionOrderTypeId</b></td>
+<td id="ProductionOrderTypeId_Type">Guid</td>
+<td id="ProductionOrderTypeId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProductionOrderTypeId_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="IsValid_Name"><b>IsValid</b></td>
+<td id="IsValid_Type">Boolean</td>
+<td id="IsValid_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="IsValid_Description"><p>是否有效</p>
+</td>
+</tr>
+<tr><td id="IsBatch_Name"><b>IsBatch</b></td>
+<td id="IsBatch_Type">Boolean</td>
+<td id="IsBatch_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="IsBatch_Description"><p>是否批次</p>
+</td>
+</tr>
+<tr><td id="IsSerialized_Name"><b>IsSerialized</b></td>
+<td id="IsSerialized_Type">Boolean</td>
+<td id="IsSerialized_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="IsSerialized_Description"><p>是否序列</p>
+</td>
+</tr>
+<tr><td id="SaleOrderNo_Name"><b>SaleOrderNo</b></td>
+<td id="SaleOrderNo_Type">String</td>
+<td id="SaleOrderNo_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="SaleOrderNo_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="SaleOrderProjectNo_Name"><b>SaleOrderProjectNo</b></td>
+<td id="SaleOrderProjectNo_Type">String</td>
+<td id="SaleOrderProjectNo_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="SaleOrderProjectNo_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="NationalAllocationCode_Name"><b>NationalAllocationCode</b></td>
+<td id="NationalAllocationCode_Type">String</td>
+<td id="NationalAllocationCode_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="NationalAllocationCode_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="RaiseCode_Name"><b>RaiseCode</b></td>
+<td id="RaiseCode_Type">String</td>
+<td id="RaiseCode_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="RaiseCode_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="ModificationOrderNo_Name"><b>ModificationOrderNo</b></td>
+<td id="ModificationOrderNo_Type">String</td>
+<td id="ModificationOrderNo_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ModificationOrderNo_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="RepairOrderNo_Name"><b>RepairOrderNo</b></td>
+<td id="RepairOrderNo_Type">String</td>
+<td id="RepairOrderNo_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="RepairOrderNo_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="RepairType_Name"><b>RepairType</b></td>
+<td id="RepairType_Type">String</td>
+<td id="RepairType_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="RepairType_Description">
+<p>-<br>Maximum length: 50 </p>
+</td>
+</tr>
+<tr><td id="OverDlvyAlwc_Name"><b>OverDlvyAlwc</b></td>
+<td id="OverDlvyAlwc_Type">Decimal</td>
+<td id="OverDlvyAlwc_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="OverDlvyAlwc_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="CustomerDemand_Name"><b>CustomerDemand</b></td>
+<td id="CustomerDemand_Type">String</td>
+<td id="CustomerDemand_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="CustomerDemand_Description">
+<p>-<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Plant_Name"><b>Plant</b></td>
+<td id="Plant_Type">String</td>
+<td id="Plant_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Plant_Description">
+<p>-<br>Maximum length: 255 </p>
+</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

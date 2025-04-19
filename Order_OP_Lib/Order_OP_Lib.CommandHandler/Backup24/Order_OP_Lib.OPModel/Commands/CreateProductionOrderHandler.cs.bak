@@ -1,0 +1,63 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel;
+using Xunsheng.Mom.ZMKG.Order_OP_Lib.CommandHandler.Order_OP_Lib.OPModel.MyUtility;
+using Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class CreateProductionOrderHandlerShell 
+    {
+        /// <summary>
+        /// 创建生产订单
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns>生产订单</returns>
+        [HandlerEntryPoint]
+        private CreateProductionOrder.Response CreateProductionOrderHandler(CreateProductionOrder command)
+        {
+            try
+            {
+                var productionOrder = platform.Create<IProductionOrder>();
+                productionOrder.No = command.ProductionOrderParameterType.No;
+                productionOrder.ProductionOrderType_Id = command.ProductionOrderParameterType.ProductionOrderTypeId;
+                productionOrder.MaterialNId = command.ProductionOrderParameterType.MaterialNId;
+                productionOrder.Qty = command.ProductionOrderParameterType.Qty;
+                productionOrder.TurntoPlanWoQty = command.ProductionOrderParameterType.TurntoPlanWoQty;
+                productionOrder.MRPController = command.ProductionOrderParameterType.MRPController;
+                productionOrder.ProductionManager = command.ProductionOrderParameterType.ProductionManager;
+                productionOrder.PlanStartDate = command.ProductionOrderParameterType.PlanStartDate;
+                productionOrder.PlanEndDate = command.ProductionOrderParameterType.PlanEndDate;
+                productionOrder.ReleaseDate = command.ProductionOrderParameterType.ReleaseDate;
+                productionOrder.Creator = command.ProductionOrderParameterType.Creator;
+                productionOrder.CreateDate = command.ProductionOrderParameterType.CreateDate;
+                productionOrder.LastUpdatePerson = command.ProductionOrderParameterType.LastUpdatePerson;
+                productionOrder.UpdateDate = command.ProductionOrderParameterType.UpdateDate;
+                productionOrder.WarehouseNId = command.ProductionOrderParameterType.WarehouseNId;
+                productionOrder.Note = command.ProductionOrderParameterType.Note;
+                //productionOrder.Status = command.ProductionOrderParameterType.Status;
+                productionOrder.Status = new StatusType { StateMachineNId = "ProductionOrderLifecycle", StatusNId = "Created" };
+                productionOrder.IsValid = command.ProductionOrderParameterType.IsValid;
+                productionOrder.IsBatch = command.ProductionOrderParameterType.IsBatch.Value;
+                productionOrder.IsSerialized = command.ProductionOrderParameterType.IsSerialized.Value;
+                platform.Submit(productionOrder);
+                //响应
+                return new CreateProductionOrder.Response() { Id = productionOrder.Id };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new CreateProductionOrder.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}

@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <DataProvider Id="bc797ad6-94ae-47a5-9fbd-1c20d8be013d">
+    <InformationRepositories>
+      <Id>656116ae-e81d-42f5-ada5-a97f8f2c3a0a</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>BasicDataApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="cdb23ea1-156e-4e10-b823-d99e5548203a">
+    <InformationRepositories>
+      <Id>b85e2f92-2344-4443-adc0-abf17cc7fa1c</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>EquipmentInfoApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="d1009a65-4742-4426-9e67-11c3ae6be992">
+    <InformationRepositories>
+      <Id>b9b6c341-0602-4a93-b0b4-c7e86e9ab947</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>FileInfoAPP</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="4d49d4cc-84f6-4814-b913-17565a6fda8f">
+    <InformationRepositories>
+      <Id>7519e255-2800-4f78-96f0-5ab5981d35a7</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>NotificationApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="c037835b-c015-420b-87c4-6ab4535e9cfe">
+    <InformationRepositories>
+      <Id>8ac1c3f9-e107-4522-80ce-c990c69089a6</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>OrderApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="716b82bc-baa5-4c6c-88fb-d8d9d027221a">
+    <InformationRepositories>
+      <Id>a2c365f8-e363-401e-b10a-91b6ce585a67</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>OutsourcingManageApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="a3f38f40-c22b-459b-a091-c019e43922ed">
+    <InformationRepositories>
+      <Id>3f9c03bf-f45c-4839-bd36-940634cbba69</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>ProductionProcessApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="232bc9bb-01e5-4dac-a5fd-49bf87d57944">
+    <InformationRepositories>
+      <Id>1793cdea-efb7-42e5-b90f-ed0be38c8454</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>ReportManageApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="533c44f7-1fba-478c-aabb-dd537a392d50">
+    <InformationRepositories>
+      <Id>87df8c60-85aa-49d5-9092-017c95d8efe2</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>WIPApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="625c066f-ccf6-497f-8176-b1294ba565f1">
+    <InformationRepositories>
+      <Id>f5a02ca5-580f-43e3-bdf9-e5a37242d899</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>WorkExceptionApp</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="bd03f486-51e1-4812-bf3a-0127d875aee4">
+    <DefaultDatabase>6d09ba51-e1da-496d-9ab0-16bb8992ad92</DefaultDatabase>
+    <InformationRepositories>
+      <Id>4e3e3018-8c82-4cd0-b531-28c7505c06ea</Id>
+      <Id>bfe82e06-a631-4b54-b5c8-50d4d3830162</Id>
+      <Id>23b56b2b-5cec-403e-924f-df9145b788ae</Id>
+    </InformationRepositories>
+    <Type>System</Type>
+    <Name>MOM</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="120cc0be-b095-47bd-a487-be8ddca5618c">
+    <InformationRepositories>
+      <Id>df949803-a7e9-43d9-a682-b249c9ae3f8d</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>System</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="b66479de-c06f-4760-8a8b-4c6ee219a516">
+    <InformationRepositories>
+      <Id>49400716-2ada-4f57-afc5-9ffa9c58961c</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>AppU4DM</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="9aa7d764-e721-4838-a126-7660951f84d5">
+    <InformationRepositories>
+      <Id>dbf57412-bbf6-442f-a917-1b4f7afdc158</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>DataSegregation</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="ee8cf84e-7124-4b5a-8e3c-550c4b5295cf">
+    <InformationRepositories>
+      <Id>048e016a-4cba-4cc3-90c8-d50b7099fbdf</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Personnel</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="fec5423c-db67-4253-aa59-f2b009d8d9fa">
+    <InformationRepositories>
+      <Id>e978739d-89bc-4714-a20e-53a0ebcf8f63</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Reference</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="7426b1b2-6c50-43ff-97a3-d4ff15b04a3e">
+    <InformationRepositories>
+      <Id>abcb602c-ae46-40bd-9fd6-95e162bc732e</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Equipment</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="31ba8c71-959f-40ec-ba60-16c5bf7f05fb">
+    <InformationRepositories>
+      <Id>b0e65481-017b-4511-b7c9-7da9650ccf36</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>WorkInstruction</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="c4f27e68-caa3-4fae-9c00-11dda19b4aa8">
+    <InformationRepositories>
+      <Id>547996fe-5c6c-4452-bc9f-2892bcac90f4</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Material</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="06c4b4f0-89ef-469b-ab68-2fef68d4d244">
+    <InformationRepositories>
+      <Id>d7ba0efa-b7b3-4694-b3d6-9ec99d4f6c40</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>BPFlow</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="3678f5b0-8d33-48ba-80f8-1de177c7b349">
+    <InformationRepositories>
+      <Id>819847ee-a4ac-4cbf-9e7b-f83a9cbfe62d</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>ApplicationLog</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="47b6eeab-c97e-4984-bf40-caa32b2a15b4">
+    <InformationRepositories>
+      <Id>123fab6d-efc7-4ec7-8dbd-465b55f8bdd5</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Signals</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="fbba1c9b-423d-4bb2-9a7c-00d5bef75341">
+    <InformationRepositories>
+      <Id>660d344c-83b3-4dd8-8501-87f8293a40bd</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Task</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="32c5d4da-2052-42ac-910f-f7c39e1c2c48">
+    <InformationRepositories>
+      <Id>eacaeba8-efff-46f9-bc55-fb6ff5917ee8</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Automation</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="ee78b690-27e0-433b-b350-60b3ae981112">
+    <InformationRepositories>
+      <Id>e773226e-54f4-42f2-a590-977d2a558e4a</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Defect</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="19693d0c-2df3-428b-af61-aaafe61a7be1">
+    <InformationRepositories>
+      <Id>e395ec4b-5051-471a-a564-9365210be21e</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>AuditTrail</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+  <DataProvider Id="4072f6c0-472e-40bf-a194-c43e1b1c4d32">
+    <InformationRepositories>
+      <Id>dc6fc0dc-9128-434e-aa8d-8af4dd92c18c</Id>
+    </InformationRepositories>
+    <Type>Pom</Type>
+    <Name>Label</Name>
+    <IsSystemEntity>false</IsSystemEntity>
+  </DataProvider>
+</Items>

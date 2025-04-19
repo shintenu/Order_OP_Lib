@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <LogFilter Id="89a154df-d224-4696-94f5-6c8ba9f87582">
+    <Level>All</Level>
+    <TaskCategory>All</TaskCategory>
+    <IsSystemEntity>true</IsSystemEntity>
+  </LogFilter>
+</Items>

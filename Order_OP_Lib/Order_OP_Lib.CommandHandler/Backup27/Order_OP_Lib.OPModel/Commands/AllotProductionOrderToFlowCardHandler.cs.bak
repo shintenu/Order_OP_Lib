@@ -1,0 +1,75 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel;
+using Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types;
+using Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Events;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class AllotProductionOrderToFlowCardHandlerShell
+    {
+        /// <summary>
+        /// 分配生产订单任务--流转卡
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns>流转卡</returns>
+        [HandlerEntryPoint]
+        private AllotProductionOrderToFlowCard.Response AllotProductionOrderToFlowCardHandler(AllotProductionOrderToFlowCard command)
+        {
+            try
+            {
+                var CurrentUser = platform.Principal.Identity;
+                //查询生产订单
+                var productionOrder = platform.GetEntity<IProductionOrder>(command.Id);
+
+                //创建流转卡
+                CreateFlowCards cmd = new CreateFlowCards();
+                cmd.BaselineUId = command.BaselineUId;
+                //cmd.PlanWorkOrderId = command.Id;
+                cmd.ProductionTypeNId = command.ProductionTypeNId;
+                cmd.ERPOrder = productionOrder.No;
+                cmd.Qty = command.AllotQty;
+                cmd.Users = command.Users;
+                cmd.DueDate = command.DueDate;
+                cmd.EstimatedStartTime = command.EstimatedStartTime;
+                cmd.EstimatedEndTime = command.EstimatedEndTime;
+                cmd.TeamNId = command.TeamNId;
+                cmd.TeamNId_QI = command.TeamNId_QI;
+                cmd.ProductionOrderId = command.Id;
+                cmd.WorkOrdersData = new List<AsPlannedWorkOrder>();
+                cmd.SerialNumberCodes = command.SerialNumberCodes;
+                //修改生产订单字段【TurntoPlanWoQty】已转流转卡数量与状态
+                productionOrder.TurntoPlanWoQty = productionOrder.TurntoPlanWoQty + command.AllotQty;
+                productionOrder.Status = new StatusType { StateMachineNId = "ProductionOrderLifecycle", StatusNId = "Released" };
+                //更新生产订单
+                platform.Submit(productionOrder);
+                var resp = platform.CallCommand<CreateFlowCards, CreateFlowCards.Response>(cmd);
+                if (!resp.Succeeded)
+                    throw new Exception(resp.Error.ErrorMessage);
+
+
+                //流转卡触发事件
+                var t1 = platform.FireEvent(new OnWorkOrderCreated() { Ids = resp.Ids }, new EventEnvelope() { UserField1 = productionOrder.No, UserField2 = cmd.TeamNId, UserField3 = cmd.TeamNId_QI });
+
+
+                //响应
+                return new AllotProductionOrderToFlowCard.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new AllotProductionOrderToFlowCard.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}

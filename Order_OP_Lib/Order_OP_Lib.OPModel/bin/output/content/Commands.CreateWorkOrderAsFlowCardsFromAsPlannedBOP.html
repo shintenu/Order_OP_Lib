@@ -1,0 +1,118 @@
+<!doctype html>
+<html><head><title>CreateWorkOrderAsFlowCardsFromAsPlannedBOP</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="CreateWorkOrderAsFlowCardsFromAsPlannedBOP">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_Commands.CreateWorkOrderAsFlowCardsFromAsPlannedBOP">
+<meta name="udoc:page_type" content="Command">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>CreateWorkOrderAsFlowCardsFromAsPlannedBOP Command</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>This command creates a Work Order for a Process that is created according to a Bill of Process. The command also creates the Work Order Operations, Work Order Steps, and Work Order Operation dependencies of the Work Order.</p>
+</section>
+<section name="Properties"><h3>Input</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="BaselineUId_Name"><b>BaselineUId</b></td>
+<td id="BaselineUId_Type">String</td>
+<td id="BaselineUId_Attributes" class="adjust"></td>
+<td id="BaselineUId_Description">
+<p>Unique Identifier of the Baseline.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ProductionTypeNId_Name"><b>ProductionTypeNId</b></td>
+<td id="ProductionTypeNId_Type">String</td>
+<td id="ProductionTypeNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProductionTypeNId_Description">
+<p>Natural identifier of the Production Type (<strong>FullQuantity</strong>, <strong>FullSerialized</strong>, <strong>Serialized</strong>, <strong>TransferBatch</strong>, <strong>FlexibleBatch</strong>, <strong>FlexibleSerialized</strong>).<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="WorkOrdersData_Name"><b>WorkOrdersData</b></td>
+<td id="WorkOrdersData_Type"><a class="documentation-search-link" href="?document=Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel&amp;dest=AsPlannedWorkOrder">List&lt;AsPlannedWorkOrder&gt;</a>
+</td>
+<td id="WorkOrdersData_Attributes" class="adjust"></td>
+<td id="WorkOrdersData_Description"><p>Data that represents Work Orders to be created.</p>
+</td>
+</tr>
+<tr><td id="ERPOrder_Name"><b>ERPOrder</b></td>
+<td id="ERPOrder_Type">String</td>
+<td id="ERPOrder_Attributes" class="adjust"></td>
+<td id="ERPOrder_Description">
+<p>ERP Order related to the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Plant_Name"><b>Plant</b></td>
+<td id="Plant_Type">String</td>
+<td id="Plant_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Plant_Description">
+<p>Plant to be used for the creation of Work Orders whose Processes do not have a Plant.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="TeamNId_Name"><b>TeamNId</b></td>
+<td id="TeamNId_Type">String</td>
+<td id="TeamNId_Attributes" class="adjust"></td>
+<td id="TeamNId_Description">
+<p>-<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="PlanWorkOrderId_Name"><b>PlanWorkOrderId</b></td>
+<td id="PlanWorkOrderId_Type">Guid</td>
+<td id="PlanWorkOrderId_Attributes" class="adjust"></td>
+<td id="PlanWorkOrderId_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="Users_Name"><b>Users</b></td>
+<td id="Users_Type">String</td>
+<td id="Users_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Users_Description">
+<p>≥…‘±<br>Maximum length: 1000 </p>
+</td>
+</tr>
+<tr><td id="Qty_Name"><b>Qty</b></td>
+<td id="Qty_Type">Int32</td>
+<td id="Qty_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Qty_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="EstimatedStartTime_Name"><b>EstimatedStartTime</b></td>
+<td id="EstimatedStartTime_Type">DateTimeOffset</td>
+<td id="EstimatedStartTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="EstimatedStartTime_Description"><p>-</p>
+</td>
+</tr>
+</table>
+</section>
+<section name="Output"><h3>Output</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="Ids_Name"><b>Ids</b></td>
+<td id="Ids_Type">List&lt;Guid&gt;</td>
+<td id="Ids_Attributes" class="adjust"></td>
+<td id="Ids_Description"><p>Identifiers of the Work Orders.</p>
+</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

@@ -1,0 +1,47 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class UpdateBillOfCmponentHandlerShell 
+    {
+        /// <summary>
+        /// 更新组件清单
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns>组件清单</returns>
+        [HandlerEntryPoint]
+        private UpdateBillOfCmponent.Response UpdateBillOfCmponentHandler(UpdateBillOfCmponent command)
+        {
+            try
+            {
+                var billOfCmponent = platform.GetEntity<IBillOfCmponent>(command.Id);
+                billOfCmponent.ProductionOrderNo = command.BillOfCmponentParameterType.ProductionOrderNo;
+                billOfCmponent.MaterialNId = command.BillOfCmponentParameterType.MaterialNId;
+                billOfCmponent.IsFictitious = command.BillOfCmponentParameterType.IsFictitious;
+                billOfCmponent.Qty = command.BillOfCmponentParameterType.Qty;
+                billOfCmponent.WarehouseNId = command.BillOfCmponentParameterType.WarehouseNId;
+                billOfCmponent.Description = command.BillOfCmponentParameterType.Description;
+                billOfCmponent.ProjectNo = command.BillOfCmponentParameterType.ProjectNo;
+                platform.Submit(billOfCmponent);
+                //响应
+                return new UpdateBillOfCmponent.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new UpdateBillOfCmponent.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}

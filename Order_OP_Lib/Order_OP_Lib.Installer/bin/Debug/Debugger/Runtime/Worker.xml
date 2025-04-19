@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Worker Id="b331ab44-5722-49bd-958c-4a7f8e0b128e">
+    <HostTemplate>$AnyHost</HostTemplate>
+    <WorkerRole>d1d33acb-267e-4a40-bb73-1a5be6ed3ec9</WorkerRole>
+    <WorkerType>ADM</WorkerType>
+    <NameTemplate>$AnyHost.ADM.0</NameTemplate>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Worker>
+  <Worker Id="81212af3-515d-499a-8465-ee066855bbae">
+    <HostTemplate>WIN-T0UB8U8353R</HostTemplate>
+    <WorkerRole>bbb80072-b079-4846-912f-3346fbf17b15</WorkerRole>
+    <WorkerType>ENG</WorkerType>
+    <NameTemplate>WIN-T0UB8U8353R.ENG.0</NameTemplate>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Worker>
+  <Worker Id="d7a4e7aa-2260-42f6-be19-732d08e86dac">
+    <HostTemplate>$AnyHost</HostTemplate>
+    <WorkerRole>14c8dc56-cb00-4ff3-92a9-37b45af4b75d</WorkerRole>
+    <WorkerType>APP</WorkerType>
+    <NameTemplate>$AnyHost.Default WorkerRoleDefinition (x64).0</NameTemplate>
+    <IsSystemEntity>false</IsSystemEntity>
+  </Worker>
+  <Worker Id="147d1cc7-b5dd-44f8-b4ec-4acb7366b17c">
+    <HostTemplate>$AnyHost</HostTemplate>
+    <WorkerRole>bb51c7bb-dc8d-41cf-8240-5a91b8c85cc1</WorkerRole>
+    <WorkerType>APP</WorkerType>
+    <NameTemplate>$AnyHost.Default WorkerRoleDefinition (x86).0</NameTemplate>
+    <IsSystemEntity>false</IsSystemEntity>
+  </Worker>
+</Items>

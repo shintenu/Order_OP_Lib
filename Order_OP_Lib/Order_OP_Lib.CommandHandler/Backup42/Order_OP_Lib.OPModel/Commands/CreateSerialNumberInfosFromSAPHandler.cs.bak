@@ -1,0 +1,54 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using System.Threading.Tasks;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class CreateSerialNumberInfosFromSAPHandlerShell 
+    {
+        /// <summary>
+        /// SAP集成序列号信息（批量）
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns></returns>
+        [HandlerEntryPoint]
+        private CreateSerialNumberInfosFromSAP.Response CreateSerialNumberInfosFromSAPHandler(CreateSerialNumberInfosFromSAP command)
+        {
+            var CurrentUser = platform.Principal.Identity;
+            try
+            {
+                var tasks = new List<Task<CreateSerialNumberInfoFromSAP.Response>>();
+
+                foreach (var paramter in command.SerialNumberInfoParameterTypes)
+                {
+                    var task = platform.SendCommand<CreateSerialNumberInfoFromSAP, CreateSerialNumberInfoFromSAP.Response>(new CreateSerialNumberInfoFromSAP() { SerialNumberInfoParameterType = paramter });
+                    tasks.Add(task);
+                }
+                Task.WaitAll(tasks.ToArray());
+
+                var task_failed = tasks.Where(o => o.Result.Succeeded == false).FirstOrDefault();
+
+                if (task_failed != null)
+                    throw new Exception("集成创建序列号失败：" + task_failed.Result.Error.ErrorMessage);
+
+
+                //响应
+                return new CreateSerialNumberInfosFromSAP.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new CreateSerialNumberInfosFromSAP.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}

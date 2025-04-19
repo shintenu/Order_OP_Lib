@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <SecurityPolicy Id="d5516354-05d3-4af1-9cf6-43c739a59266">
+    <IsEnabled>false</IsEnabled>
+    <Name>UseTestKey</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurityPolicy>
+</Items>

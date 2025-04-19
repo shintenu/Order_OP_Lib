@@ -1,0 +1,433 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <CommandActionHandler Id="6ca5c54f-8b95-4f5d-a838-b67dc15c7940">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Commands.PostActionCreateEquipmentTypeHandlerShell</Name>
+    <ShortName>PostActionCreateEquipmentTypeHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>be49cc35-33ed-4452-a867-c66843a9aeb8</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="4d7e88ec-7179-4a48-92f8-1ccddcb60845">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Commands.PostActionUpdateEquipmentConfigurationPropertyHandlerShell</Name>
+    <ShortName>PostActionUpdateEquipmentConfigurationPropertyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>be49cc35-33ed-4452-a867-c66843a9aeb8</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="c5816f49-0f07-4b05-bbd3-7d5bac6f13c9">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Commands.PostActionDeleteEquipmentConfigurationPropertyHandlerShell</Name>
+    <ShortName>PostActionDeleteEquipmentConfigurationPropertyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>be49cc35-33ed-4452-a867-c66843a9aeb8</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="c39a78dd-7acf-45b8-8d8f-7d31d53a49b0">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Commands.PostActionDeleteEquipmentTypePropertyHandlerShell</Name>
+    <ShortName>PostActionDeleteEquipmentTypePropertyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>be49cc35-33ed-4452-a867-c66843a9aeb8</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="9d789f27-b2bd-490e-bca0-3aef7517de30">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_EQUIPMENT.MSModel.Commands.PostActionUpdateEquipmentTypePropertyHandlerShell</Name>
+    <ShortName>PostActionUpdateEquipmentTypePropertyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>be49cc35-33ed-4452-a867-c66843a9aeb8</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="a9188c94-600c-4c1c-9797-c5f39a848ce3">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Commands.RemoveATNEntityParametersHandlerShell</Name>
+    <ShortName>RemoveATNEntityParametersHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_AGWInt.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>0929bb23-d3de-4ac9-862d-ffc6cabee770</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="1c08d802-e867-4b79-9bf4-31c5388e150e">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Commands.PostActionLinkEquipmentToSetPointHandlerShell</Name>
+    <ShortName>PostActionLinkEquipmentToSetPointHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_AGWInt.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>0929bb23-d3de-4ac9-862d-ffc6cabee770</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="c03359d6-e7b3-49b4-8578-b6469634f9e8">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_AGWInt.MSModel.Commands.PostActionDeleteSetpointAssociationsHandlerShell</Name>
+    <ShortName>PostActionDeleteSetpointAssociationsHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_AGWInt.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>0929bb23-d3de-4ac9-862d-ffc6cabee770</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="42da9a0d-9233-47c6-96ba-640501b830d7">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_IPL.OPModel.Commands.UnLinkDM_MTUFromBufferOnConsumeMaterialItemHandlerShell</Name>
+    <ShortName>UnLinkDM_MTUFromBufferOnConsumeMaterialItemHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>d07de8f0-82ac-4bfd-8935-cf2326270c6e</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="639c6bec-8486-4be0-a3f7-b4e72f36b2a4">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_IPL.OPModel.Commands.UnLinkDM_MTUFromBufferOnConsumeMaterialItemOnExecutionGroupHandlerShell</Name>
+    <ShortName>UnLinkDM_MTUFromBufferOnConsumeMaterialItemOnExecutionGroupHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>d07de8f0-82ac-4bfd-8935-cf2326270c6e</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="ca262c4f-2121-4dd4-add8-f60e00afb675">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Commands.PreserveUADMDefaultOnDeleteTaskDefinitionHandlerShell</Name>
+    <ShortName>PreserveUADMDefaultOnDeleteTaskDefinitionHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bd1d591a-256b-490f-a435-c3fbdf64f321</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="16807ef5-a15b-45a7-9cc0-945d528854a5">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Commands.PreserveUADMDefaultOnDeleteTaskContextDefinitionHandlerShell</Name>
+    <ShortName>PreserveUADMDefaultOnDeleteTaskContextDefinitionHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bd1d591a-256b-490f-a435-c3fbdf64f321</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="cce28b39-dc82-44a1-bb8b-6fe71d3daf04">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Commands.PreserveUADMDefaultOnDeleteTaskContextDefinitionUserFieldHandlerShell</Name>
+    <ShortName>PreserveUADMDefaultOnDeleteTaskContextDefinitionUserFieldHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bd1d591a-256b-490f-a435-c3fbdf64f321</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="67698f89-1aaf-4a9f-a8b7-9a70ef0124d0">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Commands.PreserveUADMDefaultOnDeleteTaskDefinitionParameterHandlerShell</Name>
+    <ShortName>PreserveUADMDefaultOnDeleteTaskDefinitionParameterHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bd1d591a-256b-490f-a435-c3fbdf64f321</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="8ccfb0dc-d085-46d6-8041-b8acffc215ef">
+    <Name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_DMTask.MSModel.Commands.PreserveUADMDefaultOnUnlinkTCDefsFromTDefHandlerShell</Name>
+    <ShortName>PreserveUADMDefaultOnUnlinkTCDefsFromTDefHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_MS_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bd1d591a-256b-490f-a435-c3fbdf64f321</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="5879c3ba-8064-4761-a079-f49ef08ae628">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel.Commands.CheckWoopIsCheckedOutOnGetWOOIdToStartByMachineHandlerShell</Name>
+    <ShortName>CheckWoopIsCheckedOutOnGetWOOIdToStartByMachineHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_Offline.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>01461173-d4d5-402b-bc3a-fec68e098f1e</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="5803bea7-5827-43b1-a5f8-a668d75dab72">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel.Commands.CheckWoopIsCheckedOutHandlerShell</Name>
+    <ShortName>CheckWoopIsCheckedOutHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_Offline.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>01461173-d4d5-402b-bc3a-fec68e098f1e</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="77a432fb-0d61-4ad4-8f53-bf5c8f08aa65">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_Offline.OPModel.Commands.CheckWoopIsCheckedOutOnGetDCDRuntimeWIToSaveByMachineHandlerShell</Name>
+    <ShortName>CheckWoopIsCheckedOutOnGetDCDRuntimeWIToSaveByMachineHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_Offline.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>01461173-d4d5-402b-bc3a-fec68e098f1e</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="61c7f88f-7f05-4662-b873-b06b9b827b38">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateWorkProcessOnStartWOOperationFullQtyHandlerShell</Name>
+    <ShortName>CreateWorkProcessOnStartWOOperationFullQtyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>2</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="42d33404-08a9-4000-b7fe-ef16e03a6bc4">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateWorkProcessOnStartWOOperationTransferBatchHandlerShell</Name>
+    <ShortName>CreateWorkProcessOnStartWOOperationTransferBatchHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>2</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="dd99f892-e920-4311-a61a-69d4f02ec007">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_ITLK.OPModel.Commands.ExecuteItlkCheckInboundHandlerShell</Name>
+    <ShortName>ExecuteItlkCheckInboundHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_ITLK.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bbb95f27-bf7a-4e9e-9866-2fd0afb7563a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="80b275a9-8e7f-4f75-8ba9-606320d642ed">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_ITLK.OPModel.Commands.ExecuteItlkCheckOutboundHandlerShell</Name>
+    <ShortName>ExecuteItlkCheckOutboundHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_ITLK.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>bbb95f27-bf7a-4e9e-9866-2fd0afb7563a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="e34793ed-eedd-42df-8647-789e5c0b4c6d">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnCompleteWOOperationSerializedHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnCompleteWOOperationSerializedHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="385169d9-9736-40bf-bfc1-0b1dbefb0402">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.DeleteWorkProcessMTUAssociationListOnPauseWOOperationHandlerShell</Name>
+    <ShortName>DeleteWorkProcessMTUAssociationListOnPauseWOOperationHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="f39377ca-8c1d-42f7-907a-5bd76265ae3a">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnCompleteWOOperationFullQtyHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnCompleteWOOperationFullQtyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="cc782c1f-48b4-40a7-8e75-bd626717f747">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnCompleteWOOperationTransferBatchHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnCompleteWOOperationTransferBatchHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="03c4336f-8238-478d-854e-3f923b175fd5">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateAndStartWorkProcessListOnStartWOOperationSerializedHandlerShell</Name>
+    <ShortName>CreateAndStartWorkProcessListOnStartWOOperationSerializedHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>2</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="75edc7b6-08e0-4ba1-b444-6d4e8c4f9b50">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnCompleteWOStepFullQtyHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnCompleteWOStepFullQtyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="06d4d364-dcec-421e-bc24-3dcf96d4eaa4">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnCompleteWOStepSerializedHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnCompleteWOStepSerializedHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="f66cfbe4-5358-459e-a078-ed2967f16491">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnCompleteWOStepTransferBatchHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnCompleteWOStepTransferBatchHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="36469b0b-84a2-4a1a-8f1a-8488dd1143f8">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateWorkProcessOnStartWOStepFullQtyHandlerShell</Name>
+    <ShortName>CreateWorkProcessOnStartWOStepFullQtyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="f2f0527a-067d-4adc-a1fb-6eeb66dd9e2a">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateAndStartWorkProcessListOnStartWOStepSerializedHandlerShell</Name>
+    <ShortName>CreateAndStartWorkProcessListOnStartWOStepSerializedHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="4f54443a-f0b0-45bf-8e3d-d2f7026e04e9">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateWorkProcessOnStartWOStepTransferBatchHandlerShell</Name>
+    <ShortName>CreateWorkProcessOnStartWOStepTransferBatchHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="3457a9d0-148a-4858-b87a-b4039313814d">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.CreateAndStartWorkProcessListOnUADMAutomaticStartHandlerShell</Name>
+    <ShortName>CreateAndStartWorkProcessListOnUADMAutomaticStartHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="d2d49e66-5f50-4b4d-86e1-aea9eb46d49f">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_DMTask.OPModel.Commands.FinalizeWorkProcessListOnUADMAutomaticCompleteHandlerShell</Name>
+    <ShortName>FinalizeWorkProcessListOnUADMAutomaticCompleteHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_DMTask.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>90310bdc-1967-4a9c-89e8-5c973a377c1a</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="c7aafe42-93e3-475c-b046-751bf835f5ff">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Commands.MergeWOHeaderWithProcessHandlerShell</Name>
+    <ShortName>MergeWOHeaderWithProcessHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_AM.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>c8f50d56-93c5-4334-b84a-aa22c8292f85</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="9151e0d2-48db-496d-b639-0b9d57f87990">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Commands.MergeWOHeaderWithMPBOMResolutionHandlerShell</Name>
+    <ShortName>MergeWOHeaderWithMPBOMResolutionHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_AM.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>c8f50d56-93c5-4334-b84a-aa22c8292f85</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="fb73798a-361a-4a1d-8c68-9ffbf830f56f">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Commands.CreateActualUsedMachinePJFOnStartWOOperationFullQtyHandlerShell</Name>
+    <ShortName>CreateActualUsedMachinePJFOnStartWOOperationFullQtyHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_AM.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>c8f50d56-93c5-4334-b84a-aa22c8292f85</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="9429623e-3f3a-48f3-8e84-2ba2a6e800fd">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Commands.CreateActualUsedMachinePJFOnStartWOOperationSerializedHandlerShell</Name>
+    <ShortName>CreateActualUsedMachinePJFOnStartWOOperationSerializedHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_AM.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>c8f50d56-93c5-4334-b84a-aa22c8292f85</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="e94ad20d-3ebd-49ea-9d8e-bade0f6f5bf7">
+    <Name>Siemens.SimaticIT.U4DM.OperationalData.FB_OP_AM.OPModel.Commands.CreateActualUsedMachinePJFOnStartWOOperationTransferBatchHandlerShell</Name>
+    <ShortName>CreateActualUsedMachinePJFOnStartWOOperationTransferBatchHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.U4DM.FB_OP_AM.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>c8f50d56-93c5-4334-b84a-aa22c8292f85</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="88cd8b00-1e95-485c-a17d-64276845ccce">
+    <Name>Siemens.SimaticIT.OperationalData.WI_TASK_OP.OPModel.Commands.ChangeTaskStatusOnDeleteWIHandlerShell</Name>
+    <ShortName>ChangeTaskStatusOnDeleteWIHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.WI_TASK_OP.CommandHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>f3c54723-f16e-4a61-a0b0-6399b22fd40d</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="bd07a0c0-b46e-4543-8250-b1faf0927896">
+    <Name>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.Commands.WITask_CheckTaskStatusOnAcknowledgeHandlerShell</Name>
+    <ShortName>WITask_CheckTaskStatusOnAcknowledgeHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.WITask.CommandHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>5e40b594-1382-498f-a8bb-a969d4594ac7</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+  <CommandActionHandler Id="1ab0ec10-4bef-404e-b1de-ad46bdbf349e">
+    <Name>Siemens.SimaticIT.WorkInstruction.WITask.WTPOMModel.Commands.WITask_CheckTaskStatusOnConfirmHandlerShell</Name>
+    <ShortName>WITask_CheckTaskStatusOnConfirmHandlerShell</ShortName>
+    <AssemblyName>Siemens.SimaticIT.WITask.CommandHandler, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</AssemblyName>
+    <TargetCPU>AnyCPU</TargetCPU>
+    <ActionType>After</ActionType>
+    <Order>1</Order>
+    <FunctionalBlock>5e40b594-1382-498f-a8bb-a969d4594ac7</FunctionalBlock>
+    <IsSystemEntity>false</IsSystemEntity>
+  </CommandActionHandler>
+</Items>

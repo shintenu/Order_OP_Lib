@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Sections>
+  <Section engineeringLevel="LibraryFunctionalBlock" implementationName="FB_MS_IPL" domainName="MasterData">
+    <Entity type="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.LogisticClass">
+      <Property name="Name" kind="Plain" value="Default" />
+      <Property name="NId" kind="Plain" value="Default" />
+    </Entity>
+    <Entity type="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.CapacityType">
+      <Property name="NId" kind="Plain" value="Quantity" />
+    </Entity>
+    <Entity type="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.CapacityType">
+      <Property name="NId" kind="Plain" value="Volume" />
+    </Entity>
+    <Entity type="Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.CapacityType">
+      <Property name="NId" kind="Plain" value="Weight" />
+    </Entity>
+  </Section>
+</Sections>

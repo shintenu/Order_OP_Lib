@@ -1,0 +1,420 @@
+VERSION '01.13'
+
+///生产订单
+[Securable]
+[@Guid(60a2667d-0b59-499e-86bb-9c5973097d02)]
+[@GuidId(18d34f9c-8329-4457-8519-8ab291dfb306)]
+ENTITY ProductionOrder
+WITH
+    /// 生产订单号
+    [Length = 50]
+    [@Guid(8401b489-a71c-4392-9037-f8132a4786bb)]
+    No AS string
+    ///物料Id
+    [Length = 255]
+    [@Guid(0e7ce91e-883a-4c25-a2c0-1efb986c0aa1)]
+    MaterialNId AS string
+    ///计划数量
+    [@Guid(f3a4a650-de00-44bf-8e1c-1fa5d6b49919)]
+    Qty AS decimal
+    ///已转工单数量
+    [Default = 0]
+    [@Guid(f5134dc0-41f8-4f20-9faa-b413c8023243)]
+    TurntoPlanWoQty AS decimal
+    ///MRP控制者
+    [Length = 50]
+    [@Guid(f9c744f8-981d-42af-98a8-22c4a671f60d)]
+    MRPController AS string
+    ///生产管理者
+    [Length = 50]
+    [@Guid(eba0f62b-6bd6-4161-bec0-6f2886192c26)]
+    ProductionManager AS string
+    ///计划开始时间
+    [@Guid(86996508-efb8-4f1a-912f-db0f655d5d39)]
+    PlanStartDate AS DateTime
+    ///计划完成时间
+    [@Guid(dfc8ebf6-e875-4d40-92bf-a435bd4a3fe0)]
+    PlanEndDate AS DateTime
+    ///下达日期
+    [@Guid(e29438f0-067f-4018-898a-cd054a7deca8)]
+    ReleaseDate AS DateTime
+    ///创建人
+    [Length = 50]
+    [@Guid(fdbb0485-7b1e-49f3-aa53-1dafa0380e97)]
+    Creator AS string
+    ///创建时间
+    [@Guid(2502eca5-675f-4f1a-b0f3-98a7f04c4d5e)]
+    CreateDate AS DateTime
+    ///最后更新人
+    [Length = 50]
+    [@Guid(5788cc91-8bdd-440f-87e4-79dff96eb804)]
+    LastUpdatePerson AS string
+    ///更新时间
+    [@Guid(3ac2e497-8a55-4d98-aecd-ba872fec43a9)]
+    UpdateDate AS DateTime
+    ///库存地点
+    [Length = 255]
+    [@Guid(53af0dc3-1cac-4372-a53c-d64444d0acc7)]
+    WarehouseNId AS string
+    ///备注
+    [Length = 4000]
+    [@Guid(26f0d3aa-e283-4b19-8945-dfb559fc8978)]
+    Note AS string
+    ///状态
+    [@Guid(1f28f3e1-a7bb-4ca7-84cc-25dca1c3b929)]
+    [@GuidRef(b269393d-8ab1-41c1-9337-181487273e8f, 5a9fdf2d-f0e6-442e-82e2-bedabbf6ef87)]
+    Status AS Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.StatusType
+    [OneToMany BackNavigation = ProductionOrderType.ProductionOrders OnDeleteCascade Simple]
+    [@Guid(f04a5af4-d816-4569-a6fb-bbe332324009)]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, e8ab2681-b2eb-420e-b08b-2156e185751d)]
+    ProductionOrderType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel.ProductionOrderType
+    ///是否有效
+    [@Guid(04301d9b-1f9a-4a6b-98b3-3c76e8b35b33)]
+    IsValid AS bool
+    [@Guid(acb22922-390c-45fd-a62a-95df544580f4)]
+    IsBatch AS bool
+    [@Guid(5b61d740-c950-4647-8e52-5d2634161a96)]
+    IsSerialized AS bool
+    [Length = 255]
+    [@Guid(7267f0ed-c76f-4074-b046-c8eaa71111ee)]
+    PDM_No AS string
+    ///销售订单号
+    [Length = 50]
+    [@Guid(e810e176-692c-49a6-b30b-47aa0a1a2e76)]
+    SaleOrderNo AS string
+    ///销售订单行项目号
+    [Length = 50]
+    [@Guid(2068e3ef-e7ce-4cd8-8530-acf2502a6509)]
+    SaleOrderProjectNo AS string
+    ///国拨项目编码
+    [Length = 50]
+    [@Guid(4ce8fda5-445b-490d-8086-bdb6a0e98c1d)]
+    NationalAllocationCode AS string
+    ///自筹项目编码
+    [Length = 50]
+    [@Guid(2afc71ee-359c-4ecb-863f-b0addd3719f2)]
+    RaiseCode AS string
+    ///改造单号
+    [Length = 50]
+    [@Guid(b6690fe1-e174-4b10-a296-b304804a991b)]
+    ModificationOrderNo AS string
+    ///返修单号
+    [Length = 50]
+    [@Guid(3ee2e94f-2cc8-493a-afa6-25b9fb334e15)]
+    RepairOrderNo AS string
+    ///客户需求
+    [Length = 255]
+    [@Guid(154c5537-dccf-4320-adbb-1ffcc1c07ce3)]
+    CustomerDemand AS string
+    ///返修类型
+    [Length = 50]
+    [@Guid(718c89a3-0b91-422c-a7e0-bad95f768bb8)]
+    RepairType AS string
+    ///过量交货容差
+    [@Guid(950c54a2-1bbe-4212-877a-8b218964c9e1)]
+    OverDlvyAlwc AS decimal
+    [Length = 255]
+    [@Guid(621f486b-36e8-48b7-ba5f-9710335c840c)]
+    Plant AS string
+
+///生产工单
+[Securable]
+[@Guid(5d682453-1d8d-404d-9c82-a31b3b3c8846)]
+[@GuidId(53984e57-6c97-4b5b-8ae4-ab77a8470a9f)]
+ENTITY PlanWorkOrder
+WITH
+    ///生产工单号
+    [Length = 50]
+    [@Guid(177eb401-eb6a-450d-a6ae-329eac248c0d)]
+    No AS string
+    ///物料Id
+    [Length = 255]
+    [@Guid(79cd425c-92e3-461e-b0e4-3d44a2e49ba3)]
+    MaterialNId AS string
+    ///完成数量
+    [Default = 0]
+    [@Guid(183360c0-837f-4562-8cf1-7c58f4e1d3b7)]
+    FinishedQty AS int
+    /// 工单数量
+    [@Guid(497589e9-6a0f-46e9-a19f-66b50e50739f)]
+    Qty AS int
+    ///生产班组
+    [Length = 255]
+    [@Guid(f0de490f-431e-450a-85a9-6b779732e9ad)]
+    TeamNId AS string
+    ///计划开始时间
+    [@Guid(2629085b-efab-4712-8d7d-f75875d4ed91)]
+    PlanStartDate AS DateTime
+    [OneToMany BackNavigation = ProductionOrder.PlanWorkOrders OnDeleteCascade Simple]
+    [@Guid(306f35f0-b78b-4877-96b6-95cc8bae4ba4)]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 60a2667d-0b59-499e-86bb-9c5973097d02)]
+    ProductionOrder AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel.ProductionOrder
+    ///计划完成时间
+    [@Guid(efe93c26-8162-4412-aa40-c6335941938e)]
+    PlanEndDate AS DateTime
+    ///状态
+    [@Guid(65fbdd1b-fed1-475e-a46b-0cf40378ffcd)]
+    [@GuidRef(b269393d-8ab1-41c1-9337-181487273e8f, 5a9fdf2d-f0e6-442e-82e2-bedabbf6ef87)]
+    Status AS Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types.StatusType
+    ///备注
+    [Length = 4000]
+    [@Guid(00480e90-0797-488f-8c31-d5ee61fd4c00)]
+    Note AS string
+    ///创建人
+    [Length = 50]
+    [@Guid(5be15f66-af85-4781-8abd-ff54ff686c75)]
+    Creator AS string
+    ///创建时间
+    [@Guid(b013da18-505b-467f-9d2b-71c3a1939d8b)]
+    CreateDate AS DateTime
+    ///质检班组
+    [Length = 255]
+    [@Guid(4be1c7c8-6248-4c78-a957-70a52dceb310)]
+    TeamNId_QI AS string
+
+///生产订单类型
+[Securable]
+[@Guid(e8ab2681-b2eb-420e-b08b-2156e185751d)]
+[@GuidId(c7119ed9-2447-4808-8732-bb03b4621b2d)]
+ENTITY ProductionOrderType
+WITH
+    ///名称
+    [Length = 50]
+    [@Guid(8433ebfb-a1ce-45d5-aecc-b0e966ad3561)]
+    Name AS string
+    ///备注
+    [Length = 4000]
+    [@Guid(8f2c94a1-ebd0-4ca8-bb19-0b54dfb11154)]
+    Note AS string
+
+///关键工序
+[Securable]
+[@Guid(7e1b6569-9514-439b-94e6-1b5f2814789a)]
+[@GuidId(ec3f62a2-955b-419d-beb9-7e7c0facc1fb)]
+ENTITY CriticalProcedure
+WITH
+    ///生产订单编号
+    [Length = 50]
+    [@Guid(c3ff846a-2513-484a-92e0-6f76d6df9d8f)]
+    ProductionOrderNo AS string
+    ///工序号
+    [Length = 50]
+    [@Guid(cc3f1cb9-e270-45c4-aabb-58527f1c16e9)]
+    No AS string
+    ///描述
+    [Length = 4000]
+    [@Guid(1714b490-acc9-43f4-a1c9-fe3c422d8bad)]
+    Description AS string
+    ///工时
+    [@Guid(3b73d6f1-a9e9-4e12-a079-52cb8c635083)]
+    WorkHour AS decimal
+    ///工序控制码
+    [@Guid(f9f627bb-7722-48c2-9f5a-93fff69844a7)]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, abbe0c68-c0c7-4403-acd1-fe1abefde824)]
+    ControlCode AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ControlCodeEnum
+
+///序列号信息
+[Securable]
+[@Guid(e4bbe2cb-30b7-44fe-8d42-04eaaae4e25c)]
+[@GuidId(cf9f2650-4cbf-4096-8e56-7ed05df3b3d2)]
+ENTITY SerialNumberInfo
+WITH
+    ///生产订单编号
+    [Length = 50]
+    [@Guid(7953783b-d6c0-4e80-9f49-ee16ed696f23)]
+    ProductionOrderNo AS string
+    ///序列号
+    [Length = 50]
+    [@Guid(58da2589-74df-420c-93fc-f455329effda)]
+    No AS string
+    [Default = false]
+    [@Guid(91a2f271-908e-4d6b-b7a3-377ef507e2b3)]
+    IsUsed AS bool
+    [Default = true]
+    [@Guid(e1a31a06-9eb0-41d2-ae04-2169f48083fa)]
+    IsValid AS bool
+
+///组件清单
+[Securable]
+[@Guid(d406644b-81cc-437a-a0f3-0a05c3166bd8)]
+[@GuidId(68cc25fb-6442-4107-9bcb-711f84230baf)]
+ENTITY BillOfComponent
+WITH
+    ///生产订单编号
+    [Length = 255]
+    [@Guid(6890885d-102d-4815-abc3-b91afe709e6d)]
+    ProductionOrderNo AS string
+    ///物料Id
+    [Length = 255]
+    [@Guid(63faeb2e-6462-4529-9352-322649e0da58)]
+    MaterialNId AS string
+    ///需求数量
+    [@Guid(fcc6202d-f53b-45b4-acd3-d0cf672e958b)]
+    Qty AS decimal
+    ///是否虚拟
+    [@Guid(325eaa25-f5a8-4701-9d07-f6331cf8a811)]
+    IsFictitious AS bool
+    ///库存地点
+    [Length = 255]
+    [@Guid(688c9851-cc0e-4050-b476-0eb4702d94e8)]
+    WarehouseNId AS string
+    ///项目号
+    [Length = 255]
+    [@Guid(a20768ee-7d27-4eb1-936e-0d748c170556)]
+    ProjectNo AS string
+    ///描述
+    [Length = 500]
+    [@Guid(3147fe80-16ef-4e6c-8cdf-32ef5478dcf0)]
+    Description AS string
+    ///已领数量
+    [Default = 0]
+    [@Guid(3d9c6ef9-ad80-4a65-af62-894b11f2911b)]
+    ReceivedQty AS decimal
+    ///预留号
+    [Length = 255]
+    [@Guid(645fad63-3287-4322-aea9-1b104622921f)]
+    ReservNo AS string
+    ///项目类别
+    [Length = 50]
+    [@Guid(a18a9197-d7f8-40ce-b085-e578f82894c9)]
+    ProjectType AS string
+    ///删除标记
+    [@Guid(fc74cb2b-0ba7-490b-bab8-9048c510498a)]
+    IsMarkDeleted AS bool
+
+///临时任务管理表
+[Securable]
+[@Guid(13f60b6c-f67c-449a-974e-626a8cd27063)]
+[@GuidId(30a03258-02af-4873-b361-c08560fc77bf)]
+ENTITY TemporaryTaskManagement
+WITH
+    ///任务单号
+    [Length = 50]
+    [@Guid(58264e8f-bdf3-4ec1-9542-ddcfa38ceb73)]
+    No AS string
+    ///工时
+    [@Guid(ba8849e9-2a9a-4fb8-a574-57d1a06ded4a)]
+    WorkHour AS decimal
+    [OneToMany OnDeleteCascade Simple]
+    [@Guid(da5b9035-de91-4b8c-8c77-f14d43a49156)]
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, dd03eee0-9727-40ce-9aad-cda1ca886b00)]
+    FlowCard AS Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.DataModel.WorkOrder
+    ///开始时间
+    [@Guid(2379ae22-1056-4f19-8b27-ed3ecebf78d3)]
+    StartDate AS DateTime
+    ///结束时间
+    [@Guid(7bb984f2-86ad-4614-9ad7-dfcf403fa9a4)]
+    EndDate AS DateTime
+    ///描述
+    [Length = 4000]
+    [@Guid(d8fa261d-bb5a-442e-a83e-597793b43a93)]
+    Description AS string
+    ///创建人
+    [Length = 50]
+    [@Guid(3fee141c-9d82-40f0-95c5-e5416665b5c8)]
+    Creator AS string
+    ///创建时间
+    [@Guid(48e51ced-4cab-40ce-8eb6-d6d883905e40)]
+    CreateDate AS DateTime
+    ///员工工号
+    [Length = 255]
+    [@Guid(cbe159fb-d9ee-438d-afdf-9355235d24bf)]
+    Account AS string
+    ///状态
+    [@Guid(6768d11b-606c-47c5-b9a5-f15456f39a29)]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 3ccbaa62-50f1-400a-af95-a00d03c5ca5e)]
+    Status AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.TemporaryTaskManagementStatusEnum
+
+///工时记录表
+[Securable]
+[@Guid(aed585d4-a63d-44d9-8f48-c31764612248)]
+[@GuidId(4d15c3a4-f1ea-4931-8d40-62ec3592658c)]
+ENTITY WorkHoursRecord
+WITH
+    ///操作者
+    [Length = 255]
+    [@Guid(6bf85f44-1406-45fe-ab8b-ac42256e72a8)]
+    FlowCardOperator AS string
+    ///工时
+    [@Guid(14cfd3e6-acb2-4b65-8251-d1fca0b040ca)]
+    WorkHours AS decimal
+    [@Guid(23da78a3-7624-44e0-80a8-163cee9b44b4)]
+    Year AS int
+    [@Guid(324f65f5-d238-496e-ad85-f485b02d6304)]
+    Month AS int
+    [OneToMany OnDeleteCascade Simple]
+    [@Guid(91230fd5-40e7-4ac7-818f-ca177d21d466)]
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, dd03eee0-9727-40ce-9aad-cda1ca886b00)]
+    FlowCard AS Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.DataModel.WorkOrder
+    [OneToMany BackNavigation = TemporaryTaskManagement.WorkHoursRecords OnDeleteCascade Simple]
+    [@Guid(8d80b7ea-477e-4365-bb60-bf01cc2bb8a2)]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 13f60b6c-f67c-449a-974e-626a8cd27063)]
+    TemporaryTaskManagement AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel.TemporaryTaskManagement
+    [OneToMany OnDeleteCascade Simple]
+    [@Guid(b78a32ae-2e9d-4592-8c10-d09127aab5b0)]
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, c81cb946-941c-42ad-b4cb-38a9736427fd)]
+    WorkOrderOperation AS Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.DataModel.WorkOrderOperation
+    [@Guid(4ce4bc31-c901-4cee-ae86-8740cde0a797)]
+    WorkExceptionId AS Guid
+    [Default = false]
+    [@Guid(47008363-5e1f-47a7-a48a-4a0aa3d5973b)]
+    IsReview AS bool
+
+[@Guid(731aaab5-377b-4cfe-b920-6142b961e99f)]
+[@GuidId(e1e7819b-2625-4782-8245-0cae84fdcc67)]
+[@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, dd03eee0-9727-40ce-9aad-cda1ca886b00)]
+FACET FlowCardFct EXTENDS WorkOrder
+WITH
+    ///创建人
+    [Length = 255]
+    [@Guid(72d102c7-4e02-4e33-8f35-03c7cb41b463)]
+    Creator AS string
+    ///生产班组
+    [Length = 255]
+    [@Guid(22dfadcf-4c15-445b-800d-e469b945e1d2)]
+    TeamNId AS string
+    [@Guid(d0445a9c-7276-4208-914b-cb4b2c0100e6)]
+    PlanWorkOrderId AS Guid
+    ///成员
+    [Length = 1000]
+    [@Guid(6dc9b215-d587-4b77-8934-749e4a8c34ab)]
+    Users AS string
+    ///工时
+    [@Guid(5af3e291-7bee-4d71-a2d6-53fb35a47912)]
+    WorkHours AS decimal
+    ///质检班组
+    [Length = 255]
+    [@Guid(32ab781f-3674-4a45-993c-159eed3affa3)]
+    TeamNId_QI AS string
+    ///返修工序NId
+    [Length = 255]
+    [@Guid(5bf1724f-328b-43ae-af62-305f091a160a)]
+    ReWoOpNId AS string
+    [@Guid(9dce41cf-14d7-4479-943e-1bb3da1744e7)]
+    ProductionOrderId AS Guid
+    [@Guid(f8d6d0a5-a314-40da-81ca-3c008fb067e6)]
+    WorkHours_Report AS decimal
+    [Length = 255]
+    [@Guid(3516241a-f427-4571-858b-a3286a4b4a57)]
+    Type AS string
+    [Length = 255]
+    [@Guid(1e24b339-e3d6-4656-899d-ad94e0b0649d)]
+    PDM_No AS string
+    [Length = 255]
+    [@Guid(aa9f321a-2a41-494c-807f-0ed6f5492eb6)]
+    Users_QI AS string
+    [Length = 255]
+    [@Guid(d99b2db0-8808-4a73-a844-ef90f2b7557e)]
+    FlowCardType AS string
+    [Length = 999999]
+    [@Guid(ac6f7fcc-7737-45bf-aa14-f8147afb2479)]
+    FileIds AS string
+
+[@Guid(21ba3773-0bcf-4d92-9f97-4bf81210751a)]
+[@GuidId(76f48136-ae47-476b-b7be-eec4d3891084)]
+[@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 3ac06a23-f05d-48bd-9e2d-d1f369e85043)]
+FACET ToBeConsumedMaterialFct EXTENDS ToBeConsumedMaterial
+WITH
+    [@Guid(36eb2de5-1772-46c4-bc0c-5aa407eb8b63)]
+    Sequence AS int
+

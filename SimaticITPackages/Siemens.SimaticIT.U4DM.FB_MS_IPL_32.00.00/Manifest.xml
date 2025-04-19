@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?><projectmanifest>
+  <header>
+    <manifestversion>3.2</manifestversion>
+    <platformversion>3.2</platformversion>
+    <type>Library</type>
+    <name>Siemens.SimaticIT.U4DM.FB_MS_IPL</name>
+    <shortname>FB_MS_IPL</shortname>
+    <description></description>
+    <version>32.00.00</version>
+    <companyname>Siemens.SimaticIT.U4DM</companyname>
+    <author>Siemens.SimaticIT.U4DM</author>
+    <hash>HCjgBhrHsLH1kbPgTLR/2BMlwNhOudA+cyPCceqFbg0=</hash>
+    <canbeextended>false</canbeextended>
+    <domain>MasterData</domain>
+  </header>
+  <reference>
+    <functionalblocks>
+      <functionalblock>
+        <name>Siemens.SimaticIT.UDM_RF</name>
+        <version>04.00.02</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.U4DM.FB_COMMON_BIN</name>
+        <version>32.00.00</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.MAT_MS</name>
+        <version>02.00.02</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.EQU_MS</name>
+        <version>05.00.02</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.ES_MS</name>
+        <version>02.00.02</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.UADM.FB_MS_MAT</name>
+        <version>32.00.00</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.U4DM.FB_MS_EQUIPMENT</name>
+        <version>32.00.00</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.U4DM.FB_RD_SERV</name>
+        <version>32.00.00</version>
+        <type>Library</type>
+      </functionalblock>
+      <functionalblock>
+        <name>Siemens.SimaticIT.MatTool</name>
+        <version>32.00.00</version>
+        <type>Library</type>
+      </functionalblock>
+    </functionalblocks>
+  </reference>
+  <artifacts>
+    <commands><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.CreateBufferDefinitionRevision</name>
+                        <shortname>CreateBufferDefinitionRevision</shortname>
+                        <description>Creates a Revision of a Buffer Definition.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.CreateBufferDefinitionRevisionHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.CreateBufferDefinition</name>
+                        <shortname>CreateBufferDefinition</shortname>
+                        <description>Creates a Buffer Definition from scratch.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.CreateBufferDefinitionHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.UpdateBufferDefinition</name>
+                        <shortname>UpdateBufferDefinition</shortname>
+                        <description>Updates an existing Buffer Definition.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.UpdateBufferDefinitionHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.DeleteBufferDefinition</name>
+                        <shortname>DeleteBufferDefinition</shortname>
+                        <description>Deletes a Buffer Definition.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.DeleteBufferDefinitionHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.CreateLogisticClass</name>
+                        <shortname>CreateLogisticClass</shortname>
+                        <description>Creates a new Logistic Class.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.CreateLogisticClassHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.DeleteBufferDefinitionList</name>
+                        <shortname>DeleteBufferDefinitionList</shortname>
+                        <description>Deletes a list of Buffer Definitions.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.DeleteBufferDefinitionListHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.SetIsValid</name>
+                        <shortname>SetIsValid</shortname>
+                        <description>Changes the validity status of a Buffer Definition. If the **IsValid** parameter is **true**, the Buffer Definition can be used to instance actual Buffers.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.SetIsValidHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.LinkBufferDefinitionToMaterialDefList</name>
+                        <shortname>LinkBufferDefinitionToMaterialDefList</shortname>
+                        <description>Creates a link between a Buffer Definition and a Material.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.LinkBufferDefinitionToMaterialDefListHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.LinkBufferDefinitionToToolDefList</name>
+                        <shortname>LinkBufferDefinitionToToolDefList</shortname>
+                        <description>Creates a link between a Buffer Definition and a Tool Definition.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.LinkBufferDefinitionToToolDefListHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.UnLinkLogisticWhitelist</name>
+                        <shortname>UnLinkLogisticWhitelist</shortname>
+                        <description>Deletes the associations existing between a specific list of Materials and a specific Buffer Definition.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.UnLinkLogisticWhitelistHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command><command>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.LinkBufferDefinitionToLogisticClassList</name>
+                        <shortname>LinkBufferDefinitionToLogisticClassList</shortname>
+                        <description>Creates a link between a Buffer Definition and a Logistic Class.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <dotnetcommandtype></dotnetcommandtype>
+                        <commandtype>Undefined</commandtype>
+                        <domain>MasterData</domain>
+                        <visibility>Protected</visibility>
+                        <composite>false</composite>
+                        <taglist>
+                        </taglist>
+                        <securable>true</securable>
+                        <handlers>
+                                <handler>
+                                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.LinkBufferDefinitionToLogisticClassListHandlerShell</name>
+                                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                                        <target_cpu>AnyCPU</target_cpu>
+                                        <dependencies></dependencies>
+                                </handler>
+                        </handlers>
+                </command></commands>
+    <commandActions><commandAction>
+                        <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Commands.DeleteMaterial_DM_MaterialInLogisticWhitelistsCheckHandlerShell</name>
+                        <shortname>DeleteMaterial_DM_MaterialInLogisticWhitelistsCheckHandlerShell</shortname>
+                        <description>This pre-check verifies that the Material specifically used for Discrete Manufacturing is not associated with a Buffer Definition when deleting the Material.</description>
+                        <assembly>Siemens.SimaticIT.U4DM.FB_MS_IPL.CommandHandler, Version=3.1.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+                        <target_cpu>AnyCPU</target_cpu>
+                        <command>Siemens.SimaticIT.MasterData.MAT_MS.MSModel.Commands.DeleteMaterial</command>
+                        <type>PreCheck</type>
+                        <is_enabled>true</is_enabled>
+                        <alias>DeleteMaterial_DM_MaterialInLogisticWhitelistsCheck</alias>
+                </commandAction></commandActions>
+    <events></events>
+    <event_handlers></event_handlers>
+    <signals></signals>
+    <readingFunctions></readingFunctions>
+    <entities></entities>
+    <datamodels><datamodel>
+      <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+      <mode>WR</mode>
+      <domain>MasterData</domain>
+    </datamodel><datamodel>
+      <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+      <mode>RD</mode>
+      <domain>MasterData</domain>
+    </datamodel><datamodel>
+      <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+      <mode>WR</mode>
+      <domain>MasterData</domain>
+    </datamodel><datamodel>
+      <assembly>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.Types.ReadingModel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+      <mode>RD</mode>
+      <domain>MasterData</domain>
+    </datamodel></datamodels>
+    <externaldatamodels></externaldatamodels>
+    <appdatamodels></appdatamodels>
+    <uimodules></uimodules>
+    <uicomponents></uicomponents>
+    <wr_entities><wr_entity>
+      <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.BufferDefinition</name>
+      <shortname>BufferDefinition</shortname>
+      <haslogicalkey>true</haslogicalkey>
+      <autoreference>false</autoreference>
+      <parententity></parententity>
+      <derivefromentity></derivefromentity>
+      <root_entity></root_entity>
+      <base_entity></base_entity>
+    </wr_entity><wr_entity>
+      <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.LogisticClass</name>
+      <shortname>LogisticClass</shortname>
+      <haslogicalkey>true</haslogicalkey>
+      <autoreference>false</autoreference>
+      <parententity></parententity>
+      <derivefromentity></derivefromentity>
+      <root_entity></root_entity>
+      <base_entity></base_entity>
+    </wr_entity><wr_entity>
+      <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.CapacityType</name>
+      <shortname>CapacityType</shortname>
+      <haslogicalkey>true</haslogicalkey>
+      <autoreference>false</autoreference>
+      <parententity></parententity>
+      <derivefromentity></derivefromentity>
+      <root_entity></root_entity>
+      <base_entity></base_entity>
+    </wr_entity><wr_entity>
+      <name>Siemens.SimaticIT.U4DM.MasterData.FB_MS_IPL.MSModel.DataModel.LogisticWhitelist</name>
+      <shortname>LogisticWhitelist</shortname>
+      <haslogicalkey>false</haslogicalkey>
+      <autoreference>false</autoreference>
+      <parententity></parententity>
+      <derivefromentity></derivefromentity>
+      <root_entity></root_entity>
+      <base_entity></base_entity>
+    </wr_entity></wr_entities>
+    <wr_facets></wr_facets>
+  </artifacts>
+  <security>
+    <roles></roles>
+  </security>
+  <runtime>
+    <event_subscriptions></event_subscriptions>
+    <handlergroups></handlergroups>
+  </runtime>
+</projectmanifest>

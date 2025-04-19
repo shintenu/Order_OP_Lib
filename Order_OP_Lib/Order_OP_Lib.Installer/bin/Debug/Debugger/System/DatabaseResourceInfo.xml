@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <DatabaseResourceInfo Id="e36f97ae-d53c-4856-80f3-bd0d4d334dbc">
+    <DataSource>WIN-T0UB8U8353R</DataSource>
+    <DatabaseType>MSSQLServer</DatabaseType>
+    <InitialCatalog></InitialCatalog>
+    <IsSystemResource>true</IsSystemResource>
+    <IsWindowsAuthentication>true</IsWindowsAuthentication>
+    <Name>MSSQLServer$WIN-T0UB8U8353R</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </DatabaseResourceInfo>
+</Items>

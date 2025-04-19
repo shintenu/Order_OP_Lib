@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <WebEndPoint Id="a461c5a0-bb73-42a1-abdd-26059c8c89ea">
+    <Name>engineeringServicesUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-svc/engineering/odata/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/engineering/odata/</Url>
+    <Label>Engineering</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="c3b4d22e-4529-4c42-ae07-70730f7c70e7">
+    <Name>administrationServicesUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-svc/administration/odata/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/administration/odata/</Url>
+    <Label>Administration</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="655b4da7-2534-4800-aff5-ff90a6113c4c">
+    <Name>authorizationServiceUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-auth/OAuth/Authorize</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-auth/OAuth/Authorize</Url>
+    <Label>Authorization</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="93b17661-0f22-4417-a68b-4f08453dbcb5">
+    <Name>tokenServiceUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-auth/OAuth/Token</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-auth/OAuth/Token</Url>
+    <Label>Token</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="bb29e2d5-8c3d-4330-8d6f-5443747c162b">
+    <Name>applicationServiceUrls</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>false</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-svc/Application/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/Application/</Url>
+    <Label>Application Service</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="dede5ff9-81ce-4626-8af5-92a5ecf7d7b6">
+    <Name>applicationArchivingServiceUrls</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>false</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-arch/Application/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-arch/Application/</Url>
+    <Label>Application Archiving Service</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="8eb258db-b4a7-4703-9e53-8ad482b77931">
+    <Name>applicationSignalManagerUrls</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>false</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-svc/Application/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/Application/</Url>
+    <Label>Signal Manager Application Service</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="db0c9f8e-03b2-42ec-9a05-3a5e846510e9">
+    <Name>runtimeServicesUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-svc/runtime/odata/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/runtime/odata/</Url>
+    <Label>Application Service (obsolete)</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="71ced430-e943-41c1-b34f-2cc2154cbb09">
+    <Name>signalManagerApplicationUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>false</IsInConfigJson>
+    <Group>UAF</Group>
+    <RelativePath>/sit-svc/runtime/signals/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/runtime/signals/</Url>
+    <Label>Signal Manager Application Service (obsolete)</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="902f454a-92f4-4cd6-89c1-6b89c5db91e8">
+    <Name>identityProviderUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>UMC</Group>
+    <RelativePath>/umc-sso</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/umc-sso</Url>
+    <Label>Identity Provider</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="c47a32b4-9e85-494e-9101-89437edc5320">
+    <Name>documentationServicesUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>DocCenter</Group>
+    <RelativePath>/sit-svc/documentation/odata/</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-svc/documentation/odata/</Url>
+    <Label>Documentation Service</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+  <WebEndPoint Id="a71a84b7-d499-4768-bef9-ff2dc4aa9c6b">
+    <Name>documentationCenterUrl</Name>
+    <Fqdn></Fqdn>
+    <Protocol>Http</Protocol>
+    <Port>80</Port>
+    <IsInConfigJson>true</IsInConfigJson>
+    <Group>DocCenter</Group>
+    <RelativePath>/sit-ui/system/doc/index.html</RelativePath>
+    <SupportedProtocols>
+      <Value>http</Value>
+      <Value>https</Value>
+    </SupportedProtocols>
+    <Url>/sit-ui/system/doc/index.html</Url>
+    <Label>Documentation Center</Label>
+    <IsSystemEntity>false</IsSystemEntity>
+  </WebEndPoint>
+</Items>

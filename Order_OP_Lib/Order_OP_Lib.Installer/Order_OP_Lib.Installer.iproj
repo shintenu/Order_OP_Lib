@@ -1,0 +1,80 @@
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>1a166e01-8a02-48e9-aa9e-f653afbe5fd4</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Xunsheng.Mom.ZMKG.Order_OP_Lib.Installer</RootNamespace>
+    <AssemblyName>Xunsheng.Mom.ZMKG.Order_OP_Lib.Installer</AssemblyName>
+    <Name>Order_OP_Lib.Installer</Name>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FunctionalBlockType>Library</FunctionalBlockType>
+    <FunctionalBlockVersion>06.00.00</FunctionalBlockVersion>
+    <FunctionalBlockName>Order_OP_Lib</FunctionalBlockName>
+    <FunctionalBlockPrefix>Xunsheng.Mom.ZMKG</FunctionalBlockPrefix>
+    <FunctionalBlockModels>Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</FunctionalBlockModels>
+    <FunctionalBlockDescription>生产订单管理</FunctionalBlockDescription>
+    <SitPlatformVersion>3.2</SitPlatformVersion>
+    <AutoDeployPackage>True</AutoDeployPackage>
+    <CanBeExtended>False</CanBeExtended>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU'  ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Release\</OutputPath>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <CertificateName />
+    <AppName>OrderApp</AppName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Config" />
+    <Folder Include="ExternalDependencies" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Config\Xunsheng.Mom.ZMKG.Order_OP_Lib.Dbinit.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Config\Xunsheng.Mom.ZMKG.Order_OP_Lib.References.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Config\Xunsheng.Mom.ZMKG.Order_OP_Lib.ApplicationLog.en-US.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Order_OP_Lib.CommandHandler\Order_OP_Lib.CommandHandler.csproj">
+      <Name>Order_OP_Lib.CommandHandler</Name>
+      <Project>{5aa10aab-f6e4-42b0-8d81-8c6ec5bd604a}</Project>
+      <Private>True</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\Order_OP_Lib.EventHandler\Order_OP_Lib.EventHandler.csproj">
+      <Name>Order_OP_Lib.EventHandler</Name>
+      <Project>{d94dd809-e6c3-400e-b861-0f5572ee1553}</Project>
+      <Private>True</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\Order_OP_Lib.OPModel\Order_OP_Lib.OPModel.umproj">
+      <Name>Order_OP_Lib.OPModel</Name>
+      <Project>{8339392b-c600-4efe-b65d-469aacc2a7a2}</Project>
+      <Private>True</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(SITUnifiedVSToolingPlatformBin)\Siemens.SimaticIt.Build.Installer.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

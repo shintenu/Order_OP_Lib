@@ -1,0 +1,31 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class CreateBillOfCmponentFromSAPHandlerShell 
+    {
+        /// <summary>
+        /// SAP集成组件清单
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns></returns>
+        [HandlerEntryPoint]
+        private CreateBillOfCmponentFromSAP.Response CreateBillOfCmponentFromSAPHandler(CreateBillOfCmponentFromSAP command)
+        {
+            // Put your code here
+            // return new CreateBillOfCmponentFromSAP.Response() { ... };
+
+            throw new NotImplementedException();
+        }
+    }
+}

@@ -1,0 +1,1106 @@
+VERSION '01.13'
+
+///创建生产订单
+[Protected]
+[@Guid(420f60b9-f159-426b-9f4d-6ca0fe0c424a)]
+COMMAND CreateProductionOrder
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, d464835c-a1fb-4e3e-a4d5-640bbc3664af)]
+    ProductionOrderParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ProductionOrderParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///更新生产订单
+[Protected]
+[@Guid(d811d7e8-c706-4203-854a-408c24f63893)]
+COMMAND UpdateProductionOrder
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, d464835c-a1fb-4e3e-a4d5-640bbc3664af)]
+    ProductionOrderParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ProductionOrderParameterType
+    Id AS Guid
+
+///删除生产订单
+[Protected]
+[@Guid(95378ab5-5b29-49d7-a97c-3f34fde29f4b)]
+COMMAND DeleteProductionOrder
+WITH
+    Ids AS list of Guid
+
+///创建生产工单
+[Protected]
+[@Guid(0962c355-2538-4ab3-8630-0a677cd363da)]
+COMMAND CreatePlanWorkOrder
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, c44af206-83c8-4cf7-9461-0da14eb9b240)]
+    PlanWorkOrderParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.PlanWorkOrderParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///更新生产工单
+[Protected]
+[@Guid(3089764a-7cf4-4e1f-8f76-07d09d8ff58e)]
+COMMAND UpdatePlanWorkOrder
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, c44af206-83c8-4cf7-9461-0da14eb9b240)]
+    PlanWorkOrderParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.PlanWorkOrderParameterType
+    Id AS Guid
+
+///删除生产工单
+[Protected]
+[@Guid(7327841e-f24c-4d37-82a5-7c87119cb908)]
+COMMAND DeletePlanWorkOrder
+WITH
+    Ids AS list of Guid
+
+///创建生产订单类型
+[Protected]
+[@Guid(19e14b14-4b9f-404e-8577-244460da2ede)]
+COMMAND CreateProductionOrderType
+WITH
+    ///名称
+    [Length = 50]
+    Name AS string
+    ///备注
+    [Optional]
+    [Length = 4000]
+    Note AS string
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///更新生产订单类型
+[Protected]
+[@Guid(63b3db2a-925a-4a11-be9f-c47a60df5c8a)]
+COMMAND UpdateProductionOrderType
+WITH
+    ///名称
+    [Length = 50]
+    Name AS string
+    ///备注
+    [Optional]
+    [Length = 4000]
+    Note AS string
+    Id AS Guid
+
+///删除生产订单类型
+[Protected]
+[@Guid(56543ffe-e923-4658-a5d9-d133004e1615)]
+COMMAND DeleteProductionOrderType
+WITH
+    Ids AS list of Guid
+
+///更新工序信息
+[Protected]
+[@Guid(5cfeb434-3318-4b1e-b71d-475dd23415b6)]
+COMMAND UpdateCriticalProcedure
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, ea220045-fb54-4cf8-b7f2-a67471c39802)]
+    CriticalProcedureParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.CriticalProcedureParameterType
+    Id AS Guid
+
+///创建工序信息
+[Protected]
+[@Guid(80f7902f-a1ef-4805-823e-8cbd12e8e242)]
+COMMAND CreateCriticalProcedure
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, ea220045-fb54-4cf8-b7f2-a67471c39802)]
+    CriticalProcedureParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.CriticalProcedureParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///删除工序信息
+[Protected]
+[@Guid(4ae9005b-4107-44c7-87a1-789843303f78)]
+COMMAND DeleteCriticalProcedure
+WITH
+    Ids AS list of Guid
+
+///创建序列号信息
+[Protected]
+[@Guid(e11029d8-5377-40c1-a531-738c587ae5ba)]
+COMMAND CreateSerialNumberInfo
+WITH
+    ///生产订单编号
+    [Length = 50]
+    ProductionOrderNo AS string
+    ///序列号
+    [Length = 50]
+    No AS string
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///更新序列号信息
+[Protected]
+[@Guid(7b0e5361-112d-40f1-8a67-037a915cf299)]
+COMMAND UpdateSerialNumberInfo
+WITH
+    ///生产订单编号
+    [Length = 50]
+    ProductionOrderNo AS string
+    ///序列号
+    [Length = 50]
+    No AS string
+    Id AS Guid
+
+///删除序列号信息
+[Protected]
+[@Guid(01bc3b0a-9f1f-4f4f-b13e-6e143f1c5904)]
+COMMAND DeleteSerialNumberInfo
+WITH
+    Ids AS list of Guid
+
+///创建临时任务管理
+[Protected]
+[@Guid(18dbeb1e-f0e8-460d-9c5f-757a9d0c9dd5)]
+COMMAND CreateTemporaryTaskManagement
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 03126052-b165-48c7-a341-d0edcd3dd400)]
+    TemporaryTaskManagementParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.TemporaryTaskManagementParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///更新临时任务管理
+[Protected]
+[@Guid(2e8a08a2-8d0d-4262-b0f2-1120cf678714)]
+COMMAND UpdateTemporaryTaskManagement
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 03126052-b165-48c7-a341-d0edcd3dd400)]
+    TemporaryTaskManagementParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.TemporaryTaskManagementParameterType
+    Id AS Guid
+
+///删除临时任务
+[Protected]
+[@Guid(eea6991f-ed27-4266-9741-dbf1070f3ac0)]
+COMMAND DeleteTemporaryTaskManagement
+WITH
+    Ids AS list of Guid
+
+///This command creates a Work Order.
+[Protected]
+[@Guid(548ec76a-923c-43cd-8b7a-eba9f02e723b)]
+COMMAND CreateWorkOrderAsFlowCard
+WITH
+    ///Natural identifier of the Work Order.
+    [Optional]
+    [Length = 255]
+    NId AS string
+    ///Name of the Work Order.
+    [Optional]
+    [Length = 255]
+    Name AS string
+    ///Time when the Work Order is estimated to start.
+    [Optional]
+    EstimatedStartTime AS DateTime
+    ///Time when the Work Order is estimated to end.
+    [Optional]
+    EstimatedEndTime AS DateTime
+    ///Date when the Work Order is expected to be completed.
+    [Optional]
+    DueDate AS DateTime
+    ///Identifier of the Final Material.
+    FinalMaterialId AS Guid
+    ///Identifier of the parent Work Order.
+    [Optional]
+    ParentOrderId AS Guid
+    ///Identifier of the Work Order created as a result of rework. 
+    [Optional]
+    ReworkOfOrderId AS Guid
+    ///Initial quantity of material required to start the Work Order.
+    [Optional]
+    InitialQuantity AS decimal
+    ///Plant where the Work Order is executed.
+    [Length = 255]
+    Plant AS string
+    ///Notes related to the Work Order.
+    [Optional]
+    [Length = 255]
+    Notes AS string
+    ///Identifier of the Process.
+    [Optional]
+    ProcessId AS Guid
+    ///Natural identifier of the Production Type. Possible values of Production Type are: **FullQuantity**, **TransferBatch**, **FullSerialized**, **Serialized**, **FlexibleBatch** and **FlexibleSerialized**.
+    [Optional]
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///ERP Order related to this Work Order.
+    [Optional]
+    [Length = 255]
+    ERPOrder AS string
+    ///Parent batch of this Work Order.
+    [Optional]
+    [Length = 255]
+    ParentBatch AS string
+    ///Identifier of the batch of the Work Order provided that the Production Type of the Work Order is of type **TransferBatch** or **FullQuantity**.
+    [Optional]
+    [Length = 255]
+    BatchId AS string
+    ///Priority of the Work Order.
+    [Optional]
+    Priority AS int
+    ///Sequence of the Work Order among other Work Orders generated by the Processes within the same AsPlanned.
+    [Optional]
+    Sequence AS int
+    ///Identifier of the Equipment Graph Configuration.
+    [Optional]
+    [Length = 255]
+    Enterprise AS string
+    ///(only if the Production Type is **FlexibleBatch** or **FlexibleSerialized**) Value indicating the quantity of Material that the Work Order is expected to produce.
+    [Optional]
+    PlannedTargetQuantity AS decimal
+    ///Value indicating the actual quantity of the Material produced by the Work Order.
+    [Optional]
+    ActualTargetQuantity AS decimal
+    ///Value indicating the target quantity of the Material produced by the Work Order.
+    [Optional]
+    TargetQuantity AS decimal
+    [Length = 255]
+    TeamNId AS string
+    PlanWorkOrderId AS Guid
+RESPONSE
+    ///Identifier of the Work Order.
+    [Optional]
+    Id AS Guid
+
+///Allows the user to edit a Work Order.
+[Protected]
+[@Guid(a14167c4-3db2-4bca-bccb-3199768f94d8)]
+COMMAND EditWorkOrderAsFlowCard
+WITH
+    ///Natural identifier of the Work Order.
+    [Optional]
+    [Length = 255]
+    NId AS string
+    ///Name of the Work Order.
+    [Optional]
+    [Length = 255]
+    Name AS string
+    ///Time when the Work Order is expected to start.
+    [Optional]
+    EstimatedStartTime AS DateTime
+    ///Time when the Work Order is expected to end.
+    [Optional]
+    EstimatedEndTime AS DateTime
+    ///Date that indicates when the Work Order must be finished.
+    [Optional]
+    DueDate AS DateTime
+    ///Quantity to be produced.
+    [Optional]
+    InitialQuantity AS decimal
+    ///Plant where the Work Order is to be executed.
+    [Optional]
+    [Length = 255]
+    Plant AS string
+    ///Notes related to the Work Order.
+    [Optional]
+    [Length = 255]
+    Notes AS string
+    ///Priority of the Work Order.
+    [Optional]
+    Priority AS int
+    ///Identifier of the Work Order.
+    Id AS Guid
+    ///ERP Order of the Work Order.
+    [Optional]
+    [Length = 255]
+    ERPOrder AS string
+    ///Time when the Work Order actually starts.
+    [Optional]
+    ActualStartTime AS DateTime
+    ///Time when the Work Order actually ends.
+    [Optional]
+    ActualEndTime AS DateTime
+    ///Parent batch related to this Work Order.
+    [Optional]
+    [Length = 255]
+    ParentBatch AS string
+    ///Final Material of the Work Order, i.e. the produced Material.
+    [Optional]
+    FinalMaterialId AS Guid
+    ///Identifier of the Batch.
+    [Optional]
+    [Length = 255]
+    BatchId AS string
+    ///Natural Identifier of the Production Type.
+    [Optional]
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///Planned Target quantity of the Work Order to be produced.
+    [Optional]
+    PlannedTargetQuantity AS decimal
+    [Optional]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, c29bbf32-b638-4ed2-b2a9-5d01d01aa4d2)]
+    FlowCardFct AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.FlowCardFctParameterType
+
+///This command deletes a Work Order and all its related items.
+[Protected]
+[@Guid(48f2b7b1-697b-49f5-99c7-acccddbeb3ae)]
+COMMAND DeleteWorkOrderAsFlowCard
+WITH
+    ///Identifier of the Work Order to be deleted.
+    Id AS Guid
+
+///结算临时任务
+[Protected]
+[@Guid(9978b704-27ba-49d8-a3f3-f967c65b7731)]
+COMMAND SettledTemporaryTaskManagement
+WITH
+    Id AS Guid
+
+///分配生产订单任务
+[Protected]
+[@Guid(30ed957b-7a74-4e10-b7f2-e52406296d12)]
+COMMAND AllotProductionOrder
+WITH
+    Id AS Guid
+    ///分配数量
+    AllotQty AS int
+    ///生产班组
+    [Length = 255]
+    TeamNId AS string
+    ///计划开始时间
+    PlanStartDate AS DateTime
+    ///计划完成时间
+    PlanEndDate AS DateTime
+    ///备注
+    [Optional]
+    [Length = 4000]
+    Note AS string
+    ///质检班组
+    [Length = 255]
+    TeamNId_QI AS string
+
+///SAP集成创建生产订单
+[Protected]
+[@Guid(c0fcb308-ffdb-418d-bfcc-671b963fc5bf)]
+COMMAND CreateProductionOrderFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, d464835c-a1fb-4e3e-a4d5-640bbc3664af)]
+    ProductionOrderParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.ProductionOrderParameterType
+    [Length = 255]
+    Status AS string
+    [Length = 255]
+    Type AS string
+    [Optional]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 2bb91931-8c9e-42e0-ae6f-d5c62f6746d4)]
+    SerialNumberInfoParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.SerialNumberInfoParameterType
+    [Optional]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 40100106-42a0-41d4-b1d1-b68deecd2b14)]
+    BillOfComponentParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.BillOfComponentParameterType
+    [Optional]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, ea220045-fb54-4cf8-b7f2-a67471c39802)]
+    CriticalProcedureParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.CriticalProcedureParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///SAP集成序列号信息
+[Protected]
+[@Guid(52d6c222-1423-41c0-92eb-8041916ebb9a)]
+COMMAND CreateSerialNumberInfoFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 2bb91931-8c9e-42e0-ae6f-d5c62f6746d4)]
+    SerialNumberInfoParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.SerialNumberInfoParameterType
+
+///SAP集成关键工序
+[Protected]
+[@Guid(ab42cc29-c9ca-43bf-90a2-b678459bdec8)]
+COMMAND CreateCriticalProcedureFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, ea220045-fb54-4cf8-b7f2-a67471c39802)]
+    CriticalProcedureParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.CriticalProcedureParameterType
+
+///This command creates a Work Order with its Work Order Operations and Work Order Steps from a Process.
+[Protected]
+[@Guid(43d60b9d-efa3-4de1-bd7e-596c229d1941)]
+COMMAND CreateWorkOrderAsFlowCardFromProcess
+WITH
+    ///Natural identifier of the Work Order.
+    [Length = 255]
+    NId AS string
+    ///Identifier of the batch of the Work Order provided that the Production Type of the Work Order is of type **TransferBatch** or **FullQuantity**.
+    [Optional]
+    [Length = 255]
+    BatchId AS string
+    ///Identifier of the Process from which the Work Order is generated.
+    ProcessId AS Guid
+    ///Natural identifier of the Production Type. Possible values of Production Type are: **FullQuantity**, **TransferBatch**, **FullSerialized**, **Serialized**, **FlexibleBatch** and **FlexibleSerialized**.
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///Quantity of Material required to start the Work Order.
+    [Optional]
+    Quantity AS decimal
+    ///Date when the Work Order is estimated to be completed. 
+    [Optional]
+    DueDate AS DateTime
+    ///Time when the Work Order is estimated to start.
+    [Optional]
+    EstimatedStartTime AS DateTime
+    ///Priority of the Work Order.
+    [Optional]
+    Priority AS int
+    ///ERP Order related to the Work Order.
+    [Optional]
+    [Length = 255]
+    ERPOrder AS string
+    ///Time when the Work Order is estimated to end.
+    [Optional]
+    EstimatedEndTime AS DateTime
+    ///Identifier of the **AsPlanned** entity.
+    [Optional]
+    AsPlannedId AS Guid
+    ///Plant where the Work Order is to be executed.
+    [Optional]
+    [Length = 255]
+    Plant AS string
+    ///Identifier of the Final Material produced by the Work Order.
+    [Optional]
+    FinalMaterialId AS Guid
+    [Length = 255]
+    TeamNId AS string
+    PlanWorkOrderId AS Guid
+    ProductionOrderId AS Guid
+RESPONSE
+    ///Identifier of the Work Order.
+    Id AS Guid
+
+///This command creates a Work Order for a Process that is created according to a Bill of Process. The command also creates the Work Order Operations, Work Order Steps, and Work Order Operation dependencies of the Work Order.
+[Protected]
+[@Guid(b4f5e60d-d7a4-478c-a734-9343e6b66869)]
+COMMAND CreateWorkOrderAsFlowCardsFromAsPlannedBOP
+WITH
+    ///Unique Identifier of the Baseline.
+    [Length = 255]
+    BaselineUId AS string
+    ///Natural identifier of the Production Type (**FullQuantity**, **FullSerialized**, **Serialized**, **TransferBatch**, **FlexibleBatch**, **FlexibleSerialized**).
+    [Optional]
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///Data that represents Work Orders to be created.
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 0df25309-ba65-4faa-b289-1477af116fad)]
+    WorkOrdersData AS list of Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.AsPlannedWorkOrder
+    ///ERP Order related to the Work Order.
+    [Length = 255]
+    ERPOrder AS string
+    ///Plant to be used for the creation of Work Orders whose Processes do not have a Plant.
+    [Optional]
+    [Length = 255]
+    Plant AS string
+    [Length = 255]
+    TeamNId AS string
+    PlanWorkOrderId AS Guid
+    ///成员
+    [Optional]
+    [Length = 1000]
+    Users AS string
+    [Optional]
+    Qty AS int
+    [Optional]
+    EstimatedStartTime AS DateTime
+RESPONSE
+    ///Identifiers of the Work Orders.
+    Ids AS list of Guid
+
+///创建组件清单
+[Protected]
+[@Guid(b3c7caa9-8213-48dd-adf0-50574ba33e5d)]
+COMMAND CreateBillOfComponent
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 40100106-42a0-41d4-b1d1-b68deecd2b14)]
+    BillOfComponentParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.BillOfComponentParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///更新组件清单
+[Protected]
+[@Guid(7efc9cfa-2498-40e3-9295-f747ff688c76)]
+COMMAND UpdateBillOfComponent
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 40100106-42a0-41d4-b1d1-b68deecd2b14)]
+    BillOfComponentParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.BillOfComponentParameterType
+    Id AS Guid
+
+///删除组件清单
+[Protected]
+[@Guid(f6e04ac1-6a48-4851-bec4-7e8c0ecae50e)]
+COMMAND DeleteBillOfComponent
+WITH
+    Ids AS list of Guid
+
+///SAP集成组件清单
+[Protected]
+[@Guid(1d39be9d-0fc0-4584-b14e-30968802837c)]
+COMMAND CreateBillOfComponentFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 40100106-42a0-41d4-b1d1-b68deecd2b14)]
+    BillOfComponentParameterType AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.BillOfComponentParameterType
+RESPONSE
+    [Optional]
+    Id AS Guid
+
+///生产完工流转卡确认
+[Protected]
+[@Guid(3f455a02-b4be-4fa1-9662-2bc8d0fe5b7f)]
+COMMAND ConfirmWorkOrderAsFlowCard
+WITH
+    Ids AS list of Guid
+
+///修改完工流转卡工时
+[Protected]
+[@Guid(23089c32-a782-4246-89b0-d98c69b37021)]
+COMMAND UpdateWorkhourToFlowCard
+WITH
+    Id AS Guid
+    WorkHour AS decimal
+
+///分配工时
+[Protected]
+[@Guid(c1c3d0c7-4e30-4a8c-ae74-fe0c538d14e6)]
+COMMAND AllotWorkHoursRecord
+WITH
+    Id AS Guid
+    WorkHour AS decimal
+
+///删除工时
+[Protected]
+[@Guid(0d9d00a7-bbee-45a4-91d7-d7c532c3e10b)]
+COMMAND DeleteWorkHoursRecord
+WITH
+    Ids AS list of Guid
+
+///生成流转卡
+[Protected]
+[@Guid(61798798-7a1c-4adf-a0a1-c5359878b1fb)]
+COMMAND AllotPlanWorkOrder
+WITH
+    Id AS Guid
+    ///分配数量
+    AllotQty AS int
+    ///成员
+    [Optional]
+    [Length = 1000]
+    Users AS string
+    ///计划开始时间
+    [Length = 255]
+    BaselineUId AS string
+    ///计划完成时间
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///预计结束时间
+    [Optional]
+    EstimatedStartTime AS DateTime
+    ///预计结束时间
+    [Optional]
+    EstimatedEndTime AS DateTime
+    [Optional]
+    DueDate AS DateTime
+    [Optional]
+    SerialNumberCodes AS list of string
+
+///This command creates a Work Order for a Process that is created according to a Bill of Process. The command also creates the Work Order Operations, Work Order Steps, and Work Order Operation dependencies of the Work Order.
+[Protected]
+[@Guid(977965e4-5e54-44f4-bcaa-dbf528b306ae)]
+COMMAND CreateFlowCards
+WITH
+    ///Unique Identifier of the Baseline.
+    [Length = 255]
+    BaselineUId AS string
+    ///Natural identifier of the Production Type (**FullQuantity**, **FullSerialized**, **Serialized**, **TransferBatch**, **FlexibleBatch**, **FlexibleSerialized**).
+    [Optional]
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///Data that represents Work Orders to be created.
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 0df25309-ba65-4faa-b289-1477af116fad)]
+    WorkOrdersData AS list of Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.AsPlannedWorkOrder
+    ///ERP Order related to the Work Order.
+    [Length = 255]
+    ERPOrder AS string
+    ///Plant to be used for the creation of Work Orders whose Processes do not have a Plant.
+    [Optional]
+    [Length = 255]
+    Plant AS string
+    ///生产班组
+    [Optional]
+    [Length = 255]
+    TeamNId AS string
+    PlanWorkOrderId AS Guid
+    ///成员
+    [Optional]
+    [Length = 1000]
+    Users AS string
+    Qty AS int
+    ///质检班组
+    [Optional]
+    [Length = 255]
+    TeamNId_QI AS string
+    [Optional]
+    EstimatedStartTime AS DateTime
+    [Optional]
+    EstimatedEndTime AS DateTime
+    [Optional]
+    DueDate AS DateTime
+    [Optional]
+    SerialNumberCodes AS list of string
+    ProductionOrderId AS Guid
+    ///质检人员
+    [Optional]
+    [Length = 255]
+    Users_QI AS string
+    [Optional]
+    [Length = 255]
+    FlowCardType AS string
+    [Optional]
+    ParentOrder AS Guid
+    [Optional]
+    [Length = 255]
+    ReWoOpNId AS string
+RESPONSE
+    ///Identifiers of the Work Orders.
+    Ids AS list of Guid
+
+///创建返修单
+[Protected]
+[@Guid(ad7e498a-ddfb-49c5-865e-6fc91a297455)]
+COMMAND CreateFlowCardsForReWork
+WITH
+    ///Unique Identifier of the Baseline.
+    [Length = 255]
+    BaselineUId AS string
+    ///Natural identifier of the Production Type (**FullQuantity**, **FullSerialized**, **Serialized**, **TransferBatch**, **FlexibleBatch**, **FlexibleSerialized**).
+    [Optional]
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///Data that represents Work Orders to be created.
+    [Optional]
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 0df25309-ba65-4faa-b289-1477af116fad)]
+    WorkOrdersData AS list of Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.AsPlannedWorkOrder
+    ///ERP Order related to the Work Order.
+    [Length = 255]
+    ERPOrder AS string
+    ///Plant to be used for the creation of Work Orders whose Processes do not have a Plant.
+    [Optional]
+    [Length = 255]
+    Plant AS string
+    ///生产班组
+    [Optional]
+    [Length = 255]
+    TeamNId AS string
+    PlanWorkOrderId AS Guid
+    ///成员
+    [Optional]
+    [Length = 1000]
+    Users AS string
+    Qty AS int
+    ///质检班组
+    [Optional]
+    [Length = 255]
+    TeamNId_QI AS string
+    [Optional]
+    EstimatedStartTime AS DateTime
+    [Optional]
+    EstimatedEndTime AS DateTime
+    [Optional]
+    DueDate AS DateTime
+    [Optional]
+    SerialNumberCodes AS list of string
+    ParentOrder AS Guid
+    ///返修工序NId
+    [Length = 255]
+    ReWoOpNId AS string
+    ///质检人员
+    [Optional]
+    [Length = 255]
+    Users_QI AS string
+    [Optional]
+    [Length = 255]
+    FlowCardType AS string
+RESPONSE
+    ///Identifiers of the Work Orders.
+    Ids AS list of Guid
+
+///分配生产订单任务--转为流转卡
+[Protected]
+[@Guid(a2ea7a10-c440-46e0-a0e3-3f726d9357bb)]
+COMMAND AllotProductionOrderToFlowCard
+WITH
+    Id AS Guid
+    ///分配数量
+    AllotQty AS int
+    ///生产班组
+    [Optional]
+    [Length = 255]
+    TeamNId AS string
+    ///计划开始时间
+    EstimatedStartTime AS DateTime
+    ///计划完成时间
+    EstimatedEndTime AS DateTime
+    ///备注
+    [Optional]
+    [Length = 4000]
+    Note AS string
+    ///质检班组
+    [Optional]
+    [Length = 255]
+    TeamNId_QI AS string
+    [Optional]
+    [Length = 255]
+    Users AS string
+    [Optional]
+    [Length = 255]
+    BaselineUId AS string
+    [Length = 255]
+    ProductionTypeNId AS string
+    DueDate AS DateTime
+    [Optional]
+    SerialNumberCodes AS list of string
+    ///质检人员
+    [Optional]
+    [Length = 255]
+    Users_QI AS string
+    [Optional]
+    [Length = 255]
+    FlowCardType AS string
+    [Optional]
+    MaterialId AS Guid
+    [Optional]
+    [Length = 255]
+    Code AS string
+
+///根据流转卡id创建工时
+[Protected]
+[@Guid(a5dfa270-3ec2-42ff-a267-35ecc4e72f66)]
+COMMAND AllotWorkHoursByWorkOrderIds
+WITH
+    Ids AS list of Guid
+
+[Protected]
+[@Guid(edb90dd2-315f-47cd-9ed0-cf6723cd2995)]
+COMMAND AllotWorkHoursRecord_Multi
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, fa8c233a-7bc9-4547-a53e-35a0f4c7419b)]
+    WorkHourParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.WorkHourParameterType
+
+///解析PDM编码
+[Protected]
+[@Guid(3e48405e-f6b5-4166-b0f0-8083c3b6458d)]
+COMMAND AnalyzePDM_No
+WITH
+    [Length = 255]
+    PDM_No AS string
+RESPONSE
+    [Optional]
+    [Length = 255]
+    Result AS string
+
+///发布流转卡
+[Protected]
+[@Guid(77a11c5d-6c4f-437e-aa05-c4dda99b5298)]
+COMMAND ReleaseFlowCard
+WITH
+    Id AS Guid
+
+[Protected]
+[@Guid(b70d8e67-3171-416d-a116-2075a3c1b45a)]
+COMMAND ReleaseFlowCard_Multi
+WITH
+    Ids AS list of Guid
+
+///SAP集成组件清单
+[Protected]
+[@Guid(c7d4d699-d432-44a6-80d6-669ee1ae0d13)]
+COMMAND CreateBillOfComponentsFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 40100106-42a0-41d4-b1d1-b68deecd2b14)]
+    BillOfComponentParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.BillOfComponentParameterType
+
+///SAP集成关键工序
+[Protected]
+[@Guid(eeac6d0a-c71c-40df-9b83-b7569ecde189)]
+COMMAND CreateCriticalProceduresFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, ea220045-fb54-4cf8-b7f2-a67471c39802)]
+    CriticalProcedureParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.CriticalProcedureParameterType
+
+///SAP集成序列号信息
+[Protected]
+[@Guid(8c0f9e52-42e5-428c-a1b1-a7f957cfa38b)]
+COMMAND CreateSerialNumberInfosFromSAP
+WITH
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, 2bb91931-8c9e-42e0-ae6f-d5c62f6746d4)]
+    SerialNumberInfoParameterTypes AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.SerialNumberInfoParameterType
+
+///Changes the status of **NEW** and **READYFORSCHEDULING** Work Orders into **Edit**, so that they can be modified before their production begins.
+[Protected]
+[@Guid(5a0d27eb-736c-4cf5-94aa-7226da375787)]
+COMMAND ChangeFlowCardStatusToEdit
+WITH
+    ///Identifier of the Work Order.
+    WorkOrderId AS Guid
+RESPONSE
+    ///List of the Work Orders whose status has been changed.
+    [Optional]
+    Id AS list of Guid
+
+///This command aborts the Work Order.
+[Protected]
+[@Guid(1d53b09f-2aaa-4e2b-ab27-d4148ef396ef)]
+COMMAND AbortFlowCard
+WITH
+    ///Identifiers of the Work Orders to be aborted.
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 44205679-5c4e-49dc-9337-d3ac0161ee85)]
+    WorkOrderIdentifiers AS Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.WorkOrderIdentifiersParameterType
+RESPONSE
+    ///Identifiers of the Work Orders that are aborted.
+    [Optional]
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 44205679-5c4e-49dc-9337-d3ac0161ee85)]
+    WorkOrderIdentifiers AS Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.WorkOrderIdentifiersParameterType
+
+///This command deletes a Work Order and all its related items.
+[Protected]
+[@Guid(c6228d35-ed73-40bc-8c52-d04a27f075e3)]
+COMMAND DeleteFlowCard
+WITH
+    ///Identifier of the Work Order to be deleted.
+    Id AS Guid
+
+///This command aborts the Work Order.
+[Protected]
+[@Guid(3aeb7ec6-3618-4bc2-b902-834a64967f93)]
+COMMAND AbortFlowCard_Multi
+WITH
+    ///Identifiers of the Work Orders to be aborted.
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 44205679-5c4e-49dc-9337-d3ac0161ee85)]
+    WorkOrderIdentifiers AS list of Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.WorkOrderIdentifiersParameterType
+RESPONSE
+    ///Identifiers of the Work Orders that are aborted.
+    [Optional]
+    [@GuidRef(dbe8a63f-bfb7-4ace-8028-22723b5552ea, 44205679-5c4e-49dc-9337-d3ac0161ee85)]
+    WorkOrderIdentifiers AS list of Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Types.WorkOrderIdentifiersParameterType
+
+///This command deletes a Work Order and all its related items.
+[Protected]
+[@Guid(2437657c-4043-4253-adc7-c8c364843314)]
+COMMAND DeleteFlowCard_Multi
+WITH
+    ///Identifier of the Work Order to be deleted.
+    Ids AS list of Guid
+
+///Changes the status of **NEW** and **READYFORSCHEDULING** Work Orders into **Edit**, so that they can be modified before their production begins.
+[Protected]
+[@Guid(5b77ffe6-f1ab-4968-b5fc-c5948ad68634)]
+COMMAND ChangeFlowCardStatusToEdit_Multi
+WITH
+    ///Identifier of the Work Order.
+    WorkOrderIds AS list of Guid
+RESPONSE
+    ///List of the Work Orders whose status has been changed.
+    [Optional]
+    Ids AS list of Guid
+
+///Allows the user to edit a Work Order.
+[Protected]
+[@Guid(cbf56eea-bf1c-45a7-8d25-512c811dd8f8)]
+COMMAND EditWorkOrderAsFlowCardAfterUploadFile
+WITH
+    ///Natural identifier of the Work Order.
+    [Optional]
+    [Length = 255]
+    NId AS string
+    ///Name of the Work Order.
+    [Optional]
+    [Length = 255]
+    Name AS string
+    ///Time when the Work Order is expected to start.
+    [Optional]
+    EstimatedStartTime AS DateTime
+    ///Time when the Work Order is expected to end.
+    [Optional]
+    EstimatedEndTime AS DateTime
+    ///Date that indicates when the Work Order must be finished.
+    [Optional]
+    DueDate AS DateTime
+    ///Quantity to be produced.
+    [Optional]
+    InitialQuantity AS decimal
+    ///Plant where the Work Order is to be executed.
+    [Optional]
+    [Length = 255]
+    Plant AS string
+    ///Notes related to the Work Order.
+    [Optional]
+    [Length = 255]
+    Notes AS string
+    ///Priority of the Work Order.
+    [Optional]
+    Priority AS int
+    ///Identifier of the Work Order.
+    Id AS Guid
+    ///ERP Order of the Work Order.
+    [Optional]
+    [Length = 255]
+    ERPOrder AS string
+    ///Time when the Work Order actually starts.
+    [Optional]
+    ActualStartTime AS DateTime
+    ///Time when the Work Order actually ends.
+    [Optional]
+    ActualEndTime AS DateTime
+    ///Parent batch related to this Work Order.
+    [Optional]
+    [Length = 255]
+    ParentBatch AS string
+    ///Final Material of the Work Order, i.e. the produced Material.
+    [Optional]
+    FinalMaterialId AS Guid
+    ///Identifier of the Batch.
+    [Optional]
+    [Length = 255]
+    BatchId AS string
+    ///Natural Identifier of the Production Type.
+    [Optional]
+    [Length = 255]
+    ProductionTypeNId AS string
+    ///Planned Target quantity of the Work Order to be produced.
+    [Optional]
+    PlannedTargetQuantity AS decimal
+    [Optional]
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, c29bbf32-b638-4ed2-b2a9-5d01d01aa4d2)]
+    FlowCardFct AS Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.FlowCardFctParameterType
+
+[@Guid(4a616df3-a5d9-4f84-9464-150c6f34825a)]
+PRECHECK UpdatePlanWorkOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdatePlanWorkOrder
+
+[@Guid(3c02ff4b-31cd-48a5-89d9-69a9de3b770a)]
+PRECHECK CreatePlanWorkOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreatePlanWorkOrder
+
+[@Guid(0d27c4d5-d617-4224-9bcd-cca304147440)]
+PRECHECK DeletePlanWorkOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeletePlanWorkOrder
+
+[@Guid(ed69a7c6-fc59-4a0d-9720-1f57902b2542)]
+PRECHECK CreateProductionOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateProductionOrder
+
+[@Guid(b92c555d-6550-4645-8f93-60200fc2f28b)]
+PRECHECK UpdateProductionOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateProductionOrder
+
+[@Guid(4d232261-1593-44f0-8cba-e76b576bba95)]
+PRECHECK DeleteProductionOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteProductionOrder
+
+[@Guid(d7978ea3-f870-4a7c-b8ce-f279eb7b575b)]
+PRECHECK CreateProductionOrderTypePreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateProductionOrderType
+
+[@Guid(05755709-ee8b-4fa2-8b95-4f99fd83cdd0)]
+PRECHECK UpdateProductionOrderTypePreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateProductionOrderType
+
+[@Guid(7605baf6-8a46-45ea-8566-552ed11e8583)]
+PRECHECK DeleteProductionOrderTypePreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteProductionOrderType
+
+[@Guid(cfb106c7-6b97-44e0-ab59-d0e7c8556298)]
+PRECHECK CreateCriticalProcedurePreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateCriticalProcedure
+
+[@Guid(6b72850b-4122-4dd8-9b0f-baf5d3376015)]
+PRECHECK UpdateCriticalProcedurePreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateCriticalProcedure
+
+[@Guid(bfcf9bdc-de31-4dce-b89e-28f6bca5f36c)]
+PRECHECK DeleteCriticalProcedurePreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteCriticalProcedure
+
+[@Guid(9ecc3c9c-2e24-4783-9352-e403568d1408)]
+PRECHECK CreateSerialNumberInfoPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateSerialNumberInfo
+
+[@Guid(82e1bf81-153e-41c0-a170-4a1cab5ccdc4)]
+PRECHECK DeleteSerialNumberInfoPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteSerialNumberInfo
+
+[@Guid(ace377de-6b5f-4ab0-8cfc-f1aa95c8063e)]
+PRECHECK UpdateSerialNumberInfoPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateSerialNumberInfo
+
+[@Guid(e09f306b-c0aa-48a4-b589-ccc70f23cd47)]
+PRECHECK CreateTemporaryTaskManagementPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateTemporaryTaskManagement
+
+[@Guid(d9e19451-19a4-46b3-947c-e11ab719e13c)]
+PRECHECK DeleteTemporaryTaskManagementPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteTemporaryTaskManagement
+
+[@Guid(e9a65c9d-a94b-42eb-934a-96eca019e6f6)]
+PRECHECK UpdateTemporaryTaskManagementPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateTemporaryTaskManagement
+
+[@Guid(6f2bd01d-2758-435a-a374-c5f3838e46ca)]
+PRECHECK CreateWorkOrderAsFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateWorkOrderAsFlowCard
+
+[@Guid(f4b1c769-4233-4db4-9ae9-283b3baed20d)]
+PRECHECK DeleteWorkOrderAsFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteWorkOrderAsFlowCard
+
+[@Guid(82989ee8-2cf3-4002-ae66-2c891254194f)]
+PRECHECK EditWorkOrderAsFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.EditWorkOrderAsFlowCard
+
+///结算临时任务验证
+[@Guid(152c359a-c2e5-4b3b-ae1e-44e08c44d159)]
+PRECHECK SettledTemporaryTaskManagementPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.SettledTemporaryTaskManagement
+
+[@Guid(d9b542d2-ee62-48ed-9722-aa008cacf0da)]
+PRECHECK AllotProductionOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.AllotProductionOrder
+
+[@Guid(af8c3243-e1d0-4ed4-b7da-7d37760c99f9)]
+PRECHECK CreateWorkOrderAsFlowCardsFromAsPlannedBOPPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateWorkOrderAsFlowCardsFromAsPlannedBOP
+
+[@Guid(86cb5541-199c-4004-abb3-b92c27e55814)]
+PRECHECK CreateWorkOrderAsFlowCardFromProcessPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateWorkOrderAsFlowCardFromProcess
+
+[@Guid(97afc7cf-8a94-4cb9-8383-e37941970f01)]
+PRECHECK UpdateBillOfComponentPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateBillOfComponent
+
+[@Guid(198a6d53-bc0c-4942-8acd-1ab69a9f1a57)]
+PRECHECK DeleteBillOfComponentPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteBillOfComponent
+
+[@Guid(e986af26-a2e9-4007-bf9d-47ebd428256a)]
+PRECHECK CreateBillOfComponentPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateBillOfComponent
+
+[@Guid(9b83afd8-b2ea-406e-a6d1-9028aad63576)]
+PRECHECK ConfirmWorkOrderAsFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.ConfirmWorkOrderAsFlowCard
+
+[@Guid(f87e1a4f-4732-416c-af3d-7ebc32c5085d)]
+PRECHECK UpdateWorkhourToFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.UpdateWorkhourToFlowCard
+
+[@Guid(e11b0f97-73fd-4905-a1cb-f8b5da27ec69)]
+PRECHECK AllotWorkHoursRecordPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.AllotWorkHoursRecord
+
+[@Guid(d02725e3-d34b-46ff-af65-633becd96033)]
+PRECHECK DeleteWorkHoursRecordPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteWorkHoursRecord
+
+[@Guid(ab2ab227-56ac-4f0e-939b-50f9d2f51e86)]
+PRECHECK AllotPlanWorkOrderPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.AllotPlanWorkOrder
+
+///按批次/序列生成流转卡
+[@Guid(b5989291-3662-4372-9905-5a7e094b909a)]
+PRECHECK CreateFlowCardsPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateFlowCards
+
+[@Guid(1128fa86-d7ed-41ce-a834-cde1bd21ef3d)]
+PRECHECK CreateReworkOrderPreCheck OF Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.Commands.CreateReworkOrder
+
+///创建返修单预检查
+[@Guid(fd1621ed-f142-49dd-9c92-ebe3baa166ef)]
+PRECHECK CreateFlowCardsForReWorkPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.CreateFlowCardsForReWork
+
+[@Guid(eb15f51c-0e19-40c0-9c91-29449903e4ce)]
+PRECHECK AllotProductionOrderToFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.AllotProductionOrderToFlowCard
+
+[@Guid(2b8437a9-a42b-4a40-8cce-00a0ed6ba78a)]
+PRECHECK AllotWorkHoursRecord_MultiPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.AllotWorkHoursRecord_Multi
+
+[@Guid(6c3780ea-317d-4f0c-b778-3742c2841793)]
+PRECHECK ReleaseFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.ReleaseFlowCard
+
+[@Guid(579b1293-cbd1-43c6-8c2d-9ca8ce3d76b5)]
+PRECHECK ReleaseFlowCard_MultiPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.ReleaseFlowCard_Multi
+
+[@Guid(ccf9481b-af28-445f-aca6-d04e0b957be0)]
+PRECHECK AbortFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.AbortFlowCard
+
+[@Guid(84a624bf-6975-4316-b702-c910d67a9538)]
+PRECHECK ChangeFlowCardStatusToEditPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.ChangeFlowCardStatusToEdit
+
+[@Guid(6494b9c1-a19b-4f03-b54c-c8611d992a4d)]
+PRECHECK DeleteFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteFlowCard
+

@@ -1,0 +1,465 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <SecurableObjectExtendedInfo Id="19a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>command</Domain>
+    <FilteringTags />
+    <ObjectType>Command</ObjectType>
+    <Name>command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="1ca0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>command</Domain>
+    <FilteringTags />
+    <ObjectType>Command</ObjectType>
+    <Name>engineering_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="7a64e879-c91d-4b26-965e-1c7d384f7a08">
+    <Domain>command</Domain>
+    <FilteringTags />
+    <ObjectType>Command</ObjectType>
+    <Name>administration_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="1fa0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>business_command</Domain>
+    <FilteringTags />
+    <ObjectType>Command</ObjectType>
+    <Name>business_command_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="22a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>event</Domain>
+    <FilteringTags />
+    <ObjectType>Event</ObjectType>
+    <Name>event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="27a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>event</Domain>
+    <FilteringTags />
+    <ObjectType>Event</ObjectType>
+    <Name>engineering_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2aa0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>business_event</Domain>
+    <FilteringTags />
+    <ObjectType>Event</ObjectType>
+    <Name>business_event_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="a23faf32-d093-44dd-a5ae-c1195c3fbac5">
+    <Domain>reading_function</Domain>
+    <FilteringTags />
+    <ObjectType>ReadingFunction</ObjectType>
+    <Name>reading_function_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="98dd0f51-6ced-4783-a319-cb88ae20b149">
+    <Domain>reading_function</Domain>
+    <FilteringTags />
+    <ObjectType>ReadingFunction</ObjectType>
+    <Name>engineering_reading_function_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="4919bd22-7dcb-4b69-8645-9e11412ae355">
+    <Domain>business_reading_function</Domain>
+    <FilteringTags />
+    <ObjectType>ReadingFunction</ObjectType>
+    <Name>business_reading_function_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="41a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>signal</Domain>
+    <FilteringTags />
+    <ObjectType>Signal</ObjectType>
+    <Name>signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="43a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>signal</Domain>
+    <FilteringTags />
+    <ObjectType>Signal</ObjectType>
+    <Name>engineering_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="45a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>business_signal</Domain>
+    <FilteringTags />
+    <ObjectType>Signal</ObjectType>
+    <Name>business_signal_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2da0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="32a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>engineering_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="37a0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>business_entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>business_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="0441fb28-7fe3-4cb3-946f-c87cc65fc4f7">
+    <Domain>administratiob_entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>administration_entity_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="3aa0aa59-885b-e511-827c-0050569f6b31">
+    <Domain>screen</Domain>
+    <FilteringTags />
+    <ObjectType>Screen</ObjectType>
+    <Name>screen_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="93e421ce-e320-40eb-a067-113f29fc7d03">
+    <Domain>webrequest</Domain>
+    <FilteringTags />
+    <ObjectType>WebRequest</ObjectType>
+    <Name>webrequest_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="8cd17cee-59ac-4908-8e1a-e7941a869224">
+    <Domain>webrequest</Domain>
+    <FilteringTags />
+    <ObjectType>WebRequest</ObjectType>
+    <Name>administration_webrequest_root</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="3d93d4d4-3560-4319-b159-86f3628057ea">
+    <Domain>webrequest</Domain>
+    <FilteringTags />
+    <ObjectType>WebRequest</ObjectType>
+    <Name>monitoring</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="6259e83d-15aa-42bc-9997-da92972aafb8">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.FunctionalBlockReference</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="3cd06c53-f7d5-42ea-9cd7-36a3545399ec">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.CommandDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="8da92ace-1425-469b-a5f0-26f65e3dfb24">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.HandlerDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="5bd63f25-89af-4ee2-8bed-1ff89022b45f">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.CommandPomDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="c654291c-99bc-4a25-aba1-4d861df0931f">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EventDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="519390f7-ca84-4f7f-8cea-07b85f386edb">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EventHandlerDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="aa6c20bf-ed5a-4303-936f-34c1474e378f">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EventSubscriptionDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="3c56f512-269f-4ac0-b588-f774a840c9e5">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.HostRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="439f1b97-b4d7-42a0-82f1-4e1e0f97cd3a">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Package</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="43647239-3625-4b38-a804-ac7024c85416">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.ProjectDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="24abd530-6f66-41c3-9252-33ed72f27546">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SignalDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="8fa00dde-534f-4c7f-8a08-2ca0d6af9fa0">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SolutionDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="889f21e0-360b-402b-9b67-adbf3f7342ac">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SubscriptionFilterDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2945b897-e543-46ed-9291-b9079871d426">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Tag</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="a2cd8826-3bf8-4674-8ac2-21f48bea00b6">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.VersionInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="ee9d847b-2428-4fb2-83f8-965f68c92b9e">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.WorkerDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="d5ccbd22-183e-487a-bf00-906219fdd66d">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.WorkerRoleDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="25bddf89-fbab-4579-a295-03799c14ca87">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DatabaseInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="7a0becc6-da77-4f9e-b354-7b6525fd357c">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DataModelAssembly</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="d7964b81-8d7e-4dee-ab10-9d6e1ee31253">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DataProvider</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="9bfc4d87-8310-4450-99e2-b7325a4db637">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.DomainStorageInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2a8aee39-7363-4069-aaca-594dce2730b9">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.InformationRepository</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="eec39cb1-9eea-4fc3-86e1-c2405930ee78">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.EntityDefinition</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="61bdcabe-fb3a-496d-bc5c-2c34045235de">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.CertificateRoles</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="70187c99-9e52-4435-bcaa-ea5766e1038c">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Role</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="d21b40eb-2c18-4f0e-921a-23a72a638ea6">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Domain</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="fab2fc48-27a9-40f9-82fd-97ed3fe9a7c3">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.FilteringTag</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="95809623-e287-4764-ac2c-7b8e001b2cae">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SecurableObject</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="adcb4bdc-a36d-4639-8cab-3a03d51c73ff">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SecurableCategory</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2163d377-3a39-4cc3-9248-f4054c9ad5f5">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SecurableObjectExtendedInfo</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="4716d343-7d33-4726-a658-152fc305b2b4">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.Operation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="20fac3ca-b248-4a6c-8d7d-2028442ff586">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.FunctionRight</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="1eb5cf8d-5ed8-4ebe-a487-7382929dd47e">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.RoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="5270b520-6a35-44d4-9d8c-dcaa6d8054ee">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.GroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="a0e8b1e4-d7fb-4154-a28d-68a158faf693">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2b9cc2e0-a3b0-41d1-be67-dd3001ac28b0">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIApplication</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="cc000115-694c-4abc-96ea-107eea2606ba">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIModule</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="7370845b-113d-4fef-859d-67585b445737">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIComponent</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="2c0c75c9-4dee-4db7-80c4-bc0f65dc1723">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.SWACComponent</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="d8a15856-9434-40d0-9f23-6dfffe2c1736">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceData.Engineering.DataModel.ReadingModel.UIScreen</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="8252d2db-f95a-4c9d-b7fd-0a5bb3f3db2c">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceViews.Engineering.DataModel.ReadingModel.PublicRole</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="7d982264-3628-487a-b726-e896e70307a8">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceViews.Engineering.DataModel.ReadingModel.PublicUserRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="a02ac5f2-2d64-4d0a-aa48-12fe95fe2a6d">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.GovernanceViews.Engineering.DataModel.ReadingModel.PublicGroupRoleAssociation</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="70c141ca-ba7a-48fa-8fd0-7e6c5996a8b4">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.Platform.Common.QoS.PublicGroup</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+  <SecurableObjectExtendedInfo Id="c1294751-3bf2-4b37-8adf-3b36f66d6916">
+    <Domain>entity</Domain>
+    <FilteringTags />
+    <ObjectType>Entity</ObjectType>
+    <Name>Siemens.SimaticIT.Platform.Common.QoS.PublicUser</Name>
+    <IsSystemEntity>true</IsSystemEntity>
+  </SecurableObjectExtendedInfo>
+</Items>

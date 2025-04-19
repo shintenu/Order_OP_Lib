@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <ESBConfiguration Id="33c635be-a52c-4fdd-ad31-60f52946d002">
+    <NumberOfParallelCommands>0</NumberOfParallelCommands>
+    <RabbitMQConnection>a818adf2-9802-449c-92dc-120ba4e1860b</RabbitMQConnection>
+    <SenderSerialization>application/json</SenderSerialization>
+    <CommittedEventPollingDelay>500</CommittedEventPollingDelay>
+    <CommittedEventPollingTimeout>15000</CommittedEventPollingTimeout>
+    <IsSystemEntity>false</IsSystemEntity>
+  </ESBConfiguration>
+</Items>

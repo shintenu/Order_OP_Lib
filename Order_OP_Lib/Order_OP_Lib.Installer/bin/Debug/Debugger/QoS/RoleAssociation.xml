@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <GroupRoleAssociation Id="0aea381e-ea4e-41b3-86a2-f0b3de6bd44d">
+    <GroupId>1</GroupId>
+    <Role>0ea0aa59-885b-e511-827c-0050569f6b31</Role>
+    <IsSystemEntity>true</IsSystemEntity>
+  </GroupRoleAssociation>
+</Items>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html><head><title>AllotProductionOrder</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="AllotProductionOrder">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_Commands.AllotProductionOrder">
+<meta name="udoc:page_type" content="Command">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>AllotProductionOrder Command</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>分配生产订单任务</p>
+</section>
+<section name="Properties"><h3>Input</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="Id_Name"><b>Id</b></td>
+<td id="Id_Type">Guid</td>
+<td id="Id_Attributes" class="adjust"></td>
+<td id="Id_Description"><p>-</p>
+</td>
+</tr>
+<tr><td id="AllotQty_Name"><b>AllotQty</b></td>
+<td id="AllotQty_Type">Int32</td>
+<td id="AllotQty_Attributes" class="adjust"></td>
+<td id="AllotQty_Description"><p>分配数量</p>
+</td>
+</tr>
+<tr><td id="TeamNId_Name"><b>TeamNId</b></td>
+<td id="TeamNId_Type">String</td>
+<td id="TeamNId_Attributes" class="adjust"></td>
+<td id="TeamNId_Description">
+<p>生产班组<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="PlanStartDate_Name"><b>PlanStartDate</b></td>
+<td id="PlanStartDate_Type">DateTimeOffset</td>
+<td id="PlanStartDate_Attributes" class="adjust"></td>
+<td id="PlanStartDate_Description"><p>计划开始时间</p>
+</td>
+</tr>
+<tr><td id="PlanEndDate_Name"><b>PlanEndDate</b></td>
+<td id="PlanEndDate_Type">DateTimeOffset</td>
+<td id="PlanEndDate_Attributes" class="adjust"></td>
+<td id="PlanEndDate_Description"><p>计划完成时间</p>
+</td>
+</tr>
+<tr><td id="Note_Name"><b>Note</b></td>
+<td id="Note_Type">String</td>
+<td id="Note_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Note_Description">
+<p>备注<br>Maximum length: 4000 </p>
+</td>
+</tr>
+<tr><td id="TeamNId_QI_Name"><b>TeamNId_QI</b></td>
+<td id="TeamNId_QI_Type">String</td>
+<td id="TeamNId_QI_Attributes" class="adjust"></td>
+<td id="TeamNId_QI_Description">
+<p>质检班组<br>Maximum length: 255 </p>
+</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

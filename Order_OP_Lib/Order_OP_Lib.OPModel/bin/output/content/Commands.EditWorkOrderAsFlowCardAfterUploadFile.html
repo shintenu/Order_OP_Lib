@@ -1,0 +1,173 @@
+<!doctype html>
+<html><head><title>EditWorkOrderAsFlowCardAfterUploadFile</title>
+<meta name="udoc:document_title" content="Order_OP_Lib.OPModel Reference">
+<meta name="udoc:document_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel">
+<meta name="udoc:audience" content="System Integrator, Developer">
+<meta name="udoc:language" content="en-US">
+<meta name="udoc:product_version" content="Order_OP_Lib.OPModel_06.00.00">
+<meta name="udoc:revision" content="06.00.00">
+<meta name="udoc:category" content="Development">
+<meta name="udoc:state" content="Published">
+<meta name="udoc:author" content="Siemens AG">
+<meta name="udoc:page_title" content="EditWorkOrderAsFlowCardAfterUploadFile">
+<meta name="udoc:page_id" content="Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel_Commands.EditWorkOrderAsFlowCardAfterUploadFile">
+<meta name="udoc:page_type" content="Command">
+<link href="../assets/style.css" rel="stylesheet">
+</head>
+<body><header><h1>EditWorkOrderAsFlowCardAfterUploadFile Command</h1>
+<section><i><div align="Right">Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel</div></i><br><br>
+</section>
+</header>
+<section name="Document_Summary"><p>Allows the user to edit a Work Order.</p>
+</section>
+<section name="Properties"><h3>Input</h3>
+<table border="1" class="make-auto-td"><tr><th>Name</th>
+<th>Type</th>
+<th>Attributes</th>
+<th>Description</th>
+</tr>
+<tr><td id="NId_Name"><b>NId</b></td>
+<td id="NId_Type">String</td>
+<td id="NId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="NId_Description">
+<p>Natural identifier of the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Name_Name"><b>Name</b></td>
+<td id="Name_Type">String</td>
+<td id="Name_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Name_Description">
+<p>Name of the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="EstimatedStartTime_Name"><b>EstimatedStartTime</b></td>
+<td id="EstimatedStartTime_Type">DateTimeOffset</td>
+<td id="EstimatedStartTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="EstimatedStartTime_Description"><p>Time when the Work Order is expected to start.</p>
+</td>
+</tr>
+<tr><td id="EstimatedEndTime_Name"><b>EstimatedEndTime</b></td>
+<td id="EstimatedEndTime_Type">DateTimeOffset</td>
+<td id="EstimatedEndTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="EstimatedEndTime_Description"><p>Time when the Work Order is expected to end.</p>
+</td>
+</tr>
+<tr><td id="DueDate_Name"><b>DueDate</b></td>
+<td id="DueDate_Type">DateTimeOffset</td>
+<td id="DueDate_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="DueDate_Description"><p>Date that indicates when the Work Order must be finished.</p>
+</td>
+</tr>
+<tr><td id="InitialQuantity_Name"><b>InitialQuantity</b></td>
+<td id="InitialQuantity_Type">decimal</td>
+<td id="InitialQuantity_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="InitialQuantity_Description"><p>Quantity to be produced.</p>
+</td>
+</tr>
+<tr><td id="Plant_Name"><b>Plant</b></td>
+<td id="Plant_Type">String</td>
+<td id="Plant_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Plant_Description">
+<p>Plant where the Work Order is to be executed.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Notes_Name"><b>Notes</b></td>
+<td id="Notes_Type">String</td>
+<td id="Notes_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Notes_Description">
+<p>Notes related to the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="Priority_Name"><b>Priority</b></td>
+<td id="Priority_Type">Int32</td>
+<td id="Priority_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="Priority_Description"><p>Priority of the Work Order.</p>
+</td>
+</tr>
+<tr><td id="Id_Name"><b>Id</b></td>
+<td id="Id_Type">Guid</td>
+<td id="Id_Attributes" class="adjust"></td>
+<td id="Id_Description"><p>Identifier of the Work Order.</p>
+</td>
+</tr>
+<tr><td id="ERPOrder_Name"><b>ERPOrder</b></td>
+<td id="ERPOrder_Type">String</td>
+<td id="ERPOrder_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ERPOrder_Description">
+<p>ERP Order of the Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ActualStartTime_Name"><b>ActualStartTime</b></td>
+<td id="ActualStartTime_Type">DateTimeOffset</td>
+<td id="ActualStartTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ActualStartTime_Description"><p>Time when the Work Order actually starts.</p>
+</td>
+</tr>
+<tr><td id="ActualEndTime_Name"><b>ActualEndTime</b></td>
+<td id="ActualEndTime_Type">DateTimeOffset</td>
+<td id="ActualEndTime_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ActualEndTime_Description"><p>Time when the Work Order actually ends.</p>
+</td>
+</tr>
+<tr><td id="ParentBatch_Name"><b>ParentBatch</b></td>
+<td id="ParentBatch_Type">String</td>
+<td id="ParentBatch_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ParentBatch_Description">
+<p>Parent batch related to this Work Order.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="FinalMaterialId_Name"><b>FinalMaterialId</b></td>
+<td id="FinalMaterialId_Type">Guid</td>
+<td id="FinalMaterialId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="FinalMaterialId_Description"><p>Final Material of the Work Order, i.e. the produced Material.</p>
+</td>
+</tr>
+<tr><td id="BatchId_Name"><b>BatchId</b></td>
+<td id="BatchId_Type">String</td>
+<td id="BatchId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="BatchId_Description">
+<p>Identifier of the Batch.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="ProductionTypeNId_Name"><b>ProductionTypeNId</b></td>
+<td id="ProductionTypeNId_Type">String</td>
+<td id="ProductionTypeNId_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="ProductionTypeNId_Description">
+<p>Natural Identifier of the Production Type.<br>Maximum length: 255 </p>
+</td>
+</tr>
+<tr><td id="PlannedTargetQuantity_Name"><b>PlannedTargetQuantity</b></td>
+<td id="PlannedTargetQuantity_Type">decimal</td>
+<td id="PlannedTargetQuantity_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="PlannedTargetQuantity_Description"><p>Planned Target quantity of the Work Order to be produced.</p>
+</td>
+</tr>
+<tr><td id="FlowCardFct_Name"><b>FlowCardFct</b></td>
+<td id="FlowCardFct_Type"><a href="Types.FlowCardFctParameterType.html">FlowCardFctParameterType</a>
+</td>
+<td id="FlowCardFct_Attributes" class="adjust"><p class="badge-optional" title="It is not mandatory to provide a value for this property.">OPTIONAL</p>
+</td>
+<td id="FlowCardFct_Description"><p>-</p>
+</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

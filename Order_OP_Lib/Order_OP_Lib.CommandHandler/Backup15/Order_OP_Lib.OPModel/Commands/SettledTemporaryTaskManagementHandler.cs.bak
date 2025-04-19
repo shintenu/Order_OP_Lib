@@ -1,0 +1,60 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel;
+using Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.DataModel;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class SettledTemporaryTaskManagementHandlerShell 
+    {
+        /// <summary>
+        /// 结算临时任务
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns></returns>
+        [HandlerEntryPoint]
+        private SettledTemporaryTaskManagement.Response SettledTemporaryTaskManagementHandler(SettledTemporaryTaskManagement command)
+        {
+            try
+            {
+                var CurrentUser = platform.Principal.Identity;
+                var temporaryTaskManagement = platform.GetEntity<ITemporaryTaskManagement>(command.Id);
+                temporaryTaskManagement.Status = Types.TemporaryTaskManagementStatusEnum.Settled;
+                //var operation = platform.Query<IWorkOrderOperation>().Where(o => o.WorkOrder_Id == temporaryTaskManagement.FlowCard_Id).FirstOrDefault();
+                //创建工时记录表
+                var record = platform.Create<IWorkHoursRecord>();
+                record.FlowCard_Id = temporaryTaskManagement.FlowCard_Id;
+                record.Operators = CurrentUser.Name;
+                record.WorkHours = temporaryTaskManagement.WorkHour;
+                var time = DateTime.Now;
+                record.Year = time.Year;
+                if (time.Day >= 14)
+                {
+                    record.Month = time.Month + 1;
+                }
+                else
+                {
+                    record.Month = time.Month;
+                }
+                platform.Submit(temporaryTaskManagement);
+                platform.Submit(record);
+                //响应
+                return new SettledTemporaryTaskManagement.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new SettledTemporaryTaskManagement.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}

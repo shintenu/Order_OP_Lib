@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Host Id="7eac4ff7-6270-406d-b77f-17bc04d7ce53">
+    <NameTemplate>$AnyHost</NameTemplate>
+    <IsSystemEntity>true</IsSystemEntity>
+  </Host>
+</Items>

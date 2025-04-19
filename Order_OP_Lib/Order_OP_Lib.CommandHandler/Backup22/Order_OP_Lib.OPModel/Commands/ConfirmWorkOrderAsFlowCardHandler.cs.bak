@@ -1,0 +1,73 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Siemens.SimaticIT.Unified.Common;
+using Siemens.SimaticIT.Unified.Common.Information;
+using Siemens.SimaticIT.Handler;
+using Siemens.SimaticIT.Unified;
+using Siemens.SimaticIT.U4DM.OperationalData.Runtime.OPModel.DataModel;
+using Siemens.SimaticIT.ReferenceData.UDM_RF.RFModel.Types;
+using Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.DataModel;
+
+namespace Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands
+{
+    /// <summary>
+    /// Partial class init
+    /// </summary>
+    [Handler(HandlerCategory.BasicMethod)]
+    public partial class ConfirmWorkOrderAsFlowCardHandlerShell 
+    {
+        /// <summary>
+        /// 流转卡完工确认
+        /// </summary>
+        /// <param name="command"></param>
+        /// <returns></returns>
+        [HandlerEntryPoint]
+        private ConfirmWorkOrderAsFlowCard.Response ConfirmWorkOrderAsFlowCardHandler(ConfirmWorkOrderAsFlowCard command)
+        {
+            try
+            {
+                //完工确认修改流转卡状态
+                var workOrders = platform.Query<IWorkOrder>().Include("Facets").Where(o => command.Ids.Contains(o.Id)).ToList();
+                workOrders = workOrders.Select(o=> { o.Status.StatusNId = "Complete"; return o; }).ToList();
+                platform.BulkImport(workOrders, new BulkImportOptions());
+                var time = DateTime.Now;
+                //根据流转卡查询WorkOrderOperation
+                var operations = platform.Query<IWorkOrderOperation>().Where(o => command.Ids.Contains(o.WorkOrder.Id));
+                //添加工时记录
+                List<IWorkHoursRecord> records = new List<IWorkHoursRecord>();
+                foreach (var wo in workOrders)
+                {
+                    //查询流转卡扩展字段
+                    var readFacet = wo.Facets.OfType<IFlowCardFct>().SingleOrDefault();
+                    //创建工时记录表
+                    var record = platform.Create<IWorkHoursRecord>();
+                    record.FlowCard_Id = wo.Id;
+                    //筛选查询WorkOrderOperation
+                    var operation = operations.Where(o => o.WorkOrder_Id==wo.Id && o.Status.StatusNId == "Complete").OrderByDescending(o => o.Sequence).FirstOrDefault();
+                    if (operation == null)
+                        return new ConfirmWorkOrderAsFlowCard.Response { Error = new ExecutionError(-1, "结算工序状态尚未完成，无法确认完工创建工时记录！") };
+                    record.WorkOrderOperation_Id = operation.Id;
+                    //分割成员信息
+                    var users = readFacet.Users.Split(',').ToList();
+                    foreach (var user in users)
+                    {
+                        record.FlowCardOperator = user;
+                        record.WorkHours = users.Count != 0 ? readFacet.WorkHours / users.Count : null;
+                    }
+                    record.Year = time.Year;
+                    record.Month = time.Day >= 14 ? time.Month + 1 : time.Month;
+                    records.Add(record);
+                }
+                platform.BulkInsert(records, new BulkOptions());
+                //响应
+                return new ConfirmWorkOrderAsFlowCard.Response() { };
+            }
+            catch (Exception ex)
+            {
+                //响应
+                return new ConfirmWorkOrderAsFlowCard.Response { Error = new ExecutionError(-999, ex.Message + ex.StackTrace) };
+            }
+        }
+    }
+}
