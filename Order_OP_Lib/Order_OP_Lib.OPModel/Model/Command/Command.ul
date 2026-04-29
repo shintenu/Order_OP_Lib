@@ -1104,3 +1104,26 @@ PRECHECK ChangeFlowCardStatusToEditPreCheck OF Xunsheng.Mom.ZMKG.OperationalData
 [@Guid(6494b9c1-a19b-4f03-b54c-c8611d992a4d)]
 PRECHECK DeleteFlowCardPreCheck OF Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Commands.DeleteFlowCard
 
+///流转卡导入
+[Protected]
+[@Guid(1a2b3c4d-5e6f-7890-abcd-ef123456789a)]
+COMMAND ImportFlowCards
+WITH
+    ///流转卡导入列表
+    [@GuidRef(8339392b-c600-4efe-b65d-469aacc2a7a2, a1b2c3d4-e5f6-7890-abcd-ef1234567890)]
+    FlowCardImportList AS list of Xunsheng.Mom.ZMKG.OperationalData.Order_OP_Lib.OPModel.Types.FlowCardImportParameterType
+RESPONSE
+    ///成功导入的流转卡ID列表
+    [Optional]
+    Ids AS list of Guid
+    ///成功数量
+    [Optional]
+    SuccessCount AS int
+    ///失败数量
+    [Optional]
+    FailCount AS int
+    ///错误信息列表
+    [Optional]
+    [Length = 999999]
+    ErrorMessages AS list of string
+

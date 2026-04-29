@@ -401,3 +401,114 @@ WITH
     [@Guid(a30f97bc-1129-4808-bfd9-22f01f2665cd)]
     ZJ2ZT1_M0_QT_B AS 18
 
+///流转卡导入参数
+[@Guid(a1b2c3d4-e5f6-7890-abcd-ef1234567890)]
+PARAMETERTYPE FlowCardImportParameterType
+WITH
+    ///流转卡编号
+    [Optional]
+    [Length = 255]
+    [@Guid(b2c3d4e5-f6a7-8901-bcde-f12345678901)]
+    FlowCardNId AS string
+    ///生产订单ID
+    [Optional]
+    [Length = 255]
+    [@Guid(c3d4e5f6-a7b8-9012-cdef-123456789012)]
+    ProductionOrderId AS string
+    ///生产订单编号
+    [Optional]
+    [Length = 255]
+    [@Guid(d4e5f6a7-b8c9-0123-def1-234567890123)]
+    ProductionOrderNo AS string
+    ///BOP基准UID
+    [Optional]
+    [Length = 255]
+    [@Guid(e5f6a7b8-c9d0-1234-ef12-345678901234)]
+    BaselineUId AS string
+    ///BOP ID
+    [Optional]
+    [@Guid(f6a7b8c9-d0e1-2345-f123-456789012345)]
+    AsPlannedBOPId AS Guid
+    ///生产类型
+    [Optional]
+    [Length = 255]
+    [@Guid(a7b8c9d0-e1f2-3456-1234-567890123456)]
+    ProductionTypeNId AS string
+    ///数量
+    [Optional]
+    [@Guid(b8c9d0e1-f2a3-4567-2345-678901234567)]
+    Quantity AS decimal
+    ///批次号
+    [Optional]
+    [Length = 255]
+    [@Guid(c9d0e1f2-a3b4-5678-3456-789012345678)]
+    BatchId AS string
+    ///ERP订单号
+    [Optional]
+    [Length = 255]
+    [@Guid(d0e1f2a3-b4c5-6789-4567-890123456789)]
+    ERPOrder AS string
+    ///预计开始时间
+    [Optional]
+    [@Guid(e1f2a3b4-c5d6-7890-5678-901234567890)]
+    EstimatedStartTime AS DateTime
+    ///预计结束时间
+    [Optional]
+    [@Guid(f2a3b4c5-d6e7-8901-6789-012345678901)]
+    EstimatedEndTime AS DateTime
+    ///到期日期
+    [Optional]
+    [@Guid(a3b4c5d6-e7f8-9012-7890-123456789012)]
+    DueDate AS DateTime
+    ///生产班组
+    [Optional]
+    [Length = 255]
+    [@Guid(b4c5d6e7-f8a9-0123-8901-234567890123)]
+    TeamNId AS string
+    ///成员
+    [Optional]
+    [Length = 1000]
+    [@Guid(c5d6e7f8-a9b0-1234-9012-345678901234)]
+    Users AS string
+    ///质检班组
+    [Optional]
+    [Length = 255]
+    [@Guid(d6e7f8a9-b0c1-2345-0123-456789012345)]
+    TeamNId_QI AS string
+    ///质检人员
+    [Optional]
+    [Length = 255]
+    [@Guid(e7f8a9b0-c1d2-3456-1234-567890123456)]
+    Users_QI AS string
+    ///工时
+    [Optional]
+    [@Guid(f8a9b0c1-d2e3-4567-2345-678901234567)]
+    WorkHours AS decimal
+    ///计划工单ID
+    [Optional]
+    [@Guid(a9b0c1d2-e3f4-5678-3456-789012345678)]
+    PlanWorkOrderId AS Guid
+    ///父订单ID
+    [Optional]
+    [@Guid(b0c1d2e3-f4a5-6789-4567-890123456789)]
+    ParentOrderId AS Guid
+    ///流转卡类型
+    [Optional]
+    [Length = 255]
+    [@Guid(c1d2e3f4-a5b6-7890-5678-901234567890)]
+    FlowCardType AS string
+    ///返修工序NId
+    [Optional]
+    [Length = 255]
+    [@Guid(d2e3f4a5-b6c7-8901-6789-012345678901)]
+    ReWoOpNId AS string
+    ///序列号列表
+    [Optional]
+    [@Guid(e3f4a5b6-c7d8-9012-7890-123456789012)]
+    SerialNumberCodes AS list of string
+    ///备注
+    [Optional]
+    [Length = 4000]
+    [@Guid(f4a5b6c7-d8e9-0123-8901-234567890123)]
+    Note AS string
+
